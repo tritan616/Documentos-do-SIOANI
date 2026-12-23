@@ -48,7 +48,7 @@ As regras completas, com todas as chaves, tipos e formatos, estão em **[PADRAO.
 |---|---|
 | [PADRAO.md](PADRAO.md) | Especificação do padrão de transcrição e resumo (versão 2.2) |
 | [ferramentas/](ferramentas) | `padrao_sioani.py` (esquema), `validar_padrao.py` (validador) e `montar_documento.py` (monta transcrição e resumo no padrão) |
-| [schema.sql](schema.sql), [DIAGRAMA.md](DIAGRAMA.md), `sioani.db` | O banco, na raiz do acervo: `schema.sql` (15 tabelas e 6 views), `DIAGRAMA.md` (desenho das tabelas) e `sioani.db` (SQLite, gerado; não vai para o repositório). Os programas que geraram o banco (`carregar.py`, `geocodificar.py` e `geocodificar_pontos.py`) e os arquivos de coordenadas foram apagados; ficam no histórico do git (commit `361f507`) |
+| [schema.sql](schema.sql), [DIAGRAMA.md](DIAGRAMA.md), `sioani.db` | O banco, na raiz do acervo: `schema.sql` (15 tabelas e 6 views), `DIAGRAMA.md` (desenho das tabelas) e `sioani.db` (SQLite, o banco pronto, que vai no repositório). Os programas que geraram o banco (`carregar.py`, `geocodificar.py` e `geocodificar_pontos.py`) e os arquivos de coordenadas foram apagados; ficam no histórico do git (commit `361f507`) |
 
 ## Como conferir se uma pasta está pronta
 
