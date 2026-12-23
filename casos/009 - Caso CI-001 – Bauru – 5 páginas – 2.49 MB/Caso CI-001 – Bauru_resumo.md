@@ -88,7 +88,7 @@ ocorrencias:
     nota: Bauru, 1968, zelador de fazenda, escolaridade nula
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não tem o Jornal da Cidade nem matérias de 1968
   - tipo: gravacao
@@ -219,7 +219,7 @@ Relatório ONI nº **001**, da Quarta Zona Aérea, preenchido em **19/09/1968** 
   - casos/001 (Casos do SIOANI de 1968) (O-001, págs. 1–2 (CI-001 e CI-002)): firme. A ficha CI-001 e 002 tem o mesmo observador e as duas observações; a narração da ficha é a do relatório nº 002.
   - casos/010 (Casos SIOANI nº 001 e 002, colorido, original: versões manuscritas) (O-001 e O-002, págs. 1–10): firme. O 010 traz a versão manuscrita dêste relatório (que vem antes, por inferência) (pp. 1 a 7), com as condições atmosféricas em branco e a chave geral desligada.
   - Boletim SIOANI nº 2 (boletins/006) (fichas CI-001 e CI-002, p. 13): firme. Bauru, 1968, zelador de fazenda, escolaridade nula.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não tem o Jornal da Cidade nem matérias de 1968.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não tem o Jornal da Cidade nem matérias de 1968.
   - gravacoes_de_depoimentos/092 e 093 (casos de Bauru de 13/05/1969): sem correspondência. Mesma cidade; a gravação trata de um fenômeno de 1969.
 
 ## 4. Organizações, siglas e cargos

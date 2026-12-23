@@ -106,7 +106,7 @@ ocorrencias:
     nota: o Boletim tem uma ficha CI-045 de Niterói, mas de outra ocorrência (04/03/1969, 22,15p, policial investigador, não possui TV); esta ocorrência, de junho de 1969, não consta no Boletim, que é de agosto de 1969 e traz poucas fichas de junho
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não traz matéria sobre Niterói em junho de 1969
   - tipo: gravacao
@@ -217,7 +217,7 @@ Relatório sôbre OANI nº **045** (formulário longo da CIOANI), preenchido em 
 - **Relações:**
   - casos/003 (Casos do SIOANI de 1969) (O-023, págs. 37–38 (ficha CI-045)): firme. Mesmo observador (Isidoro Maurício Teles, motorista e quitandeiro), Pedro Otiba (Niterói), 06/06/1969, 20:00, com a 2ª observação de 07/06 às 04:30; a ficha traz a síntese datilografada deste relatório.
   - Boletim SIOANI nº 2 (boletins/006) (ficha XLIV - CI-045, p. 34): sem correspondência. O Boletim tem uma ficha CI-045 de Niterói, mas de outra ocorrência (04/03/1969, 22,15p, policial investigador, não possui TV); esta ocorrência, de junho de 1969, não consta no Boletim, que é de agosto de 1969 e traz poucas fichas de junho.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não traz matéria sobre Niterói em junho de 1969.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não traz matéria sobre Niterói em junho de 1969.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições das duas não citam Niterói nem Teles.
 
 ## 4. Organizações, siglas e cargos

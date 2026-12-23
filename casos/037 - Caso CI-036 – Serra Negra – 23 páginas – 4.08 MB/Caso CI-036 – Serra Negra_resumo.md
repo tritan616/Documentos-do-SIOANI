@@ -115,7 +115,7 @@ ocorrencias:
     nota: mesmo observador, mesmo parque, mesma noite de sábado; o jornal fala em uns 15 minutos, forma de pêra, tamanho de um automóvel grande, côr azulada, antenas iluminadas, sôbre um pinheiro a 15 m e pouso no solo
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não tem matérias de 1968
   - tipo: gravacao
@@ -256,7 +256,7 @@ Relatório sôbre OANI nº **036** (formulário longo da CIOANI), com a carta de
   - casos/001 (Casos do SIOANI de 1968) (ficha CI-036): firme. Mesmo observador (administrador do Parque Turístico de Serra Negra), Serra Negra, 12/10/1968, 20:00; a ficha traz a síntese datilografada do relatório e o desenho.
   - Boletim SIOANI nº 2 (boletins/006) (ficha XXXV - CI-036, p. 29): firme. Serra Negra (SP), 20,00p de 12-10-68, administrador do Parque Turístico, possui TV, secundário incompleto, habitado; "OANI com cúpula superior, grande plataforma circular e antenas luminosas ao redor da plataforma. Observado de perto por várias pessoas".
   - este mesmo PDF (p. 22 (jornal O Serrano, de 20 de outubro de 1968)): firme. Mesmo observador, mesmo parque, mesma noite de sábado; o jornal fala em uns 15 minutos, forma de pêra, tamanho de um automóvel grande, côr azulada, antenas iluminadas, sôbre um pinheiro a 15 m e pouso no solo.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não tem matérias de 1968.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não tem matérias de 1968.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições das duas não citam Serra Negra; a carta da p. 1 fala de uma gravação feita em fita pela rádio local, de 1968, que não está no acervo.
 
 ## 4. Organizações, siglas e cargos

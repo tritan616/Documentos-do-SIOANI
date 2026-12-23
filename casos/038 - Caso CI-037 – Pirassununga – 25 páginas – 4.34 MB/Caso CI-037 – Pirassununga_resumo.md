@@ -117,7 +117,7 @@ ocorrencias:
     nota: as pp. 2 a 5 deste relatório trazem, em manuscrito, "Ver Caso CIOANI Q34" e "Quem fez a declaração é o Sr. Antônio José Fiocco - Ver Caso CIOANI Q34"; a ficha CI-034 do Boletim (Piraçununga, 23,40p, administrador de fazenda, primário incompleto) tem o mesmo perfil de observador; não há texto que diga qual é o caso nº 034
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não traz matéria sobre Pirassununga em fevereiro de 1969
   - tipo: gravacao
@@ -314,7 +314,7 @@ Relatório sôbre OANI nº **037** (formulário longo da CIOANI), do Ten Hilmár
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (ficha XXXVI - CI-037, p. 30): firme. Piraçununga (SP), 23,40p de "2-69", administrador de fazenda, possui TV, primário incompleto, habitado; "grande fonte luminosa; formato de dois pratos de boca um para o outro; côr alaranjada. Nenhum ruído; o XIOANI teria lançado flashes luminosos com uma lanterna de pilha; o OANI afastou-se"; o Boletim dá 23h40 e o relatório 23h a 23h30.
   - casos/croquis/035 (croqui da ficha CI-034) (croqui, pág. 1 (ficha CI-034)): possível. As pp. 2 a 5 deste relatório trazem, em manuscrito, "Ver Caso CIOANI Q34" e "Quem fez a declaração é o Sr. Antônio José Fiocco - Ver Caso CIOANI Q34"; a ficha CI-034 do Boletim (Piraçununga, 23,40p, administrador de fazenda, primário incompleto) tem o mesmo perfil de observador; não há texto que diga qual é o caso nº 034.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não traz matéria sobre Pirassununga em fevereiro de 1969.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não traz matéria sobre Pirassununga em fevereiro de 1969.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições das duas não citam Pirassununga nem Fiocco.
 
 #### O-002 · p. 21 · 1968-12-31

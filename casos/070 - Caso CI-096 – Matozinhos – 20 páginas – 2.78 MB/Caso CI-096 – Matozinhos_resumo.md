@@ -103,7 +103,7 @@ ocorrencias:
     nota: o mesmo relator assina os três relatórios
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo termina em 1969
   - tipo: gravacao
@@ -216,7 +216,7 @@ Relatório sôbre OANI numerado **096**, preenchido em **14/02/1971** (leitura i
   - Boletim SIOANI nº 2 (boletins/006) (fichas CI-001 a CI-070): sem correspondência. O Boletim é de agosto de 1969, anterior a este caso.
   - casos/001 e casos/003 (compilados de fichas CI) (ficha CI-096): sem correspondência. Os compilados não têm a ficha CI-096.
   - casos/065 e casos/069 (relatórios 084 e 095) (relator "Alfa Centaure"/"Centauri"): indício fraco. O mesmo relator assina os três relatórios.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo termina em 1969.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo termina em 1969.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições não citam Matozinhos.
 
 ## 4. Organizações, siglas e cargos

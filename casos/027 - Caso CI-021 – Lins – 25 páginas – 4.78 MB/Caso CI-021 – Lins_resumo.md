@@ -106,7 +106,7 @@ ocorrencias:
     nota: Lins, 1968, 22,00p, êrmo, funcionário da Prefeitura, universitário, possui TV
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não tem matérias de 1968
   - tipo: gravacao
@@ -200,7 +200,7 @@ Formulário "CIOANI – Relatório sôbre XOANI", caso nº 021, para Antônio Ro
 - **Relações:**
   - casos/001 (Casos do SIOANI de 1968) (O-005, págs. 9–10 (CI-021)): firme. Mesmo observador (Antonio Rodolfo Cantoni, funcionário da prefeitura, universitário), Lins, 22:00, casas cobertas de sapé; a ficha tem só o desenho, e este relatório traz a narração.
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-021, p. 22): firme. Lins, 1968, 22,00p, êrmo, funcionário da Prefeitura, universitário, possui TV.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não tem matérias de 1968.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não tem matérias de 1968.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. Nenhuma das duas fala de Lins ou Sabino.
 
 ## 4. Organizações, siglas e cargos

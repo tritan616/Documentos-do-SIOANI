@@ -92,7 +92,7 @@ ocorrencias:
     nota: mesmo fato (Tatuí, Praça da Cadeia, 10/10/1968, madrugada), contado por José Carlos Molitor, chefe da guarda noturna, que fazia a ronda com este observador; as duas declarações citam o apagão da iluminação pública, o rumo de Botucatu (340º) e o croquis
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não tem matérias de 1968
   - tipo: gravacao
@@ -275,7 +275,7 @@ Formulário "CIOANI – Relatório sôbre XOANI – Observação psiquiátrica",
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (fichas CI-014 e CI-015 (numa só entrada), págs. 18–19): firme. Tatuí, 2,00p, local habitado com cadeia pública e transformador; a síntese do Boletim (OANI esverdeado, parado sobre um transformador, luzes da cidade às escuras e reacendidas) é a mesma cena; o Boletim não traz a data. Divergência: o Boletim reúne esta ficha e a CI-015 numa só entrada, com "guarda-noturno"; o relatório diz que o observador era dono de um bar; o dado gravado segue o Boletim.
   - casos/022 (Caso SIOANI nº 015) (O-001, págs. 1–6 (CI-015)): firme. Mesmo fato (Tatuí, Praça da Cadeia, 10/10/1968, madrugada), contado por José Carlos Molitor, chefe da guarda noturna, que fazia a ronda com este observador; as duas declarações citam o apagão da iluminação pública, o rumo de Botucatu (340º) e o croquis.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não tem matérias de 1968.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não tem matérias de 1968.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. Nenhuma das duas fala de Tatuí.
 
 ## 4. Organizações, siglas e cargos

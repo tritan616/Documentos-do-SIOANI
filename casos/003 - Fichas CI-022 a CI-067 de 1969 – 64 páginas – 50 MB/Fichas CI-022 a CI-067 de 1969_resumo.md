@@ -1496,6 +1496,11 @@ ocorrencias:
     ref: Relatório sôbre OANI nº 061, págs. 1–30
     grau: firme
     nota: mesmo observador (Sebastião Batista Eva, operador de subestação da Cemig); o relatório não traz o dia nem o mês (diz "2ª feira") e escreve "Itaúna MG"; o relatório traz a descrição, os desenhos e a observação psiquiátrica
+  - tipo: caso
+    documento: casos/croquis/083 (croqui da ficha CI-061)
+    ref: croqui, pág. 1
+    grau: provavel
+    nota: a pasta tem só um croqui colorido, sem texto; liga-se à ficha só pelo desenho (três luzes vermelhas na cúpula e duas pontas laterais, como na síntese e no desenho da ficha)
   transcricao: completa
 organizacoes: []
 pessoas: []
@@ -1760,6 +1765,7 @@ Compilado de **35 ocorrências**, quase todas de 1969, em fichas da CIOANI: a fi
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-061, p. 42): firme. Mesmo município, data e horário.
   - casos/055 (Caso CI-061, Belo Horizonte) (Relatório sôbre OANI nº 061, págs. 1–30): firme. Mesmo observador (Sebastião Batista Eva, operador de subestação da Cemig); o relatório não traz o dia nem o mês (diz "2ª feira") e escreve "Itaúna MG"; o relatório traz a descrição, os desenhos e a observação psiquiátrica.
+  - casos/croquis/083 (croqui da ficha CI-061) (croqui, pág. 1): provável. A pasta tem só um croqui colorido, sem texto; liga-se à ficha só pelo desenho (três luzes vermelhas na cúpula e duas pontas laterais, como na síntese e no desenho da ficha).
 
 ### Presidente Prudente (2 ocorrências)
 

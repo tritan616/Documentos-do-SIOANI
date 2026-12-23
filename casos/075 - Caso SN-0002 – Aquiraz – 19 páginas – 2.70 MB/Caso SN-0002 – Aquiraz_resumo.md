@@ -95,7 +95,7 @@ ocorrencias:
     nota: os compilados não têm ficha desta ocorrência
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: não há matéria sôbre Aquiraz ou Fortaleza; o recorte do Diário da Noite citado na folha de rosto não está no acervo
   - tipo: gravacao
@@ -215,7 +215,7 @@ Apreciação final (p. 19): "Fazendo uma pesquisa entre moradores das visinhanç
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (fichas CI-001 a CI-070): sem correspondência. O Boletim não tem ficha de Aquiraz nem do Ceará; o caso é de 28/02/1969 e o relatório de abril de 1969.
   - casos/001 e casos/003 (compilados de fichas CI) (ficha SN-0002): sem correspondência. Os compilados não têm ficha desta ocorrência.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. Não há matéria sôbre Aquiraz ou Fortaleza; o recorte do Diário da Noite citado na folha de rosto não está no acervo.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. Não há matéria sôbre Aquiraz ou Fortaleza; o recorte do Diário da Noite citado na folha de rosto não está no acervo.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições não citam Aquiraz nem Fortaleza.
 
 ## 4. Organizações, siglas e cargos

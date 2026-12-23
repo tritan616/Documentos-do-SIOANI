@@ -107,9 +107,9 @@ ocorrencias:
     nota: mesmo município (Matozinhos), mesmo relator ("Alfa-Centauro"), mesma data de preenchimento (14/02/1971) e a mesma época (1969-1970); fatos diferentes
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
-    nota: o catálogo termina em junho de 1969 e não traz Matozinhos
+    nota: o catálogo é de 1969 (vai até 24/07/1969) e não traz Matozinhos
   - tipo: gravacao
     documento: gravacoes_de_depoimentos/092 e 093
     ref: gravações de 1969 (SP)
@@ -221,7 +221,7 @@ Na seção de cinematografia: câmera "Paillard-Bolex"; "segundo - 38 FTS" (38 q
   - Boletim SIOANI nº 2 (boletins/006) (fichas CI-001 a CI-070): sem correspondência. O Boletim é de agosto de 1969, anterior à preparação deste relatório; o caso, de cerca de agôsto de 1969, não tem ficha nele.
   - casos/001 e casos/003 (compilados de fichas CI) (ficha CI-097): sem correspondência. Os compilados não têm a ficha CI-097.
   - casos/070 (Caso CI-096, Matozinhos) (relatório nº 096): possível. Mesmo município (Matozinhos), mesmo relator ("Alfa-Centauro"), mesma data de preenchimento (14/02/1971) e a mesma época (1969-1970); fatos diferentes.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo termina em junho de 1969 e não traz Matozinhos.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo é de 1969 (vai até 24/07/1969) e não traz Matozinhos.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições não citam Matozinhos nem Lagoa do Chicão.
 
 ## 4. Organizações, siglas e cargos

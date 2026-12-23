@@ -106,9 +106,9 @@ ocorrencias:
     nota: os compilados não têm a ficha CI-078
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
-    nota: o catálogo termina em 12/06/1969, antes da observação; não há matéria sôbre Bocaiúva; o formulário diz que a comunicação veio pelo jornal "Estado de Minas"
+    nota: o catálogo vai até 24/07/1969, mas não há matéria sôbre Bocaiúva; o formulário diz que a comunicação veio pelo jornal "Estado de Minas"
   - tipo: gravacao
     documento: gravacoes_de_depoimentos/092 e 093
     ref: gravações de 1969 (SP)
@@ -225,7 +225,7 @@ As seções V e VI estão em branco. A seção VII (p. 22) traz uma nota manuscr
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (fichas CI-001 a CI-070): sem correspondência. O Boletim só vai até a ficha CI-070; este caso (23/06/1969, enviado em agosto) não tem ficha nele.
   - casos/001 e casos/003 (compilados de fichas CI) (ficha CI-078): sem correspondência. Os compilados não têm a ficha CI-078.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo termina em 12/06/1969, antes da observação; não há matéria sôbre Bocaiúva; o formulário diz que a comunicação veio pelo jornal "Estado de Minas".
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo vai até 24/07/1969, mas não há matéria sôbre Bocaiúva; o formulário diz que a comunicação veio pelo jornal "Estado de Minas".
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições não citam Bocaiúva.
 
 ## 4. Organizações, siglas e cargos

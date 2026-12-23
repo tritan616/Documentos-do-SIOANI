@@ -117,7 +117,7 @@ ocorrencias:
     nota: descreve o mesmo avistamento, de "JAIME GARAVELLO, comerciante", "13/3/69 - 19,40", e cita também o que viu um tal Leonardo e o capim amassado em 3 m por 4 m; escreve 13/3 e 19h40, e o relatório e o Boletim, 14/03 e 19h50
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não traz matéria sobre este fato de 14/03/1969
   - tipo: gravacao
@@ -252,7 +252,7 @@ Relatório sôbre OANI nº **032** (formulário longo da CIOANI), preenchido em 
   - casos/003 (Casos do SIOANI de 1969) (O-001, págs. 1–2 (ficha CI-032)): firme. Mesmo observador (o industrial Jayme Garavello, que a ficha escreve Jaime Caravelo), Lins, 14/03/1969, 19:50; a ficha traz a síntese datilografada do relatório ("discal, como dois pratos unidos pela base; duas antenas iluminadas") e o desenho.
   - Boletim SIOANI nº 2 (boletins/006) (ficha XXXII - CI-032, p. 27): firme. Lins (SP), 19,50p de 14-3-69, industrial, secundário, local habitado, "campo de futebol"; "OANI com formato de dois pratos de boca um para o outro", plataforma circular e duas antenas luminosas; o Boletim deixa a TV em branco e o relatório diz que o observador assistia à televisão.
   - este mesmo PDF (p. 21 (carta de Jairo Goffi, em Lins, a um major)): firme. Descreve o mesmo avistamento, de "JAIME GARAVELLO, comerciante", "13/3/69 - 19,40", e cita também o que viu um tal Leonardo e o capim amassado em 3 m por 4 m; escreve 13/3 e 19h40, e o relatório e o Boletim, 14/03 e 19h50.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não traz matéria sobre este fato de 14/03/1969.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não traz matéria sobre este fato de 14/03/1969.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições das duas não citam Lins, Garavello nem Goffi.
 
 ## 4. Organizações, siglas e cargos

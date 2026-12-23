@@ -67,7 +67,7 @@ ocorrencias:
     nota: Jaú (SP), 22,40p de 24-3-69, almoxarife, possui TV, secundário, habitado; "OANI com formato de um chapéu; parte inferior circular (plataforma); parte superior com dois andares de fileiras de parabrisas"
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não traz matéria ligada a esta ficha
   - tipo: gravacao
@@ -139,7 +139,7 @@ Uma só página: a fotografia de um **cartão com um croqui**, sem nenhum texto.
 - **Relações:**
   - casos/003 (Casos do SIOANI de 1969) (O-031, págs. 53–54 (CI-055)): provável. O desenho (disco achatado com duas fileiras de janelas, em forma de chapéu) é o da ficha; o croqui, porém, não tem texto que o ligue à ficha.
   - Boletim SIOANI nº 2 (boletins/006) (ficha LIV - CI-055, p. 39): provável. Jaú (SP), 22,40p de 24-3-69, almoxarife, possui TV, secundário, habitado; "OANI com formato de um chapéu; parte inferior circular (plataforma); parte superior com dois andares de fileiras de parabrisas".
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não traz matéria ligada a esta ficha.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não traz matéria ligada a esta ficha.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições das duas não falam deste caso.
 
 ## 4. Organizações, siglas e cargos

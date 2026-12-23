@@ -113,7 +113,7 @@ ocorrencias:
     nota: mesmo município, mas o fato é outro, de 1969
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo termina em 1969, antes do fato; o relatório diz que a comunicação veio por notícia de jornal, que não está no acervo
   - tipo: gravacao
@@ -235,7 +235,7 @@ Fotografia, cinematografia e exame pericial do local: "Não"; solo: "Firme". As 
   - Boletim SIOANI nº 2 (boletins/006) (fichas CI-001 a CI-070): sem correspondência. O Boletim é de agosto de 1969, anterior a este caso (março de 1970).
   - casos/001 e casos/003 (compilados de fichas CI) (ficha CI-088): sem correspondência. Os compilados não têm a ficha CI-088.
   - casos/croquis/057 (croqui da ficha CI-063, Caconde) (ficha CI-063): sem correspondência. Mesmo município, mas o fato é outro, de 1969.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo termina em 1969, antes do fato; o relatório diz que a comunicação veio por notícia de jornal, que não está no acervo.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo termina em 1969, antes do fato; o relatório diz que a comunicação veio por notícia de jornal, que não está no acervo.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições não citam Caconde.
 
 ## 4. Organizações, siglas e cargos

@@ -95,7 +95,7 @@ ocorrencias:
     nota: Tietê, 02/07/1969, 15,00p, habitado, professor e dentista, não possui TV
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: nenhuma matéria cita Mineiros do Tietê
   - tipo: gravacao
@@ -183,7 +183,7 @@ Relatório sôbre OANI nº **022** (formulário longo da CIOANI), preenchido em 
 - **Relações:**
   - casos/003 (Casos do SIOANI de 1969) (O-011, págs. 13–14 (CI-022)): firme. Mesmo observador (Jackel Roque, professor e dentista), Tietê, 15:00 e a mesma forma oval com listras; a ficha dá 02/07/1969 e este relatório dá 20 de julho, ano não escrito, cerca de 10 anos antes de 12/01/1969.
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-022, p. 22): firme. Tietê, 02/07/1969, 15,00p, habitado, professor e dentista, não possui TV.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. Nenhuma matéria cita Mineiros do Tietê.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. Nenhuma matéria cita Mineiros do Tietê.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As gravações citam o município de Tietê, mas tratam de outro fato.
 
 ## 4. Organizações, siglas e cargos

@@ -113,7 +113,7 @@ ocorrencias:
     nota: 'mesmo município, mas o fato é outro: a CI-055 é de 24/03/1969, 22:40, com almoxarife'
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: não se achou matéria sobre Jaú; o relatório diz que a comunicação veio pelo Jornal de São Paulo, mas esse recorte não está no catálogo
   - tipo: gravacao
@@ -241,7 +241,7 @@ As seções V (fotografia, cinematografia, exame do local), VI (efeitos) e VII (
   - Boletim SIOANI nº 2 (boletins/006) (ficha LV - CI-056, p. 39): firme. Jaú (SP), 0,30p de 1968, alfaiate, primário incompleto, com TV, lugar habitado, fábricas, casas, alta e baixa tensão; "OANI com formato elíptico; amarelo-claro brilhante", com desenho de elipse com pequenos traços diagonais; o relatório diz amarelo côr de ouro, ovalado, e hora 24:30.
   - casos/001 (Fichas CI-001 a CI-056 de 1968) (O-004, págs. 7–8 (ficha CI-056)): firme. Mesmo observador (Geraldo Mor de Almeida, alfaiate), Jaú, 1968, 00:30; a ficha traz a descrição resumida do relatório.
   - casos/croquis/051 (Croqui da ficha CI-055, Jaú) (ficha CI-055): sem correspondência. Mesmo município, mas o fato é outro: a CI-055 é de 24/03/1969, 22:40, com almoxarife.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. Não se achou matéria sobre Jaú; o relatório diz que a comunicação veio pelo Jornal de São Paulo, mas esse recorte não está no catálogo.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. Não se achou matéria sobre Jaú; o relatório diz que a comunicação veio pelo Jornal de São Paulo, mas esse recorte não está no catálogo.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições não citam Geraldo Mor de Almeida nem Jaú.
 
 ## 4. Organizações, siglas e cargos

@@ -121,7 +121,7 @@ ocorrencias:
     nota: os compilados não têm a ficha CI-084
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo começa em 22/03/1969, depois do recorte, e não traz Santo André
   - tipo: gravacao
@@ -235,7 +235,7 @@ Relatório sôbre OANI (formulário longo da CIOANI), numerado **084**, preenchi
   - recorte "UH-São Paulo", 18/03/1969, p. 20 desta pasta ("Era mesmo um disco voador?"): firme. Mesmo observador, mesma cidade, mesmo fato.
   - Boletim SIOANI nº 2 (boletins/006) (fichas CI-001 a CI-070): sem correspondência. O Boletim só vai até a CI-070 e não tem ficha para este caso.
   - casos/001 e casos/003 (compilados de fichas CI) (ficha CI-084): sem correspondência. Os compilados não têm a ficha CI-084.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo começa em 22/03/1969, depois do recorte, e não traz Santo André.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo começa em 22/03/1969, depois do recorte, e não traz Santo André.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições não citam Santo André nem Sergio Apolonio.
 
 ## 4. Organizações, siglas e cargos

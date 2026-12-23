@@ -86,7 +86,7 @@ ocorrencias:
     nota: Bauru, 27/08/1968, 23,00p, médico veterinário, universitária, possui TV
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não tem matérias de 1968
   - tipo: gravacao
@@ -213,7 +213,7 @@ A p. 5 tem "- Bauru -" no alto, uma anotação à direita ("23:00 // dia / imóv
 - **Relações:**
   - casos/001 (Casos do SIOANI de 1968) (O-012, págs. 27–28 (CI-007)): firme. Mesmo observador (Dr. Osório de Freitas), mesma igreja de Santa Terezinha, 23 h e a mesma narração; a ficha do 001 é o resumo, aqui está o relatório completo.
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-007, p. 15): firme. Bauru, 27/08/1968, 23,00p, médico veterinário, universitária, possui TV.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não tem matérias de 1968.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não tem matérias de 1968.
   - gravacoes_de_depoimentos/092 e 093 (casos de Bauru de 13/05/1969): sem correspondência. Mesma cidade; a gravação trata de um fenômeno de 1969.
 
 ## 4. Organizações, siglas e cargos

@@ -106,9 +106,9 @@ ocorrencias:
     nota: os dois compilados não têm a ficha CI-070 (o de 1969 vai só até a CI-067); o dado vem do Boletim nº 2
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
-    nota: o catálogo termina em 12/06/1969, antes da observação; não há matéria sobre Jales
+    nota: o catálogo vai até 24/07/1969, mas não há matéria sobre Jales
   - tipo: gravacao
     documento: gravacoes_de_depoimentos/092 e 093
     ref: gravações de 1969 (SP)
@@ -230,7 +230,7 @@ As seções V (p. 16) e VI (pp. 17 e 18) estão em branco, assim como a seção 
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (ficha LIX [sic, por LXIX] - CI-070, p. 46): firme. Jales (SP), 0,30p de 1-7-69, doméstica, primário incompleto, com TV, lugar êrmo, casas; "objeto luminoso; parou na vertical de uma casa e começou a descer, ficando a cêrca de uns 800m; parte central verde e bordos azuis; formato de uma bacia [...] Após 15 minutos uma luz vermelha tamanho das de lanterna, começou a movimentar-se no local (distância 500m do observador)"; o relatório diz 1500 m para a luz vermelha.
   - casos/001 e casos/003 (compilados de fichas CI) (ficha CI-070): sem correspondência. Os dois compilados não têm a ficha CI-070 (o de 1969 vai só até a CI-067); o dado vem do Boletim nº 2.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo termina em 12/06/1969, antes da observação; não há matéria sobre Jales.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo vai até 24/07/1969, mas não há matéria sobre Jales.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições não citam Jales nem a família Pessoa.
 
 ## 4. Organizações, siglas e cargos

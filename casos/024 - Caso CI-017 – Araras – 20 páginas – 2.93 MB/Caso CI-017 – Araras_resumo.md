@@ -97,7 +97,7 @@ ocorrencias:
     nota: 'Araras, 1955, 14,00p, local habitado; CI-017 agricultor, secundário, possui TV; CI-018 comerciário, nível médio, não possui TV. Divergência: o Boletim diz que o observador possui TV; o relatório (pasta 024, p. 4) diz que na época do fato, em 1955, não possuía; o dado gravado segue o Boletim'
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não tem matérias de 1955; o relatório cita artigos do jornal de Araras e programas da rádio local do redator José Schimdt, que não estão no acervo
   - tipo: gravacao
@@ -190,7 +190,7 @@ Relatório sôbre OANI nº **017** (formulário longo da CIOANI), preenchido em 
 - **Relações:**
   - casos/025 (Caso SIOANI nº 018) (O-001, págs. 1–20 (CI-018)): firme. Mesmo fato, contado por o filho, Arnaldo Aagaard Mathiesen: Araras, tarde de 1955, objeto metálico oval de 30 m com cúpula, visto da Fazenda Paineiras, a 250 m, que desceu, pairou, subiu e partiu na horizontal.
   - Boletim SIOANI nº 2 (boletins/006) (fichas CI-017 e CI-018, p. 20): firme. Araras, 1955, 14,00p, local habitado; CI-017 agricultor, secundário, possui TV; CI-018 comerciário, nível médio, não possui TV. Divergência: o Boletim diz que o observador possui TV; o relatório (pasta 024, p. 4) diz que na época do fato, em 1955, não possuía; o dado gravado segue o Boletim.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não tem matérias de 1955; o relatório cita artigos do jornal de Araras e programas da rádio local do redator José Schimdt, que não estão no acervo.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não tem matérias de 1955; o relatório cita artigos do jornal de Araras e programas da rádio local do redator José Schimdt, que não estão no acervo.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. Nenhuma das duas fala de Araras.
 
 ## 4. Organizações, siglas e cargos

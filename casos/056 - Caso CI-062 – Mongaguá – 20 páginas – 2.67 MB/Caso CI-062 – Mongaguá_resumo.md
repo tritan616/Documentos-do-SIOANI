@@ -98,7 +98,7 @@ ocorrencias:
     nota: os dois compilados não têm a ficha CI-062; o dado vem do Boletim nº 2
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: não se achou matéria sobre Mongaguá; a observação é de mais de dez anos antes
   - tipo: gravacao
@@ -218,7 +218,7 @@ A seção V está em branco, mas no pé da p. 16 há um desenho a lápis: um gra
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (ficha LXI - CI-062, p. 42): firme. Mongaguá (SP), 22,00p, pintor e eletricista, universitário, com TV, lugar habitado, rodovias e ferrovias; "fonte luminosa alaranjada; formato elíptico", "sôbre o mar, quase ao nível das águas", "tamanho de 3 luas cheias"; o Boletim não traz data nem ano; o relatório dá ± 1955 a 1956.
   - casos/001 e casos/003 (compilados de fichas CI) (ficha CI-062): sem correspondência. Os dois compilados não têm a ficha CI-062; o dado vem do Boletim nº 2.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. Não se achou matéria sobre Mongaguá; a observação é de mais de dez anos antes.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. Não se achou matéria sobre Mongaguá; a observação é de mais de dez anos antes.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições não citam Mongaguá, Itanhaém nem o observador.
 
 ## 4. Organizações, siglas e cargos

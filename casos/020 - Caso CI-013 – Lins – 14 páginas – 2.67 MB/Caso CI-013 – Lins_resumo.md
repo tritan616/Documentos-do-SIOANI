@@ -100,7 +100,7 @@ ocorrencias:
     nota: não é o mesmo fato, mas a p. 10 deste relatório anota as marcas de calçado de 25/08, de madrugada, como "comprovação do relato de D. Maria (Sanatório Clemente Ferreira)", com Job Silva, a esposa e o Ten Ney como testemunhas das marcas; a ligação está escrita no documento
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não tem matérias de 1968
   - tipo: gravacao
@@ -285,7 +285,7 @@ Formulário "CIOANI – Relatório sôbre XOANI – Observação psiquiátrica",
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-013, p. 18): firme. Lins, 06/10/1968, 24,00p, habitado, cozinheiro, primário incompleto, não possui TV.
   - casos/015 (Caso SIOANI nº 006) (O-004, p. 9 (recorte "Discos continuam rondando Lins")): firme. O recorte traz o mesmo paciente, Leôncio Nunes Viana, cozinheiro de 44 anos, leito 59 do sanatório, com o farol amarelo na janela e o globo iluminado, a 150 m, com três pessoas de branco ao lado.
   - casos/015 (Caso SIOANI nº 006) (O-001, págs. 1–8 (Maria José Cintra, 25/08/1968)): firme. Não é o mesmo fato, mas a p. 10 deste relatório anota as marcas de calçado de 25/08, de madrugada, como "comprovação do relato de D. Maria (Sanatório Clemente Ferreira)", com Job Silva, a esposa e o Ten Ney como testemunhas das marcas; a ligação está escrita no documento.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não tem matérias de 1968.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não tem matérias de 1968.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. Nenhuma das duas fala de Lins.
 
 ## 4. Organizações, siglas e cargos

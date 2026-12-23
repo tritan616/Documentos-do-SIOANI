@@ -66,7 +66,7 @@ ocorrencias:
     nota: Franco da Rocha (SP), 19,45p de 14-5-69, prefeito de Franco da Rocha, possui TV, primário, local mata; "fonte luminosa circular; no centro alaranjado e na periferia avermelhado"
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não traz matéria ligada a esta ficha
   - tipo: gravacao
@@ -138,7 +138,7 @@ Uma só página: a fotografia de um **cartão com um croqui**, sem nenhum texto.
 - **Relações:**
   - casos/003 (Casos do SIOANI de 1969) (O-028, págs. 47–48 (CI-052)): provável. As côres (centro alaranjado, periferia avermelhada) combinam com as do croqui; o croqui, porém, não tem texto que o ligue à ficha.
   - Boletim SIOANI nº 2 (boletins/006) (ficha LI - CI-052, p. 37): provável. Franco da Rocha (SP), 19,45p de 14-5-69, prefeito de Franco da Rocha, possui TV, primário, local mata; "fonte luminosa circular; no centro alaranjado e na periferia avermelhado".
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não traz matéria ligada a esta ficha.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não traz matéria ligada a esta ficha.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições das duas não falam deste caso.
 
 ## 4. Organizações, siglas e cargos

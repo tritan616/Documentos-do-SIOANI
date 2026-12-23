@@ -67,7 +67,7 @@ ocorrencias:
     nota: Piracicaba (SP), 22,30p de 5-1-68, desenhista, possui TV, universitário; "OANI visto a grande distância. Globo vermelho central ligando duas espécies de plataforma (prateadas)"
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não traz matéria ligada a esta ficha
   - tipo: gravacao
@@ -139,7 +139,7 @@ Uma só página: a fotografia de um **cartão com um croqui**, sem nenhum texto.
 - **Relações:**
   - casos/001 (Documentos de casos do SIOANI de 1968) (O-003, págs. 5–6 (CI-049)): provável. O desenho da ficha, círculo central ligado a duas formas trapezoidais de cada lado ("gravata-borboleta"), é do mesmo tipo da forma rosa do croqui; o croqui, porém, não tem texto que o ligue à ficha.
   - Boletim SIOANI nº 2 (boletins/006) (ficha XLVIII - CI-049, p. 36): provável. Piracicaba (SP), 22,30p de 5-1-68, desenhista, possui TV, universitário; "OANI visto a grande distância. Globo vermelho central ligando duas espécies de plataforma (prateadas)".
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não traz matéria ligada a esta ficha.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não traz matéria ligada a esta ficha.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições das duas não falam deste caso.
 
 ## 4. Organizações, siglas e cargos

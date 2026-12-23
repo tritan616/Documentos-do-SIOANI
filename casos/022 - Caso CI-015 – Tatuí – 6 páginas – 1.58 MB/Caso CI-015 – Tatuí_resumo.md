@@ -87,7 +87,7 @@ ocorrencias:
     nota: 'Tatuí, 2,00p, cadeia pública, "formato de um Karman-Guia, parado sôbre um transformador" e "guarda-noturno" (aqui, chefe da guarda noturna); o Boletim não traz a data. Divergência: o Boletim reúne esta ficha e a CI-014 numa só entrada, com "guarda-noturno"; o relatório diz chefe da guarda noturna; o dado gravado segue o Boletim'
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não tem matérias de 1968
   - tipo: gravacao
@@ -237,7 +237,7 @@ Planta do cruzamento da Rua José Bonifácio com a Rua 7 de Maio e a Rua Cel. Be
 - **Relações:**
   - casos/021 (Caso SIOANI nº 014) (O-001, págs. 1–10 (CI-014)): firme. Mesmo fato (Tatuí, Praça da Cadeia, 10/10/1968, madrugada), contado por Orlando Paulino da Cruz, que fazia a ronda com este observador; as duas declarações citam o apagão da iluminação pública, o rumo de Botucatu (340º) e o croquis.
   - Boletim SIOANI nº 2 (boletins/006) (fichas CI-014 e CI-015 (numa só entrada), págs. 18–19): firme. Tatuí, 2,00p, cadeia pública, "formato de um Karman-Guia, parado sôbre um transformador" e "guarda-noturno" (aqui, chefe da guarda noturna); o Boletim não traz a data. Divergência: o Boletim reúne esta ficha e a CI-014 numa só entrada, com "guarda-noturno"; o relatório diz chefe da guarda noturna; o dado gravado segue o Boletim.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não tem matérias de 1968.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não tem matérias de 1968.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. Nenhuma das duas fala de Tatuí.
 
 ## 4. Organizações, siglas e cargos

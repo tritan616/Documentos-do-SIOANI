@@ -86,7 +86,7 @@ ocorrencias:
     nota: Bauru, 1968, êrmo, guarda-noturno, primária; o Boletim traz a data 1968-10-01, que não combina com o relatório de 19/09/1968
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não tem matérias de 1968
   - tipo: gravacao
@@ -217,7 +217,7 @@ Todos os versos têm "Rel 004" e a rubrica do relator.
 - **Relações:**
   - casos/001 (Casos do SIOANI de 1968) (O-010, págs. 23–24 (CI-004)): firme. Mesmo observador (o guarda-noturno de Bauru), mesmo local (central elétrica) e a mesma narração palavra por palavra; a ficha do 001 não dá o dia certo.
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-004, p. 14): firme. Bauru, 1968, êrmo, guarda-noturno, primária; o Boletim traz a data 1968-10-01, que não combina com o relatório de 19/09/1968.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não tem matérias de 1968.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não tem matérias de 1968.
   - gravacoes_de_depoimentos/092 e 093 (casos de Bauru de 13/05/1969): sem correspondência. Mesma cidade; a gravação trata de um fenômeno de 1969.
 
 ## 4. Organizações, siglas e cargos

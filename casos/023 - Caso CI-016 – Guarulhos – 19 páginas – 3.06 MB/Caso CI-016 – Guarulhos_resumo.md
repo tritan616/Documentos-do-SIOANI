@@ -97,7 +97,7 @@ ocorrencias:
     nota: 'Guarulhos, 20,40p, habitado, comerciante, primário, possui TV; "OANI com grande plataforma aluminisada e circular; cúpula superior alaranjada; cúpula inferior irisada", que é o que este relatório descreve (o Boletim traz a data em branco). Divergência: o Boletim diz "comerciante" e o relatório diz farmacêutico, com farmácia própria; o dado gravado segue o Boletim'
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não tem matérias de 1968; o relatório diz que o fato foi noticiado na TV-4 (Canal 4), à noite
   - tipo: gravacao
@@ -224,7 +224,7 @@ Relatório sobre OANI nº **016** (formulário longo da CIOANI, "Relatório padr
 - **Tripulantes:** não
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-016, p. 19): firme. Guarulhos, 20,40p, habitado, comerciante, primário, possui TV; "OANI com grande plataforma aluminisada e circular; cúpula superior alaranjada; cúpula inferior irisada", que é o que este relatório descreve (o Boletim traz a data em branco). Divergência: o Boletim diz "comerciante" e o relatório diz farmacêutico, com farmácia própria; o dado gravado segue o Boletim.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não tem matérias de 1968; o relatório diz que o fato foi noticiado na TV-4 (Canal 4), à noite.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não tem matérias de 1968; o relatório diz que o fato foi noticiado na TV-4 (Canal 4), à noite.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. Nenhuma das duas fala de Guarulhos; a declaração gravada em 20/11/1968 a que o relatório se refere não está no acervo.
 
 ## 4. Organizações, siglas e cargos

@@ -69,7 +69,7 @@ ocorrencias:
     nota: Fazenda Jaraguá (MG), 15,00p, militar, primário incompleto, não possui TV, êrmo, lagoa, rio, estrada; "OANI semelhante a um carrossel" e seres "semelhantes aos humanos"; os desenhos têm o número 040, mas nenhum texto que os ligue à ficha
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não traz matéria ligada a esta ficha
   - tipo: gravacao
@@ -138,7 +138,7 @@ Duas folhas com **desenhos a lápis do rosto de um homem barbudo, de cabelos lon
 - **Tripulantes:** sim
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (ficha IXL - CI-040, p. 31): provável. Fazenda Jaraguá (MG), 15,00p, militar, primário incompleto, não possui TV, êrmo, lagoa, rio, estrada; "OANI semelhante a um carrossel" e seres "semelhantes aos humanos"; os desenhos têm o número 040, mas nenhum texto que os ligue à ficha.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não traz matéria ligada a esta ficha.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não traz matéria ligada a esta ficha.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições das duas não falam deste caso.
 
 ## 4. Organizações, siglas e cargos

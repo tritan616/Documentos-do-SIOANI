@@ -109,7 +109,7 @@ ocorrencias:
     nota: mesmo relator ("Alfa-Centauro"), mesmo estado e época de preenchimento
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo termina em 1969
   - tipo: gravacao
@@ -228,7 +228,7 @@ Marcas: "uma marca redonda onde esteve o foco de luz - formada por uma camada fi
   - casos/001 e casos/003 (compilados de fichas CI) (ficha CI-098): sem correspondência. Os compilados não têm a ficha CI-098.
   - casos/031 e casos/055 (Belo Horizonte, 1968 e 1969) (fichas CI-030 e CI-061): sem correspondência. Mesmo município, mas fatos de outros anos.
   - casos/070 e casos/071 (Matozinhos) (relatórios 096 e 097): indício fraco. Mesmo relator ("Alfa-Centauro"), mesmo estado e época de preenchimento.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo termina em 1969.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo termina em 1969.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições não citam Belo Horizonte, 1970.
 
 ## 4. Organizações, siglas e cargos

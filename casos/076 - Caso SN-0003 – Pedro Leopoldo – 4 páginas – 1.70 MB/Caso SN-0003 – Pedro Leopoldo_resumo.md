@@ -112,7 +112,7 @@ ocorrencias:
     nota: os compilados não têm ficha desta ocorrência
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: não há matéria sôbre Pedro Leopoldo nem sôbre o soldado capturado
   - tipo: gravacao
@@ -203,7 +203,7 @@ Esta pasta não é um formulário: é um **relatório livre**, datilografado em 
   - casos/067 e casos/068 (relatórios 090 e 091) (relator "1S Miranda"): indício fraco. A p. 1 é assinada por "1S", provavelmente o mesmo "1S Miranda" que assina aqueles relatórios (leitura incerta).
   - Boletim SIOANI nº 2 (boletins/006) (fichas CI-001 a CI-070): sem correspondência. O Boletim não tem ficha deste caso; a p. 1 diz que o autor não tem ligação com a CICOANI de Belo Horizonte.
   - casos/001 e casos/003 (compilados de fichas CI) (sem ficha): sem correspondência. Os compilados não têm ficha desta ocorrência.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. Não há matéria sôbre Pedro Leopoldo nem sôbre o soldado capturado.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. Não há matéria sôbre Pedro Leopoldo nem sôbre o soldado capturado.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições não citam Pedro Leopoldo nem Bebedouro.
 
 ## 4. Organizações, siglas e cargos

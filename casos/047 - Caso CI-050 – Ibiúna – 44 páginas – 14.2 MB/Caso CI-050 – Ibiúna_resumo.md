@@ -137,7 +137,7 @@ ocorrencias:
     nota: mesmo município, mesmo período (aparições de março a abril de 1969), mas fatos e testemunhas diferentes; o advogado Edgard Rosa dos cartões da pasta 050 é também citado como testemunha na pasta 039 (Dr. Edgar Rosa, advogado)
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: não se achou matéria sobre esta observação, de 07/06/1969, nem sobre o capim queimado em Ibiúna
   - tipo: gravacao
@@ -283,7 +283,7 @@ Atlético, cuidados bons, orientação completa, contato normal, não demonstra 
   - casos/003 (Casos do SIOANI de 1969) (O-027, págs. 45–46 (ficha CI-050)): firme. Mesmo observador (Nobutoshi Kaneko, comerciante), Ibiúna, 07/06/1969, 02:00; a ficha traz a síntese datilografada do relatório.
   - Boletim SIOANI nº 2 (boletins/006) (ficha IL - CI-050, p. 36): firme. Ibiúna (SP), 2,00p de 7-6-69, comerciante, possui TV, ginasial completo no Japão, vila não habitada, casa, subestação elétrica e campo de basebol; "fonte luminosa parecendo um parabrisa dividido em partes retangulares; bastante grande, para a distância de observação"; o desenho da ficha tem cotas de 2 m e 8 m; o Boletim diz "vila não habitada" e o relatório marca "habitado".
   - casos/039 (Caso CI-038, Ibiúna) (relatório sôbre OANI nº 038): indício fraco. Mesmo município, mesmo período (aparições de março a abril de 1969), mas fatos e testemunhas diferentes; o advogado Edgard Rosa dos cartões da pasta 050 é também citado como testemunha na pasta 039 (Dr. Edgar Rosa, advogado).
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. Não se achou matéria sobre esta observação, de 07/06/1969, nem sobre o capim queimado em Ibiúna.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. Não se achou matéria sobre esta observação, de 07/06/1969, nem sobre o capim queimado em Ibiúna.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. A gravação 092 trata de Ibiúna em março de 1969; não cita Kaneko nem a observação de junho.
 
 ## 4. Organizações, siglas e cargos

@@ -99,7 +99,7 @@ ocorrencias:
     nota: Bauru, 1968, 21,30p e 22,00p, guarda-civil, primária
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não tem matérias de 1968
   - tipo: gravacao
@@ -230,7 +230,7 @@ Relatório ONI nº **003**, da Quarta Zona Aérea, preenchido em **19/09/1968**,
 - **Relações:**
   - casos/001 (Casos do SIOANI de 1968) (O-009, págs. 18–22 (CI-003)): firme. Mesmo observador (guarda-civil Osório de Oliveira), mesmo local (Vila Antártica, fábrica de cerveja) e mesmo horário (21:30 a 22:00); a ficha CI-003 diz só "1968" e o nome completo está só aqui.
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-003, p. 13): firme. Bauru, 1968, 21,30p e 22,00p, guarda-civil, primária.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não tem matérias de 1968.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não tem matérias de 1968.
   - gravacoes_de_depoimentos/092 e 093 (casos de Bauru de 13/05/1969): sem correspondência. Mesma cidade; a gravação trata de um fenômeno de 1969.
 
 ## 4. Organizações, siglas e cargos

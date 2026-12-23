@@ -89,7 +89,7 @@ ocorrencias:
     nota: três recortes sobre o mesmo avistamento por Cássio Vendramini, às 6h30 de sábado (o ofício diz 6h12), com o jornal Correio da Sorocabana como fonte; a Imparcial diz que o sr. Vendramini é proprietário do Mini Lanches
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: não se achou no catálogo matéria sobre este avistamento de Presidente Prudente
   - tipo: gravacao
@@ -186,7 +186,7 @@ Croqui a lápis, com orientação (E, N, S, W), das ruas do centro (Av. Coronel 
   - casos/003 (Casos do SIOANI de 1969) (O-019, págs. 29–30 (ficha CI-039)): firme. Mesma cidade, mesma hora (06:12) e mesmos observadores (na ficha a linha dos nomes está ilegível na cópia; os nomes Antonio Gulin e Cássio Vendramini vêm deste ofício e foram gravados na ficha); a ficha traz a data 24-4-69 e o ofício, a lápis vermelho, 26/04/69.
   - Boletim SIOANI nº 2 (boletins/006) (ficha XXXVIII - CI-039, p. 31): firme. Presidente Prudente (SP), 6,12p de 24-4-69, comerciante, possui TV, habitado, cidade; "fonte luminosa intensa (alaranjado) sobrevoando a cidade. Narrado por várias pessoas"; o desenho da ficha é um oval com a anotação "COR LARANJA".
   - este mesmo PDF (p. 3 (Notícias Populares, 28/04/1969; Última Hora, carimbo de 28 ABR 69; Imparcial, 26/04/1969)): firme. Três recortes sobre o mesmo avistamento por Cássio Vendramini, às 6h30 de sábado (o ofício diz 6h12), com o jornal Correio da Sorocabana como fonte; a Imparcial diz que o sr. Vendramini é proprietário do Mini Lanches.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. Não se achou no catálogo matéria sobre este avistamento de Presidente Prudente.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. Não se achou no catálogo matéria sobre este avistamento de Presidente Prudente.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições das duas não citam Presidente Prudente, Gulin nem Vendramini.
 
 ## 4. Organizações, siglas e cargos

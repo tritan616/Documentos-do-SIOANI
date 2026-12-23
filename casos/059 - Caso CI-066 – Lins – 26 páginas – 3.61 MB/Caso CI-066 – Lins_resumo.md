@@ -111,7 +111,7 @@ ocorrencias:
     nota: mesmo município, data (11/02/1969) e hora; a ficha não traz o nome do observador, que só consta aqui
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: não se achou matéria sobre Lins
   - tipo: gravacao
@@ -235,7 +235,7 @@ A seção V (p. 17) está em branco. Na seção VI (p. 18) só há resposta nos 
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (ficha LXV - CI-066, p. 44): firme. Lins (SP), 21,00p de 11-2-69, militar, universitário, com TV, lugar habitado, casas; "parecia um satélite: núcleo azulado, emitia luz branca; movimentos amplos e bruscos", com desenho de um clarão em estrela e a nota "facho forte de luz branca virando para diversas direções"; o relatório diz 11/MAR/69, movimento retilíneo uniforme e foco intermitente, sem movimentos bruscos.
   - casos/003 (Fichas CI-022 a CI-067 de 1969) (O-005, pág. 4 (ficha CI-066)): firme. Mesmo município, data (11/02/1969) e hora; a ficha não traz o nome do observador, que só consta aqui.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. Não se achou matéria sobre Lins.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. Não se achou matéria sobre Lins.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições não citam Lins nem Fazenda São Domingos.
 
 ## 4. Organizações, siglas e cargos

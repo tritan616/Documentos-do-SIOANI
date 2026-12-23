@@ -100,7 +100,7 @@ ocorrencias:
     nota: o Boletim é de 1969; este caso é de 1970
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: nenhuma matéria cita Agudos, a Rodovia Marechal Rondon ou estudantes; os recortes são de 1969 e este fato é de agosto de 1970
   transcricao: completa
@@ -169,7 +169,7 @@ Todos têm o carimbo **CONFIDENCIAL** ou **RESERVADO** e o carimbo circular da D
 - **Relações:**
   - gravacoes_de_depoimentos/092 e 093 (depoimentos de Bauru e Agudos, 13/05/1969): sem correspondência. Mesma região (Bauru e Agudos), mas o fato da gravação é de 13/05/1969 e este é de 21/08/1970.
   - Boletim SIOANI nº 2 (boletins/006) (fichas CI de Bauru): sem correspondência. O Boletim é de 1969; este caso é de 1970.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. Nenhuma matéria cita Agudos, a Rodovia Marechal Rondon ou estudantes; os recortes são de 1969 e este fato é de agosto de 1970.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. Nenhuma matéria cita Agudos, a Rodovia Marechal Rondon ou estudantes; os recortes são de 1969 e este fato é de agosto de 1970.
 
 ## 4. Organizações, siglas e cargos
 

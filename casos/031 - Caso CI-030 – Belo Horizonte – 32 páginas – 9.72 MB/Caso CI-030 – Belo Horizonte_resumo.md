@@ -141,7 +141,7 @@ ocorrencias:
     nota: 'anexo da pesquisa, com o movimento de aeronaves em SBBH nas primeiras 9 horas (Z) de 25/12/1968: três movimentos, às 0013Z, 0202Z e 0834Z; a hora do relatório (04:30), se a hora local for a Z menos 3 horas (conta nossa), seria 0730Z, e a Parte não liga nenhum deles ao objeto'
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não tem matérias de 1968 nem de janeiro de 1969
   - tipo: gravacao
@@ -299,7 +299,7 @@ Escrito a tinta azul e assinado em Belo Horizonte, 29 de janeiro de 1969: na mad
   - Boletim SIOANI nº 2 (boletins/006) (ficha XXIX - CI-030, p. 26): firme. Belo Horizonte (MG), 4,30p de 24-12-68, corretor de imóveis, possui TV, universitário, local habitado; "fontes luminosas azuis deslocando-se com grande velocidade" e mudanças de cor para prateada e alaranjada, 20 minutos; o desenho da ficha traz dois círculos lado a lado com a nota "AMBAS COR AZUL"; o Boletim escreve a data 24-12-68 e o relatório 25/12/1968.
   - este mesmo PDF (p. 31 (Diário de S. Paulo, carimbo de 4 JAN 69; Diário de Notícias, Rio de Janeiro, carimbo de 5 JAN 69)): firme. São as notas de jornal que deram origem à pesquisa, com o mesmo observador, o mesmo endereço (Rua Síria, 74), os dois objetos luminosos azuis, o V e o achatamento nos polos; os jornais dizem "quase cinco horas" e "bola de futebol", e o Diário de S. Paulo dá 44 anos de idade (o relatório diz 45).
   - este mesmo PDF (p. 4 (Parte nº 016/NPV/69, de 29/01/1969)): firme. Anexo da pesquisa, com o movimento de aeronaves em SBBH nas primeiras 9 horas (Z) de 25/12/1968: três movimentos, às 0013Z, 0202Z e 0834Z; a hora do relatório (04:30), se a hora local for a Z menos 3 horas (conta nossa), seria 0730Z, e a Parte não liga nenhum deles ao objeto.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não tem matérias de 1968 nem de janeiro de 1969.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não tem matérias de 1968 nem de janeiro de 1969.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. Nenhuma das duas fala de Belo Horizonte.
 
 ## 4. Organizações, siglas e cargos

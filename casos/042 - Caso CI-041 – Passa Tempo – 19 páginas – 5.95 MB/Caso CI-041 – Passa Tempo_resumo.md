@@ -111,7 +111,7 @@ ocorrencias:
     nota: o mesmo nome e a mesma cidade aparecem na relação de informantes de 1970; Faleiro também assina o relatório do caso de 1970 da pasta 079
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não traz matéria sobre Passa Tempo em fevereiro de 1969
   - tipo: gravacao
@@ -196,7 +196,7 @@ Documento de **19 páginas** sobre o caso nº 041 em **Passa Tempo (MG)**: o of�
   - Boletim SIOANI nº 2 (boletins/006) (ficha XL - CI-041, p. 32): firme. Passa Tempo (MG), 16,00p de 18-2-69, bancário, possui TV, secundário incompleto, habitado; "fonte luminosa prateada; grande altura; movimentos rápidos e bem definidos; paradas bruscas" (o relatório diz movimento lento, em linha reta).
   - este mesmo PDF (p. 19 (recorte, sem nome de jornal nem data)): firme. Traz a narrativa de Antônio Pedro da Silva Faleiro, do mesmo dia e hora, e fala de Passa Tempo.
   - relacoes_de_informantes/091 (item 012 - Antonio Pedro da Silva Faleiro (Passa Tempo - MG)): provável. O mesmo nome e a mesma cidade aparecem na relação de informantes de 1970; Faleiro também assina o relatório do caso de 1970 da pasta 079.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não traz matéria sobre Passa Tempo em fevereiro de 1969.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não traz matéria sobre Passa Tempo em fevereiro de 1969.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições das duas não citam Passa Tempo nem Faleiro.
 
 ## 4. Organizações, siglas e cargos

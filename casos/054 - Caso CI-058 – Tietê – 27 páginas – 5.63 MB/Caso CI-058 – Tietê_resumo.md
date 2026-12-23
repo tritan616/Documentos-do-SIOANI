@@ -130,7 +130,7 @@ ocorrencias:
     nota: a nota do recorte pede a pesquisa ao NIOANI de Tatuí, cidade vizinha; a relação traz informantes de Tatuí, mas nenhum é citado no relatório
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: não se achou matéria sobre Tietê nem sobre Salvador Evangelista
   - tipo: gravacao
@@ -257,7 +257,7 @@ As pp. 19 e 20 são recortes de jornal, com o carimbo 19 JUN 69 (o primeiro, de 
   - casos/003 (Fichas CI-022 a CI-067 de 1969) (O-033, págs. 57–59 (ficha CI-058)): firme. Mesmo observador (Salvador Evangelista, avicultor), Tietê, 28/06/1969, 21:00; a ficha diz que é a quinta vez que vê o OANI e que tentou contato com uma lanterna.
   - recortes das pp. 19 e 20 desta pasta (Notícias Populares (4 e 18/06/1969) e recorte de 19/06/1969): provável. Citam Salvador Evangelista e a filha Rosa; o recorte de 4/06 traz a nota "Sol. pesq. NIOANI Tatuí 11/Jun/69"; as notícias de 18 e 19/06 falam do "último sábado" (inferência: 14/06), e não de 07/06.
   - relacoes_de_informantes/091 (p. 7 (núcleo NITU, Tatuí)): indício fraco. A nota do recorte pede a pesquisa ao NIOANI de Tatuí, cidade vizinha; a relação traz informantes de Tatuí, mas nenhum é citado no relatório.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. Não se achou matéria sobre Tietê nem sobre Salvador Evangelista.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. Não se achou matéria sobre Tietê nem sobre Salvador Evangelista.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições não citam Tietê, Cerquilho nem Salvador Evangelista.
 
 ## 4. Organizações, siglas e cargos

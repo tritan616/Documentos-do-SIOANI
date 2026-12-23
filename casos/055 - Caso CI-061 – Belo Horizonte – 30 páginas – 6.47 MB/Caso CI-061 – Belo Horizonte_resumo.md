@@ -107,7 +107,7 @@ ocorrencias:
     nota: mesmo observador (Sebastião Batista Eva, operador de subestação da Cemig), Belo Horizonte, 19/02/1969, 00:40; a ficha traz a descrição e o desenho com as cotas de 3 m e 2 m
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: não se achou matéria sobre uma subestação da Cemig, Belo Horizonte ou Itaúna
   - tipo: gravacao
@@ -115,6 +115,11 @@ ocorrencias:
     ref: gravações de 1969 (SP)
     grau: sem_correspondencia
     nota: as transcrições não citam Belo Horizonte, Itaúna, Cemig nem Sebastião Baptista Eva
+  - tipo: caso
+    documento: casos/croquis/083 (croqui da ficha CI-061)
+    ref: croqui, pág. 1
+    grau: provavel
+    nota: há um croqui colorido sem texto, na subpasta de croquis; liga-se a êste caso só pelo desenho (três círculos maiores na cúpula, como no relatório, p. 24)
   transcricao: completa
 organizacoes: []
 pessoas: []
@@ -223,8 +228,9 @@ As seções V, VI e VII (pp. 17 a 20) estão em branco. As pp. 21 a 26 são seis
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (ficha LX - CI-061, p. 42): firme. 0,40p de 19-2-69, operador de subestação elétrica, primário, sem TV, lugar êrmo, subestação de energia; o Boletim diz Belo Horizonte, MG, e o relatório diz "Itaúna MG" e "2ª feira"; o Boletim traz o ruído de motor em marcha lenta e as três luzes vermelhas, que o relatório não traz; o relatório diz que o observador tem TV (esporte, cinema TV policiais) e o Boletim, que não tem; vale o Boletim.
   - casos/003 (Fichas CI-022 a CI-067 de 1969) (O-035, págs. 63–64 (ficha CI-061)): firme. Mesmo observador (Sebastião Batista Eva, operador de subestação da Cemig), Belo Horizonte, 19/02/1969, 00:40; a ficha traz a descrição e o desenho com as cotas de 3 m e 2 m.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. Não se achou matéria sobre uma subestação da Cemig, Belo Horizonte ou Itaúna.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. Não se achou matéria sobre uma subestação da Cemig, Belo Horizonte ou Itaúna.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições não citam Belo Horizonte, Itaúna, Cemig nem Sebastião Baptista Eva.
+  - casos/croquis/083 (croqui da ficha CI-061) (croqui, pág. 1): provável. Há um croqui colorido sem texto, na subpasta de croquis; liga-se a êste caso só pelo desenho (três círculos maiores na cúpula, como no relatório, p. 24).
 
 ## 4. Organizações, siglas e cargos
 

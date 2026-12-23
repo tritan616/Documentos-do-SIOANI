@@ -117,7 +117,7 @@ ocorrencias:
     nota: mesmo observador, mesma subestação e mesma madrugada; o jornal dá 22 anos de Companhia, 4 filhos, 47 anos, 4h45 e 5h35, objeto a 100 m de distância e 40 m de altura (o relatório dá 25 m, sobre o observador)
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não traz esta matéria sobre Lins; o recorte da p. 23 tem carimbo de março de 1969
   - tipo: gravacao
@@ -255,7 +255,7 @@ Relatório sôbre OANI nº **031** (formulário longo da CIOANI), preenchido em 
   - casos/003 (Casos do SIOANI de 1969) (O-007, págs. 5–6 (ficha CI-031)): firme. Mesmo observador (Luiz Nardi, eletricista), Lins, 16/03/1969, 05:30; a ficha traz a síntese datilografada do relatório (Karman Ghia, sextavado em baixo e abaulado em cima) e o desenho.
   - Boletim SIOANI nº 2 (boletins/006) (ficha XXX - CI-031, p. 27): firme. Lins (SP), 5,30p de 16-3-69, eletricista, possui TV, primário incompleto, local êrmo, "gado, fazenda, sub-estação transformadora"; "OANI com formato de um automóvel Karman-Ghia", amarelado, faixa amarela mais forte ao meio e parte inferior acinzentada.
   - este mesmo PDF (p. 23 (Diário de S. Paulo, "Disco voador sobre a subestação de Lins")): firme. Mesmo observador, mesma subestação e mesma madrugada; o jornal dá 22 anos de Companhia, 4 filhos, 47 anos, 4h45 e 5h35, objeto a 100 m de distância e 40 m de altura (o relatório dá 25 m, sobre o observador).
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não traz esta matéria sobre Lins; o recorte da p. 23 tem carimbo de março de 1969.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não traz esta matéria sobre Lins; o recorte da p. 23 tem carimbo de março de 1969.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições das duas não citam Lins, Luiz Nardi nem a subestação.
 
 ## 4. Organizações, siglas e cargos

@@ -102,7 +102,7 @@ ocorrencias:
     nota: os dois compilados não têm a ficha CI-051; o dado vem do Boletim nº 2 (pasta 006, p. 37)
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: não se achou matéria sobre objeto luminoso visto sobre a Igreja de S. Judas, em São Paulo, no fim de maio de 1969
   - tipo: gravacao
@@ -219,7 +219,7 @@ As seções V (fotografia, cinematografia, exame do local) e VI (efeitos sôbre 
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (ficha L - CI-051, p. 37): firme. São Paulo (SP), 24,00p, motorista de praça, primário incompleto, sem TV, lugar habitado, casas, fábricas, escolas e hospitais; "círculo branco emitindo seis faixos de luz vermelha", com desenho de um círculo com feixes em seis pontos; o Boletim não traz data, e diz que o objeto estava "parado no céu por alguns minutos" (o relatório fala em 40 minutos e em meia hora até sumir).
   - casos/001 e casos/003 (compilados de fichas CI) (ficha CI-051): sem correspondência. Os dois compilados não têm a ficha CI-051; o dado vem do Boletim nº 2 (pasta 006, p. 37).
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. Não se achou matéria sobre objeto luminoso visto sobre a Igreja de S. Judas, em São Paulo, no fim de maio de 1969.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. Não se achou matéria sobre objeto luminoso visto sobre a Igreja de S. Judas, em São Paulo, no fim de maio de 1969.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições não citam Watanabe, a Igreja de S. Judas, S. Caetano do Sul nem S. Bernardo.
 
 ## 4. Organizações, siglas e cargos

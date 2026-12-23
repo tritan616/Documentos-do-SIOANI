@@ -111,7 +111,7 @@ ocorrencias:
     nota: a relação traz informantes de Ibiúna, mas o relator "1S Miranda" e o observador não aparecem nela
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo termina em 1969
   - tipo: gravacao
@@ -220,7 +220,7 @@ Relatório sôbre OANI numerado **090**, preenchido em **07/08/1970** pelo relat
   - casos/001 e casos/003 (compilados de fichas CI) (ficha CI-090): sem correspondência. Os compilados não têm a ficha CI-090.
   - casos/039 e casos/047 (Ibiúna, 1969) (fichas CI-038 e CI-050): sem correspondência. Mesmo município, mas fatos de 1969, outras testemunhas.
   - relacoes_de_informantes/091 (p. 4 (PIOANI 002, de Ibiúna)): indício fraco. A relação traz informantes de Ibiúna, mas o relator "1S Miranda" e o observador não aparecem nela.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo termina em 1969.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo termina em 1969.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As gravações tratam de Ibiúna em 1969; não citam Salvador Lucanieri nem Votorantim.
 
 ## 4. Organizações, siglas e cargos

@@ -120,7 +120,7 @@ ocorrencias:
     nota: o item 17 do relatório fala de um ruído estranho que assustou a população tempos antes; a matéria de outubro de 1968 trata de um barulho de madrugada no morro da Caledônia, em Nova Friburgo, tomado por queda de avião; é a que melhor combina, mas o relatório não a cita
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não traz matéria sobre Nova Friburgo em fevereiro de 1969
   - tipo: gravacao
@@ -248,7 +248,7 @@ Relatório sôbre OANI nº **047** (formulário longo da CIOANI), preenchido em 
   - Boletim SIOANI nº 2 (boletins/006) (ficha XLVI - CI-047, p. 35): firme. Nova Friburgo (RJ), 20,30p de 19-2-69, comerciante, possui TV, primário, habitado, casas, quartéis, antenas, baixa tensão; "fonte luminosa inicial (alaranjada); depois aparece, já sem fazer ruído, sôbe vertiginosamente".
   - este mesmo PDF (pp. 20 e 21 (Diário de S. Paulo e Última Hora, Rio, carimbo de 21 FEV 69)): firme. Mesmas duas senhoras, mesma ponte e mesma noite de quarta-feira de cinzas; os jornais dizem 21 horas, mil metros de altura e luz intensíssima, e a Última Hora diz que os maridos estavam junto.
   - este mesmo PDF (p. 22 (Última Hora, São Paulo, 10-10-68, "Um mistério o barulho na serra")): provável. O item 17 do relatório fala de um ruído estranho que assustou a população tempos antes; a matéria de outubro de 1968 trata de um barulho de madrugada no morro da Caledônia, em Nova Friburgo, tomado por queda de avião; é a que melhor combina, mas o relatório não a cita.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não traz matéria sobre Nova Friburgo em fevereiro de 1969.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não traz matéria sobre Nova Friburgo em fevereiro de 1969.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições das duas não citam Nova Friburgo nem Calili.
 
 ## 4. Organizações, siglas e cargos

@@ -100,7 +100,7 @@ ocorrencias:
     nota: os compilados não têm ficha desta ocorrência
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: não há matéria sôbre Serra dos Aimorés; o delegado diz que a imprensa local o divulgou, mas o recorte não está no acervo
   - tipo: gravacao
@@ -223,7 +223,7 @@ Comprovações objetivas: "Não houve." Eventos: sôbre o local, "nenhuma", radi
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (fichas CI-001 a CI-070): sem correspondência. O Boletim não tem ficha de Serra dos Aimorés; este relatório é de 17/07/1969, posterior à edição.
   - casos/001 e casos/003 (compilados de fichas CI) (ficha SN-0001): sem correspondência. Os compilados não têm ficha desta ocorrência.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. Não há matéria sôbre Serra dos Aimorés; o delegado diz que a imprensa local o divulgou, mas o recorte não está no acervo.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. Não há matéria sôbre Serra dos Aimorés; o delegado diz que a imprensa local o divulgou, mas o recorte não está no acervo.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições não citam Serra dos Aimorés.
 
 ## 4. Organizações, siglas e cargos

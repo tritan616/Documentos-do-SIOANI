@@ -93,7 +93,7 @@ ocorrencias:
     nota: o recorte conta o mesmo fato com o mesmo guarda, Joaquim Marcos, de 68 anos, "no dia 12 do corrente, às 20,30 horas", e a mesma bola de fogo vermelha, amarela e verde-azulada indo para as lagoas de Promissão
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não tem matérias de 1968
   - tipo: gravacao
@@ -255,7 +255,7 @@ Documento confidencial do Q.G. da 4ª Zona Aérea, São Paulo, **23/09/1970**, d
   - casos/001 (Casos do SIOANI de 1968) (O-014, págs. 31–32 (CI-011)): firme. Mesmo observador, data e hora; a ficha traz o mesmo objeto (bola de futebol, vermelha mudando para verde-azulado) e "lagoas vulcânicas".
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-011, p. 17): firme. Lins, 12/10/1968, 20,30p, êrmo, guarda-noturno, primária, não possui TV.
   - casos/015 (Caso SIOANI nº 006) (O-002, p. 9 (recorte "Discos continuam rondando Lins")): firme. O recorte conta o mesmo fato com o mesmo guarda, Joaquim Marcos, de 68 anos, "no dia 12 do corrente, às 20,30 horas", e a mesma bola de fogo vermelha, amarela e verde-azulada indo para as lagoas de Promissão.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não tem matérias de 1968.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não tem matérias de 1968.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. Nenhuma das duas fala de Lins.
 
 ## 4. Organizações, siglas e cargos

@@ -113,7 +113,7 @@ ocorrencias:
     nota: os compilados não têm a ficha CI-079
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo começa em 22/03/1969, depois do fato, e não traz o recorte
   - tipo: gravacao
@@ -238,7 +238,7 @@ A p. 3 traz, à margem, a instrução manuscrita da CIOANI: "1) As notações em
   - recorte do "U.H.", 27/02/1969, na p. 1 desta pasta ("Disco voador persegue ônibus com jogadores"): firme. É a fonte do caso; não há outra.
   - Boletim SIOANI nº 2 (boletins/006) (fichas CI-001 a CI-070): sem correspondência. O Boletim só vai até a CI-070 e não tem ficha para este caso, nem para Aguaí.
   - casos/001 e casos/003 (compilados de fichas CI) (ficha CI-079): sem correspondência. Os compilados não têm a ficha CI-079.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo começa em 22/03/1969, depois do fato, e não traz o recorte.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo começa em 22/03/1969, depois do fato, e não traz o recorte.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições não citam Aguaí, Mogi-Guaçu nem Boa Esperança.
 
 #### O-002 · p. 1 · 1969-02-22

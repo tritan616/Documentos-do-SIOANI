@@ -106,7 +106,7 @@ ocorrencias:
     nota: os compilados não têm a ficha CI-073
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: não há matéria sobre Petrolina nem sobre Pernambuco
   - tipo: gravacao
@@ -235,7 +235,7 @@ A seção V (fotografia, cinematografia, exame do local) está em branco. Na se�
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (fichas CI-001 a CI-070): sem correspondência. O Boletim só traz até a ficha CI-070, e este caso é de 1968, mas foi comunicado em julho de 1969; Petrolina aparece no Boletim só como sede de um NIPO (núcleo de investigação), numa lista de núcleos.
   - casos/001 e casos/003 (compilados de fichas CI) (ficha CI-073): sem correspondência. Os compilados não têm a ficha CI-073.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. Não há matéria sobre Petrolina nem sobre Pernambuco.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. Não há matéria sobre Petrolina nem sobre Pernambuco.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições não citam Petrolina.
 
 ## 4. Organizações, siglas e cargos

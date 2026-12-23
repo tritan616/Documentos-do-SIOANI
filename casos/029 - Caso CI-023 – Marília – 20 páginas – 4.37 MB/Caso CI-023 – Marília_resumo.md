@@ -100,7 +100,7 @@ ocorrencias:
     nota: mesma cidade e mesma época, luz forte; mas o recorte conta outro fato (jovens perto do Marília Tênis Clube) e não cita o observador
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não tem matérias de 1968
   - tipo: gravacao
@@ -141,7 +141,7 @@ ocorrencias:
     nota: mesma cidade e mesmo mês provável (setembro de 1968) e a ficha CI-023 também fala numa luz noturna, mas o recorte não cita o observador
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não tem matérias de 1968
   transcricao: completa
@@ -223,7 +223,7 @@ Relatório sôbre OANI nº **023** (formulário longo da CIOANI), preenchido em 
   - casos/001 (Casos do SIOANI de 1968) (O-017, págs. 37–38 (CI-023)): firme. Mesmo observador (eletricista da Prefeitura de Marília, João Edelberto Doré), Marília, 21:00; a ficha traz agosto de 1968 e este relatório, setembro (não escrito).
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-023, p. 23): firme. Marília, 1968-08, 21,00p, êrmo, eletricista da Prefeitura, secundário incompleto, não possui TV.
   - este mesmo PDF (p. 20 (recorte "Ontem, em Marília", UH 21-9-68)): possível. Mesma cidade e mesma época, luz forte; mas o recorte conta outro fato (jovens perto do Marília Tênis Clube) e não cita o observador.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não tem matérias de 1968.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não tem matérias de 1968.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. Nenhuma das duas fala de Marília.
 
 #### O-002 · p. 20 · 1968-09-20
@@ -238,7 +238,7 @@ Relatório sôbre OANI nº **023** (formulário longo da CIOANI), preenchido em 
 - **Tripulantes:** o documento não informa
 - **Relações:**
   - casos/001 (Casos do SIOANI de 1968) (O-017, págs. 37–38 (CI-023)): indício fraco. Mesma cidade e mesmo mês provável (setembro de 1968) e a ficha CI-023 também fala numa luz noturna, mas o recorte não cita o observador.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não tem matérias de 1968.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não tem matérias de 1968.
 
 ## 4. Organizações, siglas e cargos
 

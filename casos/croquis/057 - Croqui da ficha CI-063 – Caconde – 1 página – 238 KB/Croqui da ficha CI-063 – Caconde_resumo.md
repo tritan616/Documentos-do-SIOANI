@@ -66,7 +66,7 @@ ocorrencias:
     nota: Caconde (SP), 20,30p, sem data, engenheiro agrônomo, possui TV, universitário, êrmo, rodovia; "OANI com uma plataforma circular e na parte superior um globo apresentando uma fileira de parabrisas; no tôpo uma fonte luminosa; ascendeu obliquamente, fazendo trajetória de uns 45º até desaparecer"
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não traz matéria ligada a esta ficha
   - tipo: gravacao
@@ -138,7 +138,7 @@ Uma só página: a fotografia de um **cartão com um croqui**, sem nenhum texto.
 - **Relações:**
   - casos/003 (Casos do SIOANI de 1969) (O-002, págs. 3 (CI-063)): provável. O disco de cúpula baixa com pequenos círculos no aro é do mesmo tipo do croqui; o croqui, porém, não tem texto que o ligue à ficha.
   - Boletim SIOANI nº 2 (boletins/006) (ficha LXII - CI-063, p. 43): provável. Caconde (SP), 20,30p, sem data, engenheiro agrônomo, possui TV, universitário, êrmo, rodovia; "OANI com uma plataforma circular e na parte superior um globo apresentando uma fileira de parabrisas; no tôpo uma fonte luminosa; ascendeu obliquamente, fazendo trajetória de uns 45º até desaparecer".
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não traz matéria ligada a esta ficha.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não traz matéria ligada a esta ficha.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições das duas não falam deste caso.
 
 ## 4. Organizações, siglas e cargos

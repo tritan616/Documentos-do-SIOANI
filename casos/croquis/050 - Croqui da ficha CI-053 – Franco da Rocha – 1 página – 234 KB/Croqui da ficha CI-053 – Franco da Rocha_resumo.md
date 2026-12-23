@@ -70,7 +70,7 @@ ocorrencias:
     nota: Franco da Rocha (SP), 18,30p de 19-6-69, comerciante, possui TV, primário incompleto, habitado; "fonte luminosa circular; parte central amarela; periferia vermelha; externamente ponteada de luzes vermelhas muito brilhantes"
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo não traz matéria ligada a esta ficha
   - tipo: gravacao
@@ -142,7 +142,7 @@ Uma só página: a fotografia de um **cartão com um croqui**, sem nenhum texto.
 - **Relações:**
   - casos/003 (Casos do SIOANI de 1969) (O-029, págs. 49, 50 e 60 (CI-053)): provável. A esfera de centro amarelo e periferia vermelha, com duas pequenas luzes ligadas por traços, é a da ficha; o croqui, porém, não tem texto que o ligue à ficha.
   - Boletim SIOANI nº 2 (boletins/006) (ficha LII - CI-053, p. 38): provável. Franco da Rocha (SP), 18,30p de 19-6-69, comerciante, possui TV, primário incompleto, habitado; "fonte luminosa circular; parte central amarela; periferia vermelha; externamente ponteada de luzes vermelhas muito brilhantes".
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo não traz matéria ligada a esta ficha.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo não traz matéria ligada a esta ficha.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições das duas não falam deste caso.
 
 ## 4. Organizações, siglas e cargos

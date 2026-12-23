@@ -128,9 +128,9 @@ ocorrencias:
     nota: mesmo observador (a ficha escreve Odilon; o relatório, Odilor), Olímpia, 13/06/1969, 21:30; o relatório traz a descrição completa e o depoimento do informante
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
-    nota: não se achou matéria sobre Olímpia; o catálogo termina em 12/06/1969, um dia antes da observação
+    nota: não se achou matéria sobre Olímpia; o catálogo vai até 24/07/1969
   - tipo: gravacao
     documento: gravacoes_de_depoimentos/092 e 093
     ref: gravações de 1969 (SP)
@@ -250,7 +250,7 @@ As pp. 21 a 25 são o relatório datilografado do informante (1º Ten R/1 Isauro
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (ficha LVI - CI-057, p. 40): firme. Mesma data (13-6-69), hora (21,30p), profissão (cirurgião-dentista), TV (possui), escolaridade (universitário) e descrição (bolas flamejantes, côr de fogo, que às vezes apagavam por fora, parecendo continuar acesas por dentro); o Boletim escreve o município "Olinda - São Paulo", e o relatório e a ficha CI dizem Olímpia (a direção é a de Icém, ao lado de Olímpia); vale Olímpia; o Boletim não traz desenho.
   - casos/003 (Fichas CI-022 a CI-067 de 1969) (O-032, págs. 55–56 (ficha CI-057)): firme. Mesmo observador (a ficha escreve Odilon; o relatório, Odilor), Olímpia, 13/06/1969, 21:30; o relatório traz a descrição completa e o depoimento do informante.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. Não se achou matéria sobre Olímpia; o catálogo termina em 12/06/1969, um dia antes da observação.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. Não se achou matéria sobre Olímpia; o catálogo vai até 24/07/1969.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições não citam Olímpia, Icém, Odilon ou Odilor, nem Isauro Assis de Sousa.
 
 ## 4. Organizações, siglas e cargos

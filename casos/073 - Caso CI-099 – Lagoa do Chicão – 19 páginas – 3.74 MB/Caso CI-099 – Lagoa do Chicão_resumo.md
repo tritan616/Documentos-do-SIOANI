@@ -109,9 +109,9 @@ ocorrencias:
     nota: mesmo município e relator; outro lugar e outras testemunhas
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
-    nota: o catálogo termina em 12/06/1969 e não traz Matozinhos
+    nota: o catálogo é de 1969 (vai até 24/07/1969) e não traz Matozinhos
   - tipo: gravacao
     documento: gravacoes_de_depoimentos/092 e 093
     ref: gravações de 1969 (SP)
@@ -226,7 +226,7 @@ Fotografia: sim; câmera japonesa (marca ilegível); filme 100 ASA. Cinematograf
   - casos/001 e casos/003 (compilados de fichas CI) (ficha CI-099): sem correspondência. Os compilados não têm a ficha CI-099.
   - casos/071 (Caso CI-097, Lagoa do Chicão) (relatório nº 097): possível. Mesmo local (Lagoa do Chicão), mesmo relator e mesma data de preenchimento (14/02/1971); o relatório 097 também cita um acampamento numa barraca e filmagem em 16 mm, de um professor; podem ser da mesma expedição de 1969.
   - casos/070 (Caso CI-096, Matozinhos) (relatório nº 096): indício fraco. Mesmo município e relator; outro lugar e outras testemunhas.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo termina em 12/06/1969 e não traz Matozinhos.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo é de 1969 (vai até 24/07/1969) e não traz Matozinhos.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições não citam Matozinhos.
 
 ## 4. Organizações, siglas e cargos

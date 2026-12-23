@@ -113,7 +113,7 @@ ocorrencias:
     nota: mesmo observador e mesma casa (avenida Ademar de Barros, 737), a mesma hora (15h30) e as cores branca e alaranjada; os recortes acrescentam o rumo da indústria Sanbra e de Montalvão e o nome da esposa
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: indicio_fraco
     nota: o catálogo cobre a época (a carta é de 25/03/1969), mas esta matéria específica de Presidente Prudente não foi conferida linha a linha
   - tipo: gravacao
@@ -235,7 +235,7 @@ Carta de leitor à Folha de S. Paulo (carimbo de 25 MAR 69), assinada por João 
   - casos/003 (Casos do SIOANI de 1969) (ocorrência de Presidente Prudente, ficha CI-033): firme. Mesmo observador (motorista), Presidente Prudente, 13/03/1969, 15:30.
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-033, p. 28): firme. Presidente Prudente (SP), 15,30p de 13-3-69, motorista, não possui TV, primário incompleto, cidade, "um cachorrinho"; "OANI irizado, grande, deslocando-se rápidamente do nascente ao poente, parecendo oscilar lateralmente".
   - este mesmo PDF (p. 21 (Folha de S. Paulo, carimbo de 25 MAR 69, carta de leitor; outro recorte sem nome do jornal)): firme. Mesmo observador e mesma casa (avenida Ademar de Barros, 737), a mesma hora (15h30) e as cores branca e alaranjada; os recortes acrescentam o rumo da indústria Sanbra e de Montalvão e o nome da esposa.
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): indício fraco. O catálogo cobre a época (a carta é de 25/03/1969), mas esta matéria específica de Presidente Prudente não foi conferida linha a linha.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): indício fraco. O catálogo cobre a época (a carta é de 25/03/1969), mas esta matéria específica de Presidente Prudente não foi conferida linha a linha.
   - gravacoes_de_depoimentos/092 e 093 (gravações de 1969 (SP)): sem correspondência. As transcrições das duas não citam Presidente Prudente nem Freire.
 
 ## 4. Organizações, siglas e cargos

@@ -106,7 +106,7 @@ ocorrencias:
     nota: a descrição diz "consta na fita"; a fita não está no acervo (as gravações 092 e 093 são de 1969 e não tratam de Pedra Branca)
   - tipo: reportagem
     documento: catalogos_de_reportagens/085 (NSISA_BR)
-    ref: 65 matérias, 22/03/1969 a 12/06/1969
+    ref: 64 matérias, 22/03/1969 a 24/07/1969
     grau: sem_correspondencia
     nota: o catálogo termina em 1969
   transcricao: completa
@@ -217,7 +217,7 @@ Fotografia, cinematografia e exame pericial: "NÃO". As seções VI e VII estão
   - casos/001 e casos/003 (compilados de fichas CI) (ficha CI-095): sem correspondência. Os compilados não têm a ficha CI-095.
   - casos/065 (Caso CI-084, Santo André) (relatório nº 084): indício fraco. O relator "Alfa Centaure" também assina aquele relatório.
   - gravação citada na p. 10 ("consta na fita") (fita do depoimento): sem correspondência. A descrição diz "consta na fita"; a fita não está no acervo (as gravações 092 e 093 são de 1969 e não tratam de Pedra Branca).
-  - catalogos_de_reportagens/085 (NSISA_BR) (65 matérias, 22/03/1969 a 12/06/1969): sem correspondência. O catálogo termina em 1969.
+  - catalogos_de_reportagens/085 (NSISA_BR) (64 matérias, 22/03/1969 a 24/07/1969): sem correspondência. O catálogo termina em 1969.
 
 ## 4. Organizações, siglas e cargos
 
