@@ -2,6 +2,6 @@
 
 ferramentas/
 __pycache__/
-banco/sioani.db
+sioani.db
 
 # Pastas ainda não padronizadas (ainda com os arquivos antigos)

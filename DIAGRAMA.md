@@ -1,6 +1,6 @@
 # Diagrama do banco (sioani.db)
 
-15 tabelas e 6 views. Descreve o esquema `banco/schema.sql`. Cada linha do diagrama diz "um de cima tem vários de baixo". `PK` é a chave da tabela e `FK` aponta para outra tabela.
+15 tabelas e 6 views. Descreve o esquema `schema.sql`. Cada linha do diagrama diz "um de cima tem vários de baixo". `PK` é a chave da tabela e `FK` aponta para outra tabela.
 
 ## Desenho
 

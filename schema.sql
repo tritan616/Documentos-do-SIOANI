@@ -1,5 +1,5 @@
 -- Banco do acervo SIOANI (SQLite). Gerado a partir dos _resumo.md e _transcricao.md (padrão 2.2).
--- O banco (sioani.db) foi gerado a partir dos _resumo.md e _transcricao.md; os programas que o geraram estão no histórico do git (commit 361f507).
+-- O banco (sioani.db, na raiz do acervo) foi gerado a partir dos _resumo.md e _transcricao.md; os programas que o geraram estão no histórico do git (commit 361f507).
 -- Regra do esquema: cada dado mora num lugar só. A coordenada mora só em LOCAL; o resto aponta para ela (local_id).
 PRAGMA foreign_keys = ON;
 

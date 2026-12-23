@@ -48,7 +48,7 @@ As regras completas, com todas as chaves, tipos e formatos, estão em **[PADRAO.
 |---|---|
 | [PADRAO.md](PADRAO.md) | Especificação do padrão de transcrição e resumo (versão 2.2) |
 | [ferramentas/](ferramentas) | `padrao_sioani.py` (esquema), `validar_padrao.py` (validador) e `montar_documento.py` (monta transcrição e resumo no padrão) |
-| [banco/](banco) | `schema.sql` (15 tabelas e 6 views), `DIAGRAMA.md` (desenho das tabelas) e `sioani.db` (SQLite, gerado; não vai para o repositório). Os programas que geraram o banco (`carregar.py`, `geocodificar.py` e `geocodificar_pontos.py`) e os arquivos de coordenadas foram apagados da pasta; ficam no histórico do git (commit `361f507`) |
+| [schema.sql](schema.sql), [DIAGRAMA.md](DIAGRAMA.md), `sioani.db` | O banco, na raiz do acervo: `schema.sql` (15 tabelas e 6 views), `DIAGRAMA.md` (desenho das tabelas) e `sioani.db` (SQLite, gerado; não vai para o repositório). Os programas que geraram o banco (`carregar.py`, `geocodificar.py` e `geocodificar_pontos.py`) e os arquivos de coordenadas foram apagados; ficam no histórico do git (commit `361f507`) |
 
 ## Como conferir se uma pasta está pronta
 
@@ -81,7 +81,7 @@ O validador confere os arquivos da pasta, as chaves e os tipos do YAML, as 11 se
 ## Ordem sugerida para o resto
 
 1. Conferir o formato das pastas já padronizadas de `casos/` e de `casos/croquis/` e conferir a ligação do croqui `casos/croquis/083` com a ficha CI-061 (provável, por inferência; ver o resumo dele).
-2. Banco SQLite: feito em `banco/` (93 documentos, 86 casos, 142 registros de caso por documento, 68 fichas do Boletim, 120 croquis e desenhos, 77 reportagens, 8 depoimentos, 252 ligações entre itens, 218 buscas sem resultado, 434 pessoas, o texto de todas as transcrições (em `documento.transcricao`) e 2.227 respostas de formulário). Cada ligação aparece uma vez só; a ligação caso ↔ ficha do Boletim sai da view `caso_boletim` (67 pares, 63 casos). Ficam fora da tabela `caso` 12 ocorrências sem código de ficha (por exemplo, Agudos 1970, as versões da pasta 010 de Bauru e as notícias da pasta 015); elas estão em `caso_documento` com `caso` vazio.
+2. Banco SQLite: feito (`sioani.db` na raiz) (93 documentos, 86 casos, 142 registros de caso por documento, 68 fichas do Boletim, 120 croquis e desenhos, 77 reportagens, 8 depoimentos, 252 ligações entre itens, 218 buscas sem resultado, 434 pessoas, o texto de todas as transcrições (em `documento.transcricao`) e 2.227 respostas de formulário). Cada ligação aparece uma vez só; a ligação caso ↔ ficha do Boletim sai da view `caso_boletim` (67 pares, 63 casos). Ficam fora da tabela `caso` 12 ocorrências sem código de ficha (por exemplo, Agudos 1970, as versões da pasta 010 de Bauru e as notícias da pasta 015); elas estão em `caso_documento` com `caso` vazio.
 3. Conferir à mão os pontos que o OpenStreetMap não achou (Lagoa do Chicão, Sanatório Clemente Ferreira, Represa do Funil e outros) e o CI-040, se quiser mais precisão no mapa.
 
 ## Referência: estrutura do SIOANI e da CIOANI
