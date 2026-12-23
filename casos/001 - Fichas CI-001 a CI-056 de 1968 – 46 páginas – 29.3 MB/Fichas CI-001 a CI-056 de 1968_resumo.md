@@ -212,10 +212,10 @@ ocorrencias:
     grau: firme
     nota: mesmo município e horário; a ficha do Boletim registra o ano 1968
   - tipo: caso
-    documento: casos/052 (Caso SIOANI nº 056)
-    ref: pasta ainda não padronizada
-    grau: provavel
-    nota: o número do caso é igual ao número da ficha CI
+    documento: casos/052 (Caso CI-056, Jaú)
+    ref: Relatório sôbre OANI nº 056, págs. 1–27
+    grau: firme
+    nota: mesmo observador (Geraldo Mor de Almeida, alfaiate), Jaú, 1968, 00:30 (24:30 no relatório); o relatório traz a descrição, a nota solta, o croqui, os desenhos, o diapositivo e as fotografias
   transcricao: completa
 - id: O-005
   paginas:
@@ -1045,7 +1045,7 @@ Compilado de **21 ocorrências de 1968** em fichas da CIOANI. Cada caso tem, em 
 - **Tripulantes:** a ficha não informa
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-056, p. 39): firme. Mesmo município e horário; a ficha do Boletim registra o ano 1968.
-  - casos/052 (Caso SIOANI nº 056) (pasta ainda não padronizada): provável. O número do caso é igual ao número da ficha CI.
+  - casos/052 (Caso CI-056, Jaú) (Relatório sôbre OANI nº 056, págs. 1–27): firme. Mesmo observador (Geraldo Mor de Almeida, alfaiate), Jaú, 1968, 00:30 (24:30 no relatório); o relatório traz a descrição, a nota solta, o croqui, os desenhos, o diapositivo e as fotografias.
 
 ### Lins (9 ocorrências)
 

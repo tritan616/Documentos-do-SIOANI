@@ -221,10 +221,10 @@ ocorrencias:
     grau: firme
     nota: mesmo município, data e horário
   - tipo: caso
-    documento: casos/059 (Caso SIOANI nº 066)
-    ref: pasta ainda não padronizada
-    grau: provavel
-    nota: o número do caso é igual ao número da ficha CI
+    documento: casos/059 (Caso CI-066, Lins)
+    ref: Relatório sôbre OANI nº 066, págs. 1–26
+    grau: firme
+    nota: mesmo município e horário; o relatório traz o nome do observador (capitão Ney Pimentel Vaz Pirrone) e diz 11/03/1969, terça-feira, enquanto a ficha e o Boletim dizem 11/02/1969
   transcricao: completa
 - id: O-006
   paginas:
@@ -1365,10 +1365,10 @@ ocorrencias:
     grau: firme
     nota: 'mesma data, horário e descrição; o Boletim grafa o município como Olinda, e a ficha CI e a ficha manuscrita dizem Olímpia (a observação aponta para Icém, que fica ao lado de Olímpia). Divergência: o Boletim escreve o município como "Olinda"; a ficha (pasta 003, p. 56) diz Olímpia; vale a ficha'
   - tipo: caso
-    documento: casos/053 (Caso SIOANI nº 057)
-    ref: pasta ainda não padronizada
-    grau: provavel
-    nota: o número do caso é igual ao número da ficha CI
+    documento: casos/053 (Caso CI-057, Olímpia)
+    ref: Relatório sôbre OANI nº 057, págs. 1–26
+    grau: firme
+    nota: mesmo observador (Odilon José de Oliveira, cirurgião-dentista), Olímpia, 13/06/1969, 21:30; o relatório traz a descrição completa, o depoimento do informante e um diapositivo
   transcricao: completa
 - id: O-033
   paginas:
@@ -1411,10 +1411,10 @@ ocorrencias:
     grau: firme
     nota: mesma data, horário e descrição
   - tipo: caso
-    documento: casos/054 (Caso SIOANI nº 058)
-    ref: pasta ainda não padronizada
-    grau: provavel
-    nota: o número do caso é igual ao número da ficha CI
+    documento: casos/054 (Caso CI-058, Tietê)
+    ref: Relatório sôbre OANI nº 058, págs. 1–27
+    grau: firme
+    nota: mesmo observador (Salvador Evangelista, avicultor), Tietê; o relatório lista cinco aparições e a quinta é a de 28/06/1969 da ficha; o formulário marca a observação principal em 07/06/1969, 18h30
   transcricao: completa
 - id: O-034
   paginas:
@@ -1492,10 +1492,10 @@ ocorrencias:
     grau: firme
     nota: mesmo município, data e horário
   - tipo: caso
-    documento: casos/055 (Caso SIOANI nº 061)
-    ref: pasta ainda não padronizada
-    grau: provavel
-    nota: o número do caso é igual ao número da ficha CI
+    documento: casos/055 (Caso CI-061, Belo Horizonte)
+    ref: Relatório sôbre OANI nº 061, págs. 1–30
+    grau: firme
+    nota: mesmo observador (Sebastião Batista Eva, operador de subestação da Cemig); o relatório não traz o dia nem o mês (diz "2ª feira") e escreve "Itaúna MG"; o relatório traz a descrição, os desenhos e a observação psiquiátrica
   transcricao: completa
 organizacoes: []
 pessoas: []
@@ -1578,7 +1578,7 @@ Compilado de **35 ocorrências**, quase todas de 1969, em fichas da CIOANI: a fi
 - **Tripulantes:** a ficha não informa
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-066, p. 44): firme. Mesmo município, data e horário.
-  - casos/059 (Caso SIOANI nº 066) (pasta ainda não padronizada): provável. O número do caso é igual ao número da ficha CI.
+  - casos/059 (Caso CI-066, Lins) (Relatório sôbre OANI nº 066, págs. 1–26): firme. Mesmo município e horário; o relatório traz o nome do observador (capitão Ney Pimentel Vaz Pirrone) e diz 11/03/1969, terça-feira, enquanto a ficha e o Boletim dizem 11/02/1969.
 
 #### O-007 · págs. 5–6 · 1969-03-16
 
@@ -1729,7 +1729,7 @@ Compilado de **35 ocorrências**, quase todas de 1969, em fichas da CIOANI: a fi
 - **Tripulantes:** a ficha não informa
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-058, p. 40): firme. Mesma data, horário e descrição.
-  - casos/054 (Caso SIOANI nº 058) (pasta ainda não padronizada): provável. O número do caso é igual ao número da ficha CI.
+  - casos/054 (Caso CI-058, Tietê) (Relatório sôbre OANI nº 058, págs. 1–27): firme. Mesmo observador (Salvador Evangelista, avicultor), Tietê; o relatório lista cinco aparições e a quinta é a de 28/06/1969 da ficha; o formulário marca a observação principal em 07/06/1969, 18h30.
 
 ### Belo Horizonte (2 ocorrências)
 
@@ -1759,7 +1759,7 @@ Compilado de **35 ocorrências**, quase todas de 1969, em fichas da CIOANI: a fi
 - **Tripulantes:** a ficha não informa
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-061, p. 42): firme. Mesmo município, data e horário.
-  - casos/055 (Caso SIOANI nº 061) (pasta ainda não padronizada): provável. O número do caso é igual ao número da ficha CI.
+  - casos/055 (Caso CI-061, Belo Horizonte) (Relatório sôbre OANI nº 061, págs. 1–30): firme. Mesmo observador (Sebastião Batista Eva, operador de subestação da Cemig); o relatório não traz o dia nem o mês (diz "2ª feira") e escreve "Itaúna MG"; o relatório traz a descrição, os desenhos e a observação psiquiátrica.
 
 ### Presidente Prudente (2 ocorrências)
 
@@ -2055,7 +2055,7 @@ Compilado de **35 ocorrências**, quase todas de 1969, em fichas da CIOANI: a fi
 - **Tripulantes:** a ficha não informa
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-057, p. 40): firme. Mesma data, horário e descrição; o Boletim grafa o município como Olinda, e a ficha CI e a ficha manuscrita dizem Olímpia (a observação aponta para Icém, que fica ao lado de Olímpia). Divergência: o Boletim escreve o município como "Olinda"; a ficha (pasta 003, p. 56) diz Olímpia; vale a ficha.
-  - casos/053 (Caso SIOANI nº 057) (pasta ainda não padronizada): provável. O número do caso é igual ao número da ficha CI.
+  - casos/053 (Caso CI-057, Olímpia) (Relatório sôbre OANI nº 057, págs. 1–26): firme. Mesmo observador (Odilon José de Oliveira, cirurgião-dentista), Olímpia, 13/06/1969, 21:30; o relatório traz a descrição completa, o depoimento do informante e um diapositivo.
 
 ### Itu (1 ocorrência)
 

@@ -108,5 +108,7 @@ Para `tipo_documento: caso` o campo `ocorrencias` é obrigatório. Cada ocorrên
 
 **Data e local obrigatórios.** Toda ocorrência tem `data` com pelo menos o ano (`AAAA`; o mês e o dia entram quando a ficha os traz, e o que a ficha dá de diferente vai em `data_obs`) e `municipio` e `uf`. Quando a data não tem o dia, `data_obs` diz por quê (o que a ficha traz, ou qual fonte deu o ano). O validador confere.
 
+**Códigos de caso.** `codigo_ci` é `CI-nnn` (número da ficha ou do relatório). Nas pastas de casos "sem número" (`casos/074` a `082`) usa-se `SN-` mais o número que está escrito no próprio formulário (item 1, "Número"), em quatro dígitos, sem o ano: o "001/69" da pasta 074 vira `SN-0001`. Vale o número do documento, e não o do nome original da pasta. Se o formulário não traz número (caso da pasta 075), usa-se o do nome original da pasta ("Sem numero 002" vira `SN-0002`). O resumo e a transcrição trazem o mesmo código; o nome da pasta e dos arquivos também (`Caso SN-0001 – Serra dos Aimorés`).
+
 **Horas.** As fichas CI escrevem a hora com a letra "p" (por exemplo `6,20p`); `hora` é gravada em 24 h (`06:20`).
 
