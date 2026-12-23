@@ -1,0 +1,31 @@
+caso,consulta,lat,lon,nome_osm,tipo_osm,municipio_osm,distancia_km,precisao,status,origem,data_consulta
+CI-003,Vila Antártica,,,,,,,,nao_encontrado,"local: Vila Antártica, fábrica de cerveja Antártica",2026-12-23
+CI-006,Sanatório Clemente Ferreira; Hospital Clemente Ferreira; Clemente Ferreira; Estrada Lins Guaiçara,,,,,,,,nao_encontrado,relatório da pasta 015: Sanatório Clemente Ferreira,2026-12-23
+CI-007,"Paróquia Santa Terezinha, Bauru, São Paulo, Brasil",-22.3268904,-49.0734394,Paróquia Santa Terezinha do Menino Jesus,amenity/place_of_worship,Bauru,1.2,ponto,ok,local: perto da igreja de Santa Terezinha,2026-12-23
+CI-009,Vila São João,,,,,,,,nao_encontrado,local: bairro de Vila São João,2026-12-23
+CI-013,Sanatório Clemente Ferreira; Hospital Clemente Ferreira; Clemente Ferreira,,,,,,,,nao_encontrado,local: Sanatório (o mesmo da CI-006),2026-12-23
+CI-016,"Vila Fátima, Guarulhos, São Paulo, Brasil",-23.4618827,-46.5097655,Vila Nossa Senhora de Fátima,place/quarter,Guarulhos,1.9,bairro,ok,local: Vila Fátima,2026-12-23
+CI-017,Fazenda Paineiras,,,,,,,,nao_encontrado,local: Fazenda Paineiras,2026-12-23
+CI-018,Fazenda Paineiras,,,,,,,,nao_encontrado,local: Fazenda Paineiras,2026-12-23
+CI-023,Fazenda Teixeira,,,,,,,,nao_encontrado,local: Fazenda Teixeira,2026-12-23
+CI-025,Fazenda Santa Terezinha,,,,,,,,nao_encontrado,local: sede da Fazenda Santa Terezinha,2026-12-23
+CI-030,"Gameleira, Belo Horizonte, Minas Gerais, Brasil",-19.9310394,-43.9871908,Gameleira,boundary/administrative,Belo Horizonte,5.5,bairro,ok,local: bairro da Gameleira,2026-12-23
+CI-044,"Santa Cruz, Rio de Janeiro, Rio de Janeiro, Brasil",-22.9176248,-43.6834907,Santa Cruz,boundary/administrative,Rio de Janeiro,22.6,bairro,ok,"município: Santa Cruz (GB), hoje bairro do Rio de Janeiro",2026-12-23
+CI-046,Horto do Fonseca; Horto Florestal do Fonseca,,,,,,,,nao_encontrado,"relatório: porta da 3ª Delegacia, junto ao Horto Florestal; morro da Boa Vista",2026-12-23
+CI-051,"Paróquia São Judas Tadeu, São Paulo, São Paulo, Brasil",-23.5405557,-46.5609400,Paróquia São Judas Tadeu,amenity/place_of_worship,São Paulo,7.5,ponto,ok,local: sobre a Igreja de S. Judas,2026-12-23
+CI-054,"Dois Córregos, Ibiúna, São Paulo, Brasil",-23.6170741,-47.2093612,Dois Córregos,place/suburb,Ibiúna,4.3,bairro,ok,"local: Dois Córregos, fazenda",2026-12-23
+CI-070,"Aeroporto de Jales, Jales, São Paulo, Brasil",-20.2920230,-50.5455771,Aeroporto de Jales,aeroway/aerodrome,Jales,2.8,aproximado,ok,"local: perto do campo de aviação, nos arredores de Jales",2026-12-23
+CI-072,"Cidade de Deus, Osasco, São Paulo, Brasil",-23.5474163,-46.7702041,Cidade de Deus,place/quarter,Osasco,2.3,bairro,ok,"local: Cidade de Deus, em Osasco",2026-12-23
+CI-073,"Catedral Sagrado Coração de Jesus, Petrolina, Pernambuco, Brasil",-9.3993061,-40.5007039,Catedral do Sagrado Coração de Jesus,amenity/place_of_worship,Petrolina,2.0,ponto,ok,local: perto das torres da Igreja Catedral,2026-12-23
+CI-084,"Rua Campos Sales, Santo André, São Paulo, Brasil",-23.6584139,-46.5238980,Rua Campos Sales,highway/tertiary,Santo André,0.7,rua,ok,"local: rua Campos Salles, centro de Santo André",2026-12-23
+CI-090,"Votorantim, Ibiúna, São Paulo, Brasil",-23.6518807,-47.1498537,Granja Votorantim,place/suburb,Ibiúna,7.2,bairro,ok,"local: Votorantim, no município de Ibiúna",2026-12-23
+CI-091,"Aeroporto de Congonhas, São Paulo, São Paulo, Brasil",-23.6274146,-46.6555610,Aeroporto de São Paulo/Congonhas - Deputado Freitas Nobre,aeroway/aerodrome,São Paulo,8.8,aproximado,ok,"local: no ar, na aproximação do Aeroporto de Congonhas",2026-12-23
+CI-097,Lagoa do Chicão; Chicão,,,,,,,,nao_encontrado,local: Lagoa do Chicão,2026-12-23
+CI-098,Colégio Sacré-Coeur de Marie; Sacré Coeur de Marie; Colégio Sacre Coeur,,,,,,,,nao_encontrado,local: Colégio Sacre Coeur de Marie (leitura incerta),2026-12-23
+CI-099,Lagoa do Chicão; Chicão,,,,,,,,nao_encontrado,local: Lagoa do Chicão,2026-12-23
+SN-0001,"Cemitério, Serra dos Aimorés, Minas Gerais, Brasil",-17.7893540,-40.2540747,Cemitério de Serra dos Aimorés,landuse/cemetery,Serra dos Aimorés,1.0,ponto,ok,local: imediações do Cemitério Municipal,2026-12-23
+SN-0003,Bebedouro,,,,,,,,nao_encontrado,local: localidade de Bebedouro,2026-12-23
+SN-0005,"Represa do Funil, Itatiaia, Rio de Janeiro, Brasil",-22.5703571,-44.5778854,Represa do Funil,water/reservoir,Resende,14.2,aproximado,ok,local: perto da Represa do Funil,2026-12-23
+SN-0007,"Maciambu, Palhoça, Santa Catarina, Brasil",-27.8251742,-48.6406932,Maciambu Pequeno,boundary/administrative,Palhoça,20.2,bairro,ok,"local: na estrada, em Massiambu",2026-12-23
+SN-0008,"Estação Ferroviária de Guaratinguetá, Guaratinguetá, São Paulo, Brasil",-22.8139750,-45.1914061,Estação Ferroviária desativada de Guaratinguetá,amenity/community_centre,Guaratinguetá,0.9,ponto,ok,local: perto da Estação Ferroviária,2026-12-23
+SN-0009,"Rua Vasco da Gama, Guaratinguetá, São Paulo, Brasil",-22.8246672,-45.2053706,Rua Vasco da Gama,highway/residential,Guaratinguetá,2.6,rua,ok,local: Rua Vasco da Gama,2026-12-23

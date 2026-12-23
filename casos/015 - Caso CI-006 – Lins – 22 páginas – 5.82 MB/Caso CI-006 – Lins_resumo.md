@@ -156,8 +156,8 @@ ocorrencias:
     grau: firme
     nota: mesmo observador, dia e hora; a ficha diz objeto vermelho mudando para verde-azulado, do tamanho de uma bola de futebol, e "lagoas vulcânicas"
   - tipo: caso
-    documento: casos/019 (Caso SIOANI nº 011)
-    ref: pasta ainda não padronizada
+    documento: casos/019 (Caso CI-011, Lins)
+    ref: O-001 (CI-011)
     grau: firme
     nota: o resumo antigo dessa pasta traz Lins, 12/10/1968, 20h30, guarda noturno, bola de futebol vermelha e verde-azulada, mas chama o observador de Joaquim Moraes (a ficha CI-011 e este recorte dizem Joaquim Marcos)
   - tipo: boletim
@@ -228,10 +228,10 @@ ocorrencias:
     grau: firme
     nota: mesmo observador (Leôncio/Leonci Nunes Viana, cozinheiro), mesmo sanatório e a mesma cena; a ficha dá o dia 06/10/1968, diferente da madrugada de 25/08 do O-001
   - tipo: caso
-    documento: casos/020 (Caso SIOANI nº 013)
-    ref: pasta ainda não padronizada
-    grau: provavel
-    nota: o número do caso é igual ao número da ficha CI-013
+    documento: casos/020 (Caso CI-013, Lins)
+    ref: O-001 (CI-013)
+    grau: firme
+    nota: 'a pasta 020 é o relatório da ficha CI-013, do mesmo paciente Leôncio Nunes Viana citado no recorte'
   transcricao: completa
 - id: O-005
   paginas:
@@ -450,7 +450,7 @@ A p. 14 é um desenho colorido de cúpula com aba larga, sem texto. As pp. 15 a 
 - **Tripulantes:** o recorte não informa
 - **Relações:**
   - casos/001 (Casos do SIOANI de 1968) (O-014, págs. 31–32 (CI-011)): firme. Mesmo observador, dia e hora; a ficha diz objeto vermelho mudando para verde-azulado, do tamanho de uma bola de futebol, e "lagoas vulcânicas".
-  - casos/019 (Caso SIOANI nº 011) (pasta ainda não padronizada): firme. O resumo antigo dessa pasta traz Lins, 12/10/1968, 20h30, guarda noturno, bola de futebol vermelha e verde-azulada, mas chama o observador de Joaquim Moraes (a ficha CI-011 e este recorte dizem Joaquim Marcos).
+  - casos/019 (Caso CI-011, Lins) (O-001 (CI-011)): firme. O resumo antigo dessa pasta traz Lins, 12/10/1968, 20h30, guarda noturno, bola de futebol vermelha e verde-azulada, mas chama o observador de Joaquim Moraes (a ficha CI-011 e este recorte dizem Joaquim Marcos).
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-011, p. 17): firme. Lins, 12/10/1968, 20,30p, guarda-noturno.
 
 #### O-003 · p. 9 · 1968-10-13
@@ -478,7 +478,7 @@ A p. 14 é um desenho colorido de cúpula com aba larga, sem texto. As pp. 15 a 
 - **Tripulantes:** sim
 - **Relações:**
   - casos/001 (Casos do SIOANI de 1968) (O-016, págs. 35–36 (CI-013)): firme. Mesmo observador (Leôncio/Leonci Nunes Viana, cozinheiro), mesmo sanatório e a mesma cena; a ficha dá o dia 06/10/1968, diferente da madrugada de 25/08 do O-001.
-  - casos/020 (Caso SIOANI nº 013) (pasta ainda não padronizada): provável. O número do caso é igual ao número da ficha CI-013.
+  - casos/020 (Caso CI-013, Lins) (O-001 (CI-013)): firme. A pasta 020 é o relatório da ficha CI-013, do mesmo paciente Leôncio Nunes Viana citado no recorte.
 
 ### Promissão (1 ocorrência)
 

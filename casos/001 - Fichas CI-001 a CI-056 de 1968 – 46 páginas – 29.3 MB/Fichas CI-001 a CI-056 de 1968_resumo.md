@@ -614,10 +614,10 @@ ocorrencias:
     grau: firme
     nota: mesmo município, data e horário
   - tipo: caso
-    documento: casos/019 (Caso SIOANI nº 011)
-    ref: pasta ainda não padronizada
-    grau: provavel
-    nota: o número do caso é igual ao número da ficha CI
+    documento: casos/019 (Caso CI-011, Lins)
+    ref: O-001 (CI-011)
+    grau: firme
+    nota: 'a pasta 019 é o relatório desta ficha: mesmo observador, data e hora (CI-011)'
   - tipo: caso
     documento: casos/015 (Caso SIOANI nº 006)
     ref: O-002, p. 9 (recorte "Discos continuam rondando Lins")
@@ -700,10 +700,10 @@ ocorrencias:
     grau: firme
     nota: mesmo município, data e horário
   - tipo: caso
-    documento: casos/020 (Caso SIOANI nº 013)
-    ref: pasta ainda não padronizada
-    grau: provavel
-    nota: o número do caso é igual ao número da ficha CI
+    documento: casos/020 (Caso CI-013, Lins)
+    ref: O-001 (CI-013)
+    grau: firme
+    nota: 'a pasta 020 é o relatório desta ficha: mesmo observador, sanatório, data e hora (CI-013)'
   - tipo: caso
     documento: casos/015 (Caso SIOANI nº 006)
     ref: O-004, p. 9 (recorte "Discos continuam rondando Lins")
@@ -1133,7 +1133,7 @@ Compilado de **21 ocorrências de 1968** em fichas da CIOANI. Cada caso tem, em 
 - **Tripulantes:** a ficha não informa
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-011, p. 17): firme. Mesmo município, data e horário.
-  - casos/019 (Caso SIOANI nº 011) (pasta ainda não padronizada): provável. O número do caso é igual ao número da ficha CI.
+  - casos/019 (Caso CI-011, Lins) (O-001 (CI-011)): firme. A pasta 019 é o relatório desta ficha: mesmo observador, data e hora (CI-011).
   - casos/015 (Caso SIOANI nº 006) (O-002, p. 9 (recorte "Discos continuam rondando Lins")): firme. O recorte traz Joaquim Marcos, guarda particular de 68 anos, vendo uma bola de fogo em Lins "no dia 12 do corrente, às 20,30 horas"; mesmo nome, dia e hora desta ficha (mês e ano do recorte inferidos a partir daqui).
 
 #### O-015 · págs. 33–34 · 1968-10-03
@@ -1161,7 +1161,7 @@ Compilado de **21 ocorrências de 1968** em fichas da CIOANI. Cada caso tem, em 
 - **Tripulantes:** a ficha não informa
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-013, p. 18): firme. Mesmo município, data e horário.
-  - casos/020 (Caso SIOANI nº 013) (pasta ainda não padronizada): provável. O número do caso é igual ao número da ficha CI.
+  - casos/020 (Caso CI-013, Lins) (O-001 (CI-013)): firme. A pasta 020 é o relatório desta ficha: mesmo observador, sanatório, data e hora (CI-013).
   - casos/015 (Caso SIOANI nº 006) (O-004, p. 9 (recorte "Discos continuam rondando Lins")): firme. O recorte traz Leôncio Nunes Viana, cozinheiro de 44 anos, leito 59 do sanatório, que viu da janela um farol amarelo e o aparelho iluminado por dentro, com cúpula transparente e três pessoas de branco; mesma testemunha e mesma cena desta ficha (o recorte não dá a data).
 
 #### O-019 · págs. 41–42 · 1968

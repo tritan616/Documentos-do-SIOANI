@@ -110,6 +110,11 @@ ocorrencias:
   - tipo: boletim
     documento: Boletim SIOANI nº 2 (boletins/006)
     ref: ficha XLIV - CI-045, p. 34
+    grau: firme
+    nota: 'a ficha XLIV - CI-045 do Boletim é do mesmo caso: mesma noite (22,15p de 4-3-69), Niterói, local e imediações iguais, outro policial investigador (primário incompleto, sem TV), que descreve uma fonte luminosa avermelhada vista por muitas pessoas; decisão do responsável pelo acervo em 23/12/2026'
+  - tipo: boletim
+    documento: Boletim SIOANI nº 2 (boletins/006)
+    ref: ficha XLIV - CI-045, p. 34
     grau: possivel
     nota: outra ficha de policial investigador de Niterói, no mesmo dia e hora (4-3-69, 22,15p), com "fonte luminosa avermelhada; grande altura e velocidade; vista por muitas pessoas"; pode ser o segundo policial ou o mesmo fato; não há como decidir
   - tipo: reportagem
@@ -244,6 +249,7 @@ Relatório sôbre OANI nº **046** (formulário longo da CIOANI), preenchido em 
 - **Relações:**
   - casos/003 (Casos do SIOANI de 1969) (O-024, págs. 39–40 (ficha CI-046)): firme. Mesmo observador (Bento Durão de Barros, policial investigador), Niterói, 22:15; a ficha traz a síntese datilografada e a data 4-3-69, com o mês sobreposto.
   - Boletim SIOANI nº 2 (boletins/006) (ficha XLV - CI-046, p. 34): firme. Niterói (RJ), 22,15p de 4-3-69, policial investigador, primário, não possui TV, habitado, casas, fábricas, hospital e antenas de rádio; "OANI arredondado, côr alaranjada, ruído de chiado, deslocando-se a grande velocidade; movimento giratório sôbre seu eixo imaginário"; o relatório cita programas de TV da casa da família, e vale o Boletim.
+  - Boletim SIOANI nº 2 (boletins/006) (ficha XLIV - CI-045, p. 34): firme. A ficha XLIV - CI-045 do Boletim é do mesmo caso: mesma noite (22,15p de 4-3-69), Niterói, local e imediações iguais, outro policial investigador (primário incompleto, sem TV), que descreve uma fonte luminosa avermelhada vista por muitas pessoas; decisão do responsável pelo acervo em 23/12/2026.
   - Boletim SIOANI nº 2 (boletins/006) (ficha XLIV - CI-045, p. 34): possível. Outra ficha de policial investigador de Niterói, no mesmo dia e hora (4-3-69, 22,15p), com "fonte luminosa avermelhada; grande altura e velocidade; vista por muitas pessoas"; pode ser o segundo policial ou o mesmo fato; não há como decidir.
   - este mesmo PDF (pp. 20 e 21 (Última Hora, 5/Maio/69)): firme. Dois exemplares do mesmo recorte, "Viram um disco voador em Niterói", com o Horto Florestal, a Secretaria de Agricultura, a 3ª Delegacia e o som estridente com foco de luz amarela; na p. 20 a anotação a lápis cita Bento Durão de Barros e José Ayres de Andrade, Guarda Civil.
   - catalogos_de_reportagens/085 (NSISA_BR) (M-003, pág. 4, 03/05/1969, e M-032, pág. 40, 03/05/1969 (EP-03)): provável. A reportagem fala do investigador Bento Durão de Barros, do 3º DP de Niterói, que viu às 22h um objeto ovoide, com som estridente e foco de luz amarelada, sôbre o Horto Florestal; a matéria dá o fato em 02/05/1969, data diferente da ficha.
@@ -283,6 +289,7 @@ Ver as ocorrências na seção 3: cada uma traz o local, a data, os observadores
 
 ## 9. Observações sobre o documento
 
+- **Segundo observador no Boletim:** o Boletim nº 2 (p. 34) traz, antes desta ficha, a XLIV - CI-045, com a mesma noite (22,15p de 4-3-69), o mesmo município, local e imediações e outro policial investigador (primário incompleto, sem TV), que viu uma fonte luminosa avermelhada "vista por muitas pessoas". É o mesmo caso, com um segundo policial (decisão do responsável pelo acervo, 23/12/2026). O número CI-045 do Boletim não é o do caso CI-045 do acervo (pasta 043, junho de 1969).
 - **Data:** vale o Boletim nº 2 (pasta 006, p. 34), 4-3-69. O relatório escreve "domingo", "04" e "outono", sem o mês. Mas 04/03/1969 foi terça-feira; 04/05/1969 foi domingo (conta nossa); o intervalo de 35 dias até 09/06/1969 dá 05/05/1969; o recorte é de 5/Maio/69, com "ontem à noite"; e o catálogo (pasta 085) dá 02/05/1969. A ficha da pasta 003 diz que o mês está sobreposto na datilografia. O mês fica em aberto, à espera da decisão do usuário.
 - **TV:** o relatório cita programas de TV da casa da família; o Boletim diz que não possui TV, e vale o Boletim.
 - **Outra ficha:** o Boletim tem também a ficha CI-045 (XLIV), de Niterói, 4-3-69, 22,15p, policial investigador, com outra descrição (fonte avermelhada a grande altura, vista por muitas pessoas). Pode ser o segundo policial ou o mesmo fato; não há como decidir.

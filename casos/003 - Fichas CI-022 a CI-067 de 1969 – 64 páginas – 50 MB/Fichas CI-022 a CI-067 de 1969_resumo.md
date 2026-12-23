@@ -380,10 +380,10 @@ ocorrencias:
     grau: firme
     nota: mesmo município e horário; o Boletim registra 1969-02
   - tipo: caso
-    documento: casos/038 (Caso SIOANI nº 037)
-    ref: pasta ainda não padronizada
-    grau: provavel
-    nota: o número do caso é igual ao número da ficha CI
+    documento: casos/038 (Caso CI-037, Pirassununga)
+    ref: O-001 (CI-037)
+    grau: firme
+    nota: 'a pasta 038 é o relatório desta ficha: mesmo número, município e horário (CI-037); o relatório dá o dia 19/02/1969'
   transcricao: completa
 - id: O-010
   paginas:
@@ -557,10 +557,10 @@ ocorrencias:
     grau: firme
     nota: mesmo município, data e horário
   - tipo: caso
-    documento: casos/031 (Caso SIOANI nº 030)
-    ref: pasta ainda não padronizada
-    grau: provavel
-    nota: o número do caso é igual ao número da ficha CI
+    documento: casos/031 (Caso CI-030, Belo Horizonte)
+    ref: O-001 (CI-030)
+    grau: firme
+    nota: 'a pasta 031 é o relatório desta ficha: mesmo número, município, data e horário (CI-030)'
   transcricao: completa
 - id: O-014
   paginas:
@@ -1018,6 +1018,11 @@ ocorrencias:
     ref: ficha CI-046, p. 34
     grau: firme
     nota: mesmo município, data e horário
+  - tipo: boletim
+    documento: Boletim SIOANI nº 2 (boletins/006)
+    ref: ficha XLIV - CI-045, p. 34
+    grau: firme
+    nota: 'a ficha XLIV - CI-045 do Boletim é do mesmo caso: mesma noite (22,15p de 4-3-69), Niterói, local e imediações iguais, outro policial investigador (primário incompleto, sem TV), que descreve uma fonte luminosa avermelhada vista por muitas pessoas; decisão do responsável pelo acervo em 23/12/2026'
   - tipo: caso
     documento: casos/044 (Caso CI-046, Niterói)
     ref: Relatório sôbre OANI nº 046, págs. 1–22
@@ -1705,7 +1710,7 @@ Compilado de **35 ocorrências**, quase todas de 1969, em fichas da CIOANI: a fi
 - **Tripulantes:** a ficha não informa
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-037, p. 30): firme. Mesmo município e horário; o Boletim registra 1969-02.
-  - casos/038 (Caso SIOANI nº 037) (pasta ainda não padronizada): provável. O número do caso é igual ao número da ficha CI.
+  - casos/038 (Caso CI-037, Pirassununga) (O-001 (CI-037)): firme. A pasta 038 é o relatório desta ficha: mesmo número, município e horário (CI-037); o relatório dá o dia 19/02/1969.
 
 ### Tietê (2 ocorrências)
 
@@ -1751,7 +1756,7 @@ Compilado de **35 ocorrências**, quase todas de 1969, em fichas da CIOANI: a fi
 - **Tripulantes:** a ficha não informa
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-030, p. 26): firme. Mesmo município, data e horário.
-  - casos/031 (Caso SIOANI nº 030) (pasta ainda não padronizada): provável. O número do caso é igual ao número da ficha CI.
+  - casos/031 (Caso CI-030, Belo Horizonte) (O-001 (CI-030)): firme. A pasta 031 é o relatório desta ficha: mesmo número, município, data e horário (CI-030).
 
 #### O-035 · págs. 63–64 · 1969-02-19
 
@@ -1966,6 +1971,7 @@ Compilado de **35 ocorrências**, quase todas de 1969, em fichas da CIOANI: a fi
 - **Tripulantes:** a ficha não informa
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-046, p. 34): firme. Mesmo município, data e horário.
+  - Boletim SIOANI nº 2 (boletins/006) (ficha XLIV - CI-045, p. 34): firme. A ficha XLIV - CI-045 do Boletim é do mesmo caso: mesma noite (22,15p de 4-3-69), Niterói, local e imediações iguais, outro policial investigador (primário incompleto, sem TV), que descreve uma fonte luminosa avermelhada vista por muitas pessoas; decisão do responsável pelo acervo em 23/12/2026.
   - casos/044 (Caso CI-046, Niterói) (Relatório sôbre OANI nº 046, págs. 1–22): firme. Mesmo observador (Bento Durão de Barros, policial investigador), Niterói, 22:15; o relatório traz a descrição completa, o croqui e o recorte da Última Hora.
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-045, p. 34): possível. Outra ficha de policial investigador de Niterói, no mesmo dia e hora (04/03/1969, 22h15).
   - catalogos_de_reportagens/085 (NSISA_BR) (M-003, pág. 4, 03/05/1969, e M-032, pág. 40, 03/05/1969 (EP-03)): provável. A reportagem fala do investigador Bento Durão de Barros, do 3º DP de Niterói, que viu às 22h um objeto ovoide, com som estridente e foco de luz amarelada, sôbre o Hôrto Florestal; a data da reportagem (02/05/1969) difere da data da ficha.
