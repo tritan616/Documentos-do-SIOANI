@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '026'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 019: luz circular imóvel vista por um técnico de TV e rádio em Lins, 1968'

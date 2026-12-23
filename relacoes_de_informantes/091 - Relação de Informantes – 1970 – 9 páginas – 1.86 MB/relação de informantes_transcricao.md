@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 091
 tipo_documento: relacao_informantes
 titulo: Relação de PIOANI e IOANI, com fichas

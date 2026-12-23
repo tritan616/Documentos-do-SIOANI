@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 008
 tipo_documento: credencial
 titulo: Cédula individual (carteirinha) do CIOANI, exemplar "MODELO"
@@ -35,6 +35,7 @@ palavras_chave:
 - modelo
 materias: []
 ocorrencias: []
+depoimentos: []
 organizacoes:
 - sigla: CIOANI
   nome: Central de Investigação de Objetos Aéreos Não Identificados (a sigla aparece no logotipo e na recomendação 5)

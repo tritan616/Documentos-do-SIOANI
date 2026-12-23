@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 088
 tipo_documento: identidade_visual
 titulo: Emblema da CIOANI e da 4ª Zona Aérea
@@ -36,6 +36,7 @@ palavras_chave:
 - círculo branco
 materias: []
 ocorrencias: []
+depoimentos: []
 organizacoes:
 - sigla: CIOANI
   nome: Central de Investigação de Objetos Aéreos Não Identificados (a sigla aparece no emblema; o nome vem do Boletim nº 1)

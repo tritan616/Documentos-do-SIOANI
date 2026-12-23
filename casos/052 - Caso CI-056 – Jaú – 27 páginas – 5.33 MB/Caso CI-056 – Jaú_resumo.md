@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '052'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 056: objeto ovalado amarelo côr de ouro visto da janela do quarto, Jaú, 1968, com croqui, desenhos, diapositivo e fotografias'
@@ -122,6 +122,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as transcrições não citam Geraldo Mor de Almeida nem Jaú
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

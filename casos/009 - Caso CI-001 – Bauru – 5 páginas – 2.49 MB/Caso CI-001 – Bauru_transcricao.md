@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 009
 tipo_documento: caso
 titulo: 'Relatório ONI nº 001: observação em Bauru (Chácara Emmes), 1968, com recorte do Jornal da Cidade'

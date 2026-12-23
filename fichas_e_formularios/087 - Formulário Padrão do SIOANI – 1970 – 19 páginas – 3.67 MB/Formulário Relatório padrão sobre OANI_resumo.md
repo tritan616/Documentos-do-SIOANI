@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 087
 tipo_documento: ficha_formulario
 titulo: 'Formulário padrão: Relatório sôbre OANI (questionário do observador)'
@@ -37,6 +37,7 @@ palavras_chave:
 - efeitos simultâneos
 materias: []
 ocorrencias: []
+depoimentos: []
 organizacoes:
 - sigla: CIOANI
   nome: Central de Investigação de Objetos Aéreos Não Identificados (assinatura "Chefe da CIOANI")

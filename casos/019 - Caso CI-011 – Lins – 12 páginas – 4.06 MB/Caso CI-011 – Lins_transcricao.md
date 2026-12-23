@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 019
 tipo_documento: caso
 titulo: 'Relatório ONI nº 011: bola luminosa vista por um guarda noturno em Lins, 12/10/1968, com observação psiquiátrica'

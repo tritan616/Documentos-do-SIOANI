@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '001'
 tipo_documento: caso
 titulo: Casos do SIOANI de 1968 (21 ocorrências em fichas CI)
@@ -898,6 +898,7 @@ ocorrencias:
     grau: firme
     nota: mesmo observador (administrador do Parque Turístico de Serra Negra), Serra Negra, 12/10/1968, 20:00; o relatório traz a descrição completa, o desenho e o recorte de O Serrano
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

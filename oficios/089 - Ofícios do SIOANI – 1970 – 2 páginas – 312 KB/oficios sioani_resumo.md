@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 089
 tipo_documento: oficio
 titulo: Ofícios de encaminhamento à 4ª Zona Aérea (Florianópolis, 1970; Recife, 1969)
@@ -40,6 +40,7 @@ palavras_chave:
 - Pernambuco
 materias: []
 ocorrencias: []
+depoimentos: []
 organizacoes:
 - sigla: null
   nome: Ministério da Aeronáutica

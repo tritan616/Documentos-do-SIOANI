@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '020'
 tipo_documento: caso
 titulo: 'Relatório ONI nº 013: farol e globo luminoso vistos da janela do Sanatório Clemente Ferreira, Lins, 06/10/1968, com observação psiquiátrica'
@@ -109,6 +109,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: nenhuma das duas fala de Lins
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

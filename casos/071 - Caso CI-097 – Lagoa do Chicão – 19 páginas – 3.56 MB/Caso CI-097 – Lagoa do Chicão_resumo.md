@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '071'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 097: objeto redondo sôbre uma montanha, filmado em 16 mm por um professor, Lagoa do Chicão, Matozinhos, 1969'
@@ -116,6 +116,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as transcrições não citam Matozinhos nem Lagoa do Chicão
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

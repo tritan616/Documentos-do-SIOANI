@@ -1,12 +1,12 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '072'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 098: objeto em forma de cone com luz prateada sôbre o jardim de um colégio, Belo Horizonte, 24/11/1970, com marca no solo'
 numero_documento:
 - 098
-data_documento: '1970-11-24'
-data_precisao: dia
+data_documento: '1971'
+data_precisao: ano
 datas_adicionais: []
 orgao_emissor: CIOANI, Quarta Zona Aérea, Fôrça Aérea Brasileira (formulário Relatório sôbre OANI; relator "Alfa-Centauro")
 local_emissao: Belo Horizonte (MG)
@@ -118,6 +118,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as transcrições não citam Belo Horizonte, 1970
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []
@@ -132,7 +133,7 @@ locais_mencionados: []
 | Tipo | caso |
 | Título | Relatório sôbre OANI nº 098: objeto em forma de cone com luz prateada sôbre o jardim de um colégio, Belo Horizonte, 24/11/1970, com marca no solo |
 | Número | nº 098 |
-| Data do documento | 1970-11-24 (dia) |
+| Data do documento | 1971 (ano) |
 | Datas adicionais | — |
 | Órgão emissor | CIOANI, Quarta Zona Aérea, Fôrça Aérea Brasileira (formulário Relatório sôbre OANI; relator "Alfa-Centauro") |
 | Local de emissão | Belo Horizonte (MG) |
@@ -264,6 +265,7 @@ Ver as ocorrências na seção 3: cada uma traz o local, a data, os observadores
 
 ## 9. Observações sobre o documento
 
+- **Data do documento:** a folha de rosto não tem data de preenchimento (p. 1). O intervalo de "1 mês e 26 dias" (p. 4), contado de 24/11/1970, leva a cêrca de 19/01/1971; por isso a data do documento ficou só como o ano **1971** (inferência). Antes estava, por engano, a data do fato (24/11/1970).
 - **Ficha CI-098:** o Boletim nº 2 é anterior ao fato e os compilados 001 e 003 não têm esta ficha. "CI-098" é só o número do relatório. A pasta é de 1970, apesar de o nome antigo dizer 1969.
 - **Data:** "24/11" na p. 6, com o ano 1970 e "primavera"; os resumos antigos liam 24 de outubro. Dia da semana e data de preenchimento em branco.
 - **Nome:** "Sara de Oliveira e filha" (pp. 2 e 1); os resumos antigos liam "Lara". O "e filha" não é explicado; a observadora tem 22 anos e é solteira.

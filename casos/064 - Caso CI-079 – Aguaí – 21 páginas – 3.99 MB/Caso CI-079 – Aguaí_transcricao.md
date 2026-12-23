@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '064'
 tipo_documento: caso
 titulo: 'Solicitação de Pesquisa nº 014 (Aguaí, SP): disco voador que seguiu um ônibus de jogadores, fevereiro de 1969, com ofício de devolução do questionário em branco'

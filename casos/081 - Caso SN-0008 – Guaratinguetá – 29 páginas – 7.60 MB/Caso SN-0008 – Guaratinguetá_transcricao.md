@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 081
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI (Guaratinguetá, SP): disco com cúpula e tripulante de 1,2 m perto da estação ferroviária, 30/07/1970, com fotografias de marcas'

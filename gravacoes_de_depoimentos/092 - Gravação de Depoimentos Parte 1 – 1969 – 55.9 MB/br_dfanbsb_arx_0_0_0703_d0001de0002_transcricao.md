@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 092
 tipo_documento: gravacao
 titulo: Gravação de depoimentos, parte 1 (Ibiúna, Aracariguama, Osasco e Bauru)

@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 038
 tipo_documento: caso
 titulo: Relatório sôbre OANI nº 037 e depoimentos de três avistamentos na Fazenda Bela Aliança, Pirassununga (31/12/1968, 19/02/1969 e 17-18/04/1969)

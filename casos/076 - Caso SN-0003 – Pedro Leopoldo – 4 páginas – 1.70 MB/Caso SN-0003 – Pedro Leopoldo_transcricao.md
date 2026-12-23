@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '076'
 tipo_documento: caso
 titulo: 'Relatório nº 1 do prof. Angelo Heleodoro dos Santos: três objetos vistos e filmados em Bebedouro, Pedro Leopoldo (MG), madrugada de 9 de junho de 1969'

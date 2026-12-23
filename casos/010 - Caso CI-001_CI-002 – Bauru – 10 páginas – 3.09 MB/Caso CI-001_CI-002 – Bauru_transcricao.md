@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '010'
 tipo_documento: caso
 titulo: 'Relatórios ONI nº 001 e 002 (versões manuscritas): observações em Bauru (Chácara Emmes), 1968'

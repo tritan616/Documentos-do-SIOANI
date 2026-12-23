@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 008
 tipo_documento: credencial
 titulo: Cédula individual (carteirinha) do CIOANI, exemplar "MODELO"

@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '025'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 018: objeto metálico oval de 30 m na Fazenda Paineiras, Araras, 1955 (Arnaldo Aagaard Mathiesen)'

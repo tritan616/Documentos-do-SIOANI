@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '067'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 090: luz do tamanho de uma bola de futebol vista duas noites em Votorantim, Ibiúna, agosto de 1970'

@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 048
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 051: objeto luminoso circular com seis fachos de luz vermelha sobre a Igreja de S. Judas, São Paulo, fins de maio de 1969'

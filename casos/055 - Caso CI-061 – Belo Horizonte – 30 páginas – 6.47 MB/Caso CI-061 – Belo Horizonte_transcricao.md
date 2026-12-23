@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '055'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 061: objeto que parou sôbre uma subestação da Cemig, ao longo da linha de alta tensão, 19/02/1969, com desenhos e observação psiquiátrica'

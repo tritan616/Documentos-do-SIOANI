@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '037'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 036: objeto azul em forma de pêra, com antenas luminosas e queda de luz no Parque Turístico de Serra Negra, 12/10/1968'

@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 009
 tipo_documento: caso
 titulo: 'Relatório ONI nº 001: observação em Bauru (Chácara Emmes), 1968, com recorte do Jornal da Cidade'
@@ -97,6 +97,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: mesma cidade; a gravação trata de um fenômeno de 1969
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

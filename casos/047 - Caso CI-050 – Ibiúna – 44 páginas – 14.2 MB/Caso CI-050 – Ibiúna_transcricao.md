@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '047'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 050: luminosidade branca com 4 janelas numa colina de Ibiúna, 07/06/1969, com marcas no capim, fotografias e diapositivos'

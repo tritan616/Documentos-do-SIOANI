@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 093
 tipo_documento: gravacao
 titulo: Gravação de depoimentos, parte 2 (continuação do caso de Bauru; só 5 minutos audíveis)

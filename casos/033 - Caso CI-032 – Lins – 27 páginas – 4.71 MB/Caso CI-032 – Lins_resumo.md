@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '033'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 032: objeto elíptico com duas antenas luminosas visto por um industrial junto ao campo de futebol de Lins, 14/03/1969'
@@ -126,6 +126,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as transcrições das duas não citam Lins, Garavello nem Goffi
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

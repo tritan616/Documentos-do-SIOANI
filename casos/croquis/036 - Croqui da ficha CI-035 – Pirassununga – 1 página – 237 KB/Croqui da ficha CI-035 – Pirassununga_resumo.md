@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '036'
 tipo_documento: caso
 titulo: Croqui da ficha CI-035 do Boletim nº 2 – Pirassununga (SP), 1968
@@ -68,6 +68,7 @@ ocorrencias:
     grau: provavel
     nota: Piraçununga (SP), 21,00p de 26-11-68, engenheiro agrônomo, possui TV, universitário, êrmo; "OANI semelhante a um Zeppellim; grande plataforma circular e na parte inferior uma série de parabrisas quadrados, brancos; o resto da estrutura era côr cinza-chumbo"
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

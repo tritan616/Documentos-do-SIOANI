@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '041'
 tipo_documento: caso
 titulo: Desenhos do rosto de um ser de barba e orelhas pontudas da ficha CI-040 do Boletim nº 2 – Fazenda Jaraguá (MG), 1969
@@ -78,6 +78,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as transcrições das duas não falam deste caso
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

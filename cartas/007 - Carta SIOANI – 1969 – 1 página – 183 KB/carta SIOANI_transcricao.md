@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '007'
 tipo_documento: carta
 titulo: Carta de encaminhamento do Boletim SIOANI nº 1

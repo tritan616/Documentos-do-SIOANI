@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 018
 tipo_documento: caso
 titulo: Croqui da ficha CI-009 do Boletim nº 2 – Lins (SP), 1968
@@ -66,6 +66,7 @@ ocorrencias:
     grau: provavel
     nota: Lins, 02/10/1968, 6,20p, motorista, primária, não possui TV
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

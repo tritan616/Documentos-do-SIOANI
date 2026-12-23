@@ -1,12 +1,12 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '072'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 098: objeto em forma de cone com luz prateada sôbre o jardim de um colégio, Belo Horizonte, 24/11/1970, com marca no solo'
 numero_documento:
 - 098
-data_documento: '1970-11-24'
-data_precisao: dia
+data_documento: '1971'
+data_precisao: ano
 datas_adicionais: []
 orgao_emissor: CIOANI, Quarta Zona Aérea, Fôrça Aérea Brasileira (formulário Relatório sôbre OANI; relator "Alfa-Centauro")
 local_emissao: Belo Horizonte (MG)

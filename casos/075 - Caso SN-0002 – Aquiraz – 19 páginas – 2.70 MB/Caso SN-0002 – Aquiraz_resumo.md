@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '075'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI (Aquiraz, CE): objeto como uma estrêla que cresceu até o tamanho de uma bola de futebol, 28/02/1969, enviado pela Base Aérea de Fortaleza'
@@ -104,6 +104,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as transcrições não citam Aquiraz nem Fortaleza
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

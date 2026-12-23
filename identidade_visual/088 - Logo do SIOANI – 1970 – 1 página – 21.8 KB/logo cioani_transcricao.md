@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 088
 tipo_documento: identidade_visual
 titulo: Emblema da CIOANI e da 4ª Zona Aérea

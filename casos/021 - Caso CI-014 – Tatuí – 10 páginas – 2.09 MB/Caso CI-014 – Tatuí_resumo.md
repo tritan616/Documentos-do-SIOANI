@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '021'
 tipo_documento: caso
 titulo: 'Relatório ONI nº 014: objeto ovalado verde-azulado na Praça da Cadeia, Tatuí, 10/10/1968, com observação psiquiátrica'
@@ -101,6 +101,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: nenhuma das duas fala de Tatuí
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '016'
 tipo_documento: caso
 titulo: 'Relatório ONI nº 007: objeto retangular sobre a igreja de Santa Terezinha, Bauru, 1968, com desenhos'
@@ -95,6 +95,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: mesma cidade; a gravação trata de um fenômeno de 1969
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

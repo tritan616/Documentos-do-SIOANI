@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '032'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 031: objeto ovado, do tamanho de um Karman Ghia, visto por um eletricista junto à subestação de Lins, madrugada de 16/03/1969'

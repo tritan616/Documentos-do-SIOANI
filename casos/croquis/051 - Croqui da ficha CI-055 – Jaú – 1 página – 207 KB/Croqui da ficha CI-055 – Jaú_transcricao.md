@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '051'
 tipo_documento: caso
 titulo: Croqui da ficha CI-055 do Boletim nº 2 – Jaú (SP), 24/03/1969

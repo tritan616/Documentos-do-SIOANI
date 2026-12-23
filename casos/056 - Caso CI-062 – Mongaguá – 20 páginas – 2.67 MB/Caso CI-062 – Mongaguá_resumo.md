@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '056'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 062: objeto elíptico alaranjado que desceu até o mar, Mongaguá, cerca de 1955 ou 1956, comunicado em 1969'
@@ -107,6 +107,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as transcrições não citam Mongaguá, Itanhaém nem o observador
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

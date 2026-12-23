@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '042'
 tipo_documento: caso
 titulo: 'Relatório sôbre ONI nº 041 e documentos de Passa Tempo (MG): objeto prateado visto a grande altura às 16h de 18/02/1969'

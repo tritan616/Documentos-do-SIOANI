@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '050'
 tipo_documento: caso
 titulo: Croqui da ficha CI-053 do Boletim nº 2 – Franco da Rocha (SP), 19/06/1969
@@ -79,6 +79,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as transcrições das duas não falam deste caso
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

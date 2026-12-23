@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 079
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI (Passa Tempo, MG): luz amarela em forma de estrêla que ficou alaranjada e seguiu para o norte, 06/09/1970'

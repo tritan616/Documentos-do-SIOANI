@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '025'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 018: objeto metálico oval de 30 m na Fazenda Paineiras, Araras, 1955 (Arnaldo Aagaard Mathiesen)'
@@ -106,6 +106,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: nenhuma das duas fala de Araras
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []
@@ -224,6 +225,7 @@ Ver as ocorrências na seção 3: cada uma traz o local, a data, os observadores
 
 ## 9. Observações sobre o documento
 
+- **Ano e intervalo:** o fato está registrado em maio de 1955, como diz o relatório; mas o intervalo escrito no formulário (p. 4), "10 a 11 anos" até o preenchimento (01/12/1968), levaria a 1957 ou 1958. É a mesma divergência da pasta 024 (o pai); valeu o ano escrito (1955).
 - **Mesmo fato do `casos/024` (Caso nº 017):** ver observação lá. Diferenças: altura em que pairou (5 m aqui; 50 m no pai), duração (3 a 4 minutos aqui; 2 a 3 lá), sinais de umidade (aqui "úmido", com o "seco" riscado; lá, seco) e testemunhas em grupo (± 6 pessoas aqui; ± 10 lá).
 - **Capa:** a margem traz "PAI" e "atlético", como nota do relator; a pasta 024 traz "FILHO" e "pícnico"; as palavras parecem se referir ao outro observador (inferência).
 - **Nome:** a linha 1 traz "ARNALDO AAGAARD" e, escrito à direita da linha seguinte, "MATHIESEN"; o resumo usa "Arnaldo Aagaard Mathiesen" (o pai é Adolfo Mario Mathiesen).

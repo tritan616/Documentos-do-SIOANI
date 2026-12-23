@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '014'
 tipo_documento: caso
 titulo: Croqui da ficha CI-005 do Boletim nº 2 – Lins (SP), 1968
@@ -64,6 +64,7 @@ ocorrencias:
     grau: provavel
     nota: Lins, 28/08/1968, 6,45p, comerciante, primária
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '031'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 030 e a pesquisa da CIOANI: dois objetos luminosos azuis vistos por um corretor de imóveis em Belo Horizonte, madrugada do Natal de 1968'

@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '035'
 tipo_documento: caso
 titulo: Croqui da ficha CI-034 do Boletim nº 2 – Pirassununga (SP), sem data (1969 pela pasta)

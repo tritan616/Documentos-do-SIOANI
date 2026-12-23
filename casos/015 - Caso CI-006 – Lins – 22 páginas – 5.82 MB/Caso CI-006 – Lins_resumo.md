@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '015'
 tipo_documento: caso
 titulo: 'Relatório ONI nº 006: tripulante pede água no Sanatório Clemente Ferreira, Lins, 25/08/1968, com recorte de jornal, observação psiquiátrica e fotografias'
@@ -267,6 +267,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: nenhuma ficha com esses observadores nem com esse local
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

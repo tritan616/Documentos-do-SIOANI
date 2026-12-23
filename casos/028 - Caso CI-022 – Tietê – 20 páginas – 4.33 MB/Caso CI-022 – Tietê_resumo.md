@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 028
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 022: objeto ovóide visto por um dentista em Tietê, 1969 (o relatório diz Mineiros do Tietê)'
@@ -104,6 +104,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as gravações citam o município de Tietê, mas tratam de outro fato
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

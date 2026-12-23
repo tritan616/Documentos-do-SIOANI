@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '024'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 017: objeto metálico oval de 30 m na Fazenda Paineiras, Araras, 1955 (Adolfo Mario Mathiesen)'
@@ -106,6 +106,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: nenhuma das duas fala de Araras
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 039
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 038: duas bolas vermelhas alaranjadas vistas várias noites na Fazenda Bonança, Ibiúna, março e abril de 1969'
@@ -114,7 +114,7 @@ ocorrencias:
     nota: Ibiúna (SP), 19 ou 21,30p, industriário, possui TV, universitário incompleto, habitado, casas e usina elétrica de 220 volts; "várias fontes luminosas, tamanho de bola de futebol", alaranjadas, a 200 m; o Boletim não traz data; o desenho da ficha, um círculo hachurado "vermelho alaranjado" e órbitas entrelaçadas, é do mesmo tipo dos desenhos das pp. 21 e 22
   - tipo: gravacao
     documento: gravacoes_de_depoimentos/092
-    ref: depoimento 1, Ibiúna (00:05:19 a 00:17:28)
+    ref: D-001, depoimento 1, Ibiúna (00:05:19 a 00:17:28)
     grau: firme
     nota: Sebastião Junqueira Vilela é citado como uma das testemunhas das aparições de 16/03/1969; o depoente diz que ele é diretor comercial de uma firma de São Paulo
   - tipo: reportagem
@@ -123,6 +123,7 @@ ocorrencias:
     grau: provavel
     nota: a matéria fala de duas bolas luminosas que diàriamente percorrem o céu sôbre Ibiúna
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []
@@ -243,7 +244,7 @@ Relatório sôbre OANI nº **038** (formulário longo da CIOANI), preenchido em 
 - **Relações:**
   - casos/003 (Casos do SIOANI de 1969) (O-015, págs. 21–22 (ficha CI-038)): firme. Mesmo observador (Sebastião Junqueira Vilela, industriário), Ibiúna, 19h a 21h30; a ficha traz a síntese datilografada do relatório e o desenho; a ficha escreve Vilela e o relatório Villela.
   - Boletim SIOANI nº 2 (boletins/006) (ficha XXXVII - CI-038, p. 30): firme. Ibiúna (SP), 19 ou 21,30p, industriário, possui TV, universitário incompleto, habitado, casas e usina elétrica de 220 volts; "várias fontes luminosas, tamanho de bola de futebol", alaranjadas, a 200 m; o Boletim não traz data; o desenho da ficha, um círculo hachurado "vermelho alaranjado" e órbitas entrelaçadas, é do mesmo tipo dos desenhos das pp. 21 e 22.
-  - gravacoes_de_depoimentos/092 (depoimento 1, Ibiúna (00:05:19 a 00:17:28)): firme. Sebastião Junqueira Vilela é citado como uma das testemunhas das aparições de 16/03/1969; o depoente diz que ele é diretor comercial de uma firma de São Paulo.
+  - gravacoes_de_depoimentos/092 (D-001, depoimento 1, Ibiúna (00:05:19 a 00:17:28)): firme. Sebastião Junqueira Vilela é citado como uma das testemunhas das aparições de 16/03/1969; o depoente diz que ele é diretor comercial de uma firma de São Paulo.
   - catalogos_de_reportagens/085 (NSISA_BR) (M-055, pág. 65, Última Hora, 22/03/1969): provável. A matéria fala de duas bolas luminosas que diàriamente percorrem o céu sôbre Ibiúna.
 
 ## 4. Organizações, siglas e cargos

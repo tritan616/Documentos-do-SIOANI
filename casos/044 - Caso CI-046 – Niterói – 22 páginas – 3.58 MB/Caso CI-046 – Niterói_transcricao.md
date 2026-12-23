@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '044'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 046: objeto oval de luz amarela que girava e chiava, visto de um posto policial no Horto Florestal de Niterói'

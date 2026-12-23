@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 078
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI (Itatiaia, RJ): vigilante atira contra objeto de luzes coloridas perto da Represa do Funil, 30/08/1970, com observação psiquiátrica'

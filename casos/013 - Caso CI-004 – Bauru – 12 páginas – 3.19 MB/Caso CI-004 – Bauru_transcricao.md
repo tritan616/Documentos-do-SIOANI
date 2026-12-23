@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '013'
 tipo_documento: caso
 titulo: 'Relatório ONI nº 004: luta corporal com três "tripulantes" numa central elétrica de Bauru, 1968, com fotografias'

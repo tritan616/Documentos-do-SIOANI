@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '040'
 tipo_documento: caso
 titulo: Ofício com as declarações da ficha CI-039 do Boletim nº 2 – Presidente Prudente (SP), 24/04/1969 – Antonio Gulin e Cássio Vendramini, com esquema e recortes de jornal
@@ -98,6 +98,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as transcrições das duas não citam Presidente Prudente, Gulin nem Vendramini
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

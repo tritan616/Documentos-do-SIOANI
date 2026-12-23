@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '033'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 032: objeto elíptico com duas antenas luminosas visto por um industrial junto ao campo de futebol de Lins, 14/03/1969'

@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 059
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 066: objeto de núcleo azulado e luz branca visto por um capitão do Exército em treinamento, Fazenda São Domingos, Lins, 1969'

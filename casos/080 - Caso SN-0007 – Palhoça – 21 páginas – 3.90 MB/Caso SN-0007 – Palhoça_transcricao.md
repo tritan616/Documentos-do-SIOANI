@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 080
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI (Massiambu, Palhoça, SC): Kombi de 4 comerciantes gaúchos suspensa por um objeto de duas bacias, 13/07/1969'

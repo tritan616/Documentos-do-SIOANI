@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 085
 tipo_documento: catalogo_reportagens
 titulo: Catálogo de reportagens NSISA BR (recortes de jornais, 1969)
@@ -67,6 +67,7 @@ materias:
   - EP-01
   resumo: Na madrugada anterior, o fiscal Genildo Pereira Gomes e o colega Cláudio Silveira Dias, do 6º Setor de Vigilância, avistaram objetos luminosos em forma de prato, cálice e copo. Policiais da 29ª DP também os viram da janela da delegacia; o fenômeno já ocorrera no dia 27. O comissário comunicou o fato ao Instituto de Criminalística.
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-002
   paginas:
@@ -89,6 +90,7 @@ materias:
   - EP-01
   resumo: Chamada de primeira página, com foto de um homem apontando para o céu. Segundo a legenda, o fiscal Genildo, que viu evoluções de discos voadores na Pavuna, prevê que o fenômeno se repetirá no dia 5, no mesmo local e horário. Continua na p. 8 do jornal (reportagem da p. 2 deste catálogo).
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-003
   paginas:
@@ -117,6 +119,17 @@ materias:
   - EP-03
   resumo: O investigador de polícia Bento Durão de Barros, do 3º Distrito Policial de Niterói, disse ter visto à noite um disco oval, com som estridente e foco de luz amarelada, sobrevoar as matas do Horto Botânico, onde despacha o governador Geremias Fontes. Um jovem, Sidney, também viu. O fato foi comunicado ao delegado Expedito Cardoso.
   paginas_repetidas: []
+  relacoes:
+  - tipo: caso
+    documento: casos/044 (Caso CI-046, Niterói)
+    ref: O-001 (CI-046)
+    grau: provavel
+    nota: o investigador Bento Durão de Barros, do 3º DP de Niterói, viu às 22h um objeto ovoide sôbre o Hôrto Florestal; a data da matéria (02/05/1969) difere da ficha
+  - tipo: ficha
+    documento: casos/003 (Fichas CI-022 a CI-067 de 1969)
+    ref: O-024 (CI-046)
+    grau: provavel
+    nota: mesma ficha CI-046, no compilado
   transcricao: completa
 - id: M-004
   paginas:
@@ -145,6 +158,7 @@ materias:
   - EP-07
   resumo: 'Reportagem de síntese com vários avistamentos citados: em São José do Rio Preto, objeto oval prateado do tamanho de um teco-teco; em Assis, dois objetos luminosos vermelhos; em Minas, relatos em Santa Bárbara, Juiz de Fora, Lavras, Monte Claros e Mariana.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-005
   paginas:
@@ -180,6 +194,7 @@ materias:
   - EP-09
   resumo: O fotógrafo Pepe Martínez, de Goiânia, diz ter visto e fotografado (câmara Olympus-Pen, 3 chapas) um disco voador junto à Serra Dourada, na fazenda Areal, em Goiás Velho; peritos acham as fotos perfeitas demais. Em Jaraguá, o lavrador Paulo Alves Rezende diz ter visto um objeto luminoso decolar e cair. Em Brasília, fonte da Aeronáutica diz que a CIOANI está em criação na 4ª Zona Aérea; professores opinam sobre as fotos.
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-006
   paginas:
@@ -205,6 +220,7 @@ materias:
   - EP-08
   resumo: Fotografia de um objeto em forma de disco com cúpula, sobre folhagem, atribuída a Pepe Martínez. A legenda diz que as 3 fotos foram tiradas há um mês na Fazenda Areal, Goiás Velho. Complementa a reportagem da p. 6.
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-007
   paginas:
@@ -227,6 +243,7 @@ materias:
   - EP-10
   resumo: O inspetor da Polícia Florestal Oldack de Oliveira, em patrulhamento em Iaciara, viu às 2h30 um objeto redondo, com luzes que mudavam de cor e se apagavam, deslocando-se rápido na horizontal e na vertical, a cerca de 5 km. Foi visto por mais de uma hora e por cerca de 10 pessoas, entre elas dois advogados e um estrangeiro.
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-008
   paginas:
@@ -255,6 +272,7 @@ materias:
   - EP-01
   resumo: Os detetives Genildo Pereira Gomes e Cláudio Silveira Dias, do 6º Setor de Vigilância, e policiais da 29ª DP viram pela segunda vez um objeto luminoso sobrevoar a Pavuna por cerca de 1 hora, até 5h30; mudava de forma (estrela, copo, cálice, prato, funil) e de cor. As aparições anteriores foram nas madrugadas de 27 e 28 de abril; Genildo prevê nova aparição por volta do dia 5.
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-009
   paginas:
@@ -307,6 +325,7 @@ materias:
   - EP-18
   resumo: 'Reportagem geral de Carlos Neto, em três partes (Diário de Notícias, 04/05/1969), que afirma que os discos voadores existem. Cita o astrônomo Clyde Tombaugh (Las Cruces, 1948), o físico Hermann Oberth, o secretário-geral da ONU U Thant e o físico James MacDonald. Traz casos brasileiros: voo PP-SDI com o governador Lomanto Júnior (18/12/1965), Barra do Piraí/Dourândia, o ministro Gama Filho, os deputados Paulo Pinheiro Chagas e Blas Fortes (estrada Brasília–BH, 17/01/1968), o deputado Clemente Medrado (Salinas), Raquel de Queirós (Quixadá, 13/05/1960) e o casal Abbud (Icaraí, Niterói, 16/07/1965).'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-010
   paginas:
@@ -329,6 +348,7 @@ materias:
   - EP-19
   resumo: 'O radialista Wilson Getúlio Cancian, 27 anos, natural de São Borja (RS), conta ter visto em 1954 (12/12/1954, 0h35, após sair da Rádio Rural de Concórdia-SC) um enorme objeto luminoso parado a 4 m de altura, com dois tripulantes visíveis por aberturas; a acompanhante grávida, Marlene, abortou 4 dias depois e perdeu metade dos cabelos. Ele desenhou o objeto: 12 m de diâmetro e 5 m de altura.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-011
   paginas:
@@ -354,6 +374,7 @@ materias:
   - EP-20
   resumo: 'De Belo Horizonte (16/05): o soldado José Antônio da Silva, que diz ter viajado 48 horas num disco voador dirigido por três homenzinhos amarelados, está sendo examinado por médicos, psiquiatras e psicólogos em lugar desconhecido. O psicólogo Múlvio Brant Aleixo, que também pesquisa OVNIs, o viu mas disse não poder adiantar nada.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-012
   paginas:
@@ -376,6 +397,7 @@ materias:
   - EP-09
   resumo: 'Despacho de Goiânia (21/05): a população do Vale do São Francisco viveu expectativa com a notícia de um objeto luminoso que teria caído em Jaraguá; o lavrador Paulo Alves Rezende diz ter visto a decolagem rápida e queda a ~500 m; as buscas, incluindo grupo chefiado pelo presidente da Câmara, nada acharam.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-013
   paginas:
@@ -395,6 +417,7 @@ materias:
   - EP-21
   resumo: Às 6h15 de segunda-feira, operárias de Americana viram um objeto em forma de ovo que soltava jato de fogo; de perfil trapezoidal, cinzento, com 2 faróis laterais e luz ofuscante, silencioso. Parecia vir de Limeira e seguiu para Nova Odessa. As operárias desenharam separadamente e os desenhos coincidiram.
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-014
   paginas:
@@ -417,6 +440,17 @@ materias:
   - EP-22
   resumo: O prefeito de Ibiúna, Antônio José Soares, e Airton Ramos viram na sexta-feira, ~22h, ao voltar da capital (km 23 da Raposo Tavares), uma bola vermelha que mudava de tonalidade e parecia movida por uma força inteligente; vários moradores do bairro dos Pintos também a acompanharam.
   paginas_repetidas: []
+  relacoes:
+  - tipo: caso
+    documento: casos/003 (Fichas CI-022 a CI-067 de 1969)
+    ref: O-018
+    grau: indicio_fraco
+    nota: 'bola vermelha vista pelo prefeito de Ibiúna em 25/04/1969, ~22h, no km 23 da Raposo Tavares: mesma cidade e dias seguidos, mas outro local e outra hora'
+  - tipo: gravacao
+    documento: gravacoes_de_depoimentos/092 (Gravação de depoimentos, parte 1)
+    ref: D-001
+    grau: possivel
+    nota: mesma cidade e mesmo período (a fita é de 22/04/1969, três dias antes); não confirmado
   transcricao: completa
 - id: M-015
   paginas:
@@ -436,6 +470,7 @@ materias:
   - EP-02
   resumo: 'Os ''discos voadores'' vistos sobre a Guanabara foram construídos por moradores de Irajá: balões de papel aluminizado com balões de gás dentro (Jaraguá I com 12 balões, II com 20 e III com 40). O grupo promete um ''super-disco'' de ~10 m com 80 balões. Intriga: nenhum dos discos lançados caiu.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-016
   paginas:
@@ -457,6 +492,7 @@ materias:
   resumo: 'Um menino de 15 anos fotografou um disco voador sobre Teresina (PI), a ~300 m de altura, em forma de prato virado; o filme foi pedido pela Aeronáutica e enviado à 2ª Zona Aérea (Recife). A p. 20 repete o recorte. Na p. 19 há outro recorte, sem relação com OVNI: reunião do presidente Costa e Silva com os ministros militares.'
   paginas_repetidas:
   - 20
+  relacoes: []
   transcricao: completa
 - id: M-017
   paginas:
@@ -489,6 +525,7 @@ materias:
   - EP-05
   resumo: No fim da tarde de anteontem, Márcio (gabinete do prefeito) e o comerciante João Cano Navarro, seu empregado Mário Luiz Rodrigues e a comerciária d. Celeste viram um aparelho prateado oval, do tamanho de um teco-teco, com fachos de luz azul e alaranjada, a ~500 m sobre a Avenida Bady Bassit. Navarro, antes incrédulo, afirma agora acreditar. Em Assis, cerca de 10 pessoas viram dois objetos luminosos vermelhos.
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-018
   paginas:
@@ -512,6 +549,12 @@ materias:
   - EP-25
   resumo: 'Chamada de primeira página: apesar da brincadeira dos balões em Irajá, pessoas de responsabilidade, inclusive um oficial da Marinha, voltaram a ver um disco voador em São João de Meriti. Em Osasco (SP), o comerciante Nelson Remedi obteve fotografias do objeto. Detalhes na p. 2.'
   paginas_repetidas: []
+  relacoes:
+  - tipo: gravacao
+    documento: gravacoes_de_depoimentos/092 (Gravação de depoimentos, parte 1)
+    ref: D-004
+    grau: provavel
+    nota: o comerciante Nelson Remedi, de Osasco, obteve fotografias do objeto; é provavelmente o depoente Nelson Remércio da fita (mesma cidade, mesma descrição, fotografia)
   transcricao: completa
 - id: M-019
   paginas:
@@ -552,6 +595,7 @@ materias:
   - 23
   - 25
   - 26
+  relacoes: []
   transcricao: completa
 - id: M-020
   paginas:
@@ -574,6 +618,7 @@ materias:
   - EP-28
   resumo: 'Crônica em primeira pessoa da autora Malu Rodrigues, que conta ter visto um disco voador duas semanas antes, às ~4h da manhã, na Avenida Niemeyer/Recreio dos Bandeirantes: clarão alaranjado a 20–30 m, rádio e carro com interferência, o objeto girou e subiu na vertical. Cita também uma conferência em Buenos Aires (Pedro Romaniuk).'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-021
   paginas:
@@ -611,6 +656,17 @@ materias:
   - EP-20
   resumo: 'O repórter fotográfico Jorge Castelani (Gazeta de Notícias) viu e fotografou em Três Rios um objeto voador com duas câmeras (Olympus-Pen e Rolleiflex): em cores preto e cinzento-claro, fez evoluções, emergia e sumia nas nuvens por vários minutos, até desaparecer no horizonte. A reportagem relaciona com outros casos recentes: Campos (um magistrado e a esposa na estrada de Macaé), Pirassununga (centenas de pessoas; um jovem atingido por raios leiser com queimaduras), Osasco (comerciante Nelson Remédio) e o caso do soldado José Antônio da Silva (48 horas a bordo). Continuação da reportagem da p. 28 (parte inferior: ''Castelani vai registrar'', ''Repórter e soldado no disco''): o fotógrafo Antônio Carlos Gomes (ex-Diário Carioca) diz ter fotografado uma ''coisa'' junto à ermida de N. S. da Pena, em Jacarepaguá, e ter sido convidado a embarcar; no RS o soldado José Antônio da Silva diz ter sido levado por 3 homens baixos, de pele amarelada, e viajado 48 horas.'
   paginas_repetidas: []
+  relacoes:
+  - tipo: ficha
+    documento: casos/003 (Fichas CI-022 a CI-067 de 1969)
+    ref: O-008 (CI-028)
+    grau: possivel
+    nota: a matéria cita em Pirassununga um objeto pousado e um jovem atingido por uma descarga ao tentar falar com os tripulantes; a ficha traz nave pousada e luz paralisante
+  - tipo: gravacao
+    documento: gravacoes_de_depoimentos/092 (Gravação de depoimentos, parte 1)
+    ref: D-004
+    grau: provavel
+    nota: a matéria cita Osasco entre os casos recentes; o comerciante Nelson Remédi é o depoente Nelson Remércio da fita
   transcricao: parcial
 - id: M-022
   paginas:
@@ -633,6 +689,7 @@ materias:
   - EP-29
   resumo: 'Chamada de capa com quatro fotografias: ''A grande visão'' (o objeto no céu), ''Testemunhas'' (jovens apontando para o alto junto ao coreto da praça) e outras duas imagens. Diz que Jorge Castellani, da Gazeta de Notícias, viu e fotografou um objeto estranho nos céus de Três Rios, recolheu testemunhos de várias pessoas e, após cinco dias de indecisão, concordou em ceder os negativos. Leia na pág. 3.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-023
   paginas:
@@ -661,6 +718,7 @@ materias:
   - EP-29
   resumo: Editorial/reportagem sobre a repercussão do caso de Três Rios nos círculos científicos e na imprensa estrangeira. O compositor Carlos Sideral ('Carlinhos Sideral'), autoridade em 'objetos não identificados', afirma não ter dúvida da existência de outras civilizações, fala do 'Projeto Blue Book' e indica a SBEDV (Sociedade Brasileira de Estudos sobre Discos Voadores), presidida por Walter Karl Bühler, como organização para quem tenha testemunhado.
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-024
   paginas:
@@ -686,6 +744,7 @@ materias:
   - EP-33
   resumo: 'Chamada de capa: trinta soldados viram um disco voador em Lavras (Sul de Minas) a um metro do chão; um médico mineiro fotografou o objeto, que seria o mesmo visto uma semana antes em Três Rios pelo repórter Jorge Castellani. Detalhes na p. 8.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-025
   paginas:
@@ -708,6 +767,7 @@ materias:
   - EP-34
   resumo: O escrivão do Fórum Geraldo Prates, 28 anos de serviço, conta que às 3h15 do dia 19 de maio, na praça Dr. Chaves (Montes Claros), viu uma silhueta parecida com uma 'betoneira' parada no meio da rua, que subiu silenciosamente a ~400 m, parou 3–4 min e cortou a cidade de ponta a ponta deixando um rastro luminoso; sentiu náuseas ao passar pelo local do pouso. O Jornal de Montes Claros diz que a cidade terá um centro de investigação de objetos não identificados, à espera de oficiais da FAB.
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-026
   paginas:
@@ -743,6 +803,7 @@ materias:
   - EP-23
   resumo: 'Versão do Jornal do Brasil do caso de Saramenha (ocorrido em 10 de abril): estudante Dimas Guedes fotografa objetos apontados pelo motorista Osmar Francisco; filhos do médico Percival Caldeira desenham o objeto; o engenheiro Júlio Jacó vê dois objetos luminosos sobre a rede da CEMIG e todas as luzes se apagam por 15 min; o estudante Marco Antônio Von Krueger sente um ''chamado'' e TV com interferência; um operário vê um objeto a poucos centímetros do solo e foge. A mesma página traz nota ''Disco no Piauí'': o menino Marcelo, 15 anos, fotografa um disco sobre Teresina (2ª Zona Aérea, Recife).'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-027
   paginas:
@@ -771,6 +832,7 @@ materias:
   - EP-08
   resumo: 'O fotógrafo José Irineu Martinez Carrasco (''Pepe'') entregou à imprensa três fotos que diz ter tirado de um disco voador em 3 de abril, na Serra Dourada (Goiás); afirma que já encontrara um rádio-sonda na fazenda Areal e diz que o disco estava parado no ar quando o fotografou. Testemunhas: a mulher Maria de Morais Carrasco e os funcionários José Leoniz Damaceno, Aparecido e Douglas Campos da Silveira. Os negativos deviam ser pedidos pela Aeronáutica.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-028
   paginas:
@@ -789,6 +851,7 @@ materias:
   episodios: []
   resumo: 'Coluna ''Vária'' de economia: a metáfora do ''disco voador'' aparece apenas na frase final (''Leu, como que lê notícia de disco voador''), referindo-se à reação do mercado a uma manchete alarmista sobre as finanças de São Paulo. Não é relato de aparição.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-029
   paginas:
@@ -808,6 +871,7 @@ materias:
   - EP-35
   resumo: Anteontem à noite (a partir das 18h), três discos voadores em formação triangular sobrevoaram por quase três horas Angra dos Reis; toda a população acompanhou; viram-nos funcionários do Instituto Nacional do Café, o cais e o Colégio Naval (3 a 6 km de altura, segundo diferentes estimativas); dois se afastaram mar adentro e o terceiro ficou sobre a cidade; um avião comercial teria saído em perseguição; os três se juntaram e sumiram em grande velocidade; a jovem Lia Malaquias foi atendida por médico.
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-030
   paginas:
@@ -833,6 +897,22 @@ materias:
   - EP-36
   resumo: 'Boatos de discos voadores em Ibiúna na madrugada, iniciados pela rádio local a partir do aviso de um advogado; a reportagem concluiu que a real preocupação é uma doença de pele (febre, coceira, feridas) sem médico no posto de saúde há três meses (Maria Aparecida). Interrupções telefônicas teriam sido atribuídas a um ''disco'', e correu que o objeto levara um casal de lavradores, mas José Anastácio, 56, disse que o disco aparecera no morro do Feital e que ''tudo era boato''; a pergunta final: onde estão os lavradores?'
   paginas_repetidas: []
+  relacoes:
+  - tipo: caso
+    documento: casos/003 (Fichas CI-022 a CI-067 de 1969)
+    ref: O-016
+    grau: provavel
+    nota: trata do mesmo boato de rapto em Ibiúna e conclui que "tudo era boato"
+  - tipo: caso
+    documento: casos/003 (Fichas CI-022 a CI-067 de 1969)
+    ref: O-017
+    grau: possivel
+    nota: a matéria cita o aviso de um advogado; a carta é do advogado Edgard de Campos Rosa
+  - tipo: gravacao
+    documento: gravacoes_de_depoimentos/092 (Gravação de depoimentos, parte 1)
+    ref: D-001
+    grau: possivel
+    nota: mesmo local e mesma fase de aparições; não confirmado que seja o mesmo episódio
   transcricao: completa
 - id: M-031
   paginas:
@@ -861,6 +941,17 @@ materias:
   - EP-26
   resumo: Por volta das 20h30 de anteontem, na inauguração de obras de asfalto no Jardim São Vitor, várias pessoas, entre elas oficiais de gabinete do prefeito (João Alberto Michelli e Valcir Sgarbi), viram um objeto em forma de bola de futebol, de luz constante e clara, que parou e depois seguiu em linha horizontal rumo à Serra do Jaraguá; a tentativa de chamá-lo de balão foi contestada. Dias antes, Nelson Remédi o fotografou várias vezes.
   paginas_repetidas: []
+  relacoes:
+  - tipo: caso
+    documento: casos/061 (Caso CI-072, Osasco)
+    ref: O-001 (CI-072)
+    grau: indicio_fraco
+    nota: mesmo município, hora e direção (Serra do Jaraguá), mas outra data (05/05/1969) e outras testemunhas
+  - tipo: gravacao
+    documento: gravacoes_de_depoimentos/092 (Gravação de depoimentos, parte 1)
+    ref: D-004
+    grau: possivel
+    nota: a matéria diz que Nelson Remédi fotografou o objeto dias antes; a fita anuncia uma segunda ocorrência em Osasco, que não descreve
   transcricao: completa
 - id: M-032
   paginas:
@@ -889,6 +980,17 @@ materias:
   - EP-03
   resumo: O investigador Bento Durão de Barros, único policial na 3ª DP de Niterói às 22h, viu um objeto ovoide com som estridente e foco de luz amarelada pairar alguns minutos sobre as matas do Hôrto Florestal (onde o governador Geremias Fontes despacha) e sumir; o jovem Sidnei também viu; o comissário Carlos Gomes registrou no livro de ocorrências e o delegado Expedito Cardoso fará a comunicação. Mesmo caso da p. 4.
   paginas_repetidas: []
+  relacoes:
+  - tipo: caso
+    documento: casos/044 (Caso CI-046, Niterói)
+    ref: O-001 (CI-046)
+    grau: provavel
+    nota: mesmo episódio EP-03 da M-003
+  - tipo: ficha
+    documento: casos/003 (Fichas CI-022 a CI-067 de 1969)
+    ref: O-024 (CI-046)
+    grau: provavel
+    nota: mesma ficha CI-046, no compilado
   transcricao: completa
 - id: M-033
   paginas:
@@ -914,6 +1016,7 @@ materias:
   - EP-01
   resumo: 'O comissário Genildo Pereira Gomes, do 6º Setor de Vigilância (Pavuna), reafirma ter visto às 4h32 de 1º de maio um disco luminoso com o colega Cláudio Silveira Dias; contatou por rádio a Polícia Central; a RP-1/68 (GC 2.345) e uma turma da 29ª DP (Fernando, Antônio, Jesus, Bezerra) constataram; fiscais das Barreiras 1 e 8 também viram. Registrado sob nº 98 no Livro de Ocorrências: objeto em forma de prato, luminosidade variável, subia e descia ''fazendo malabarismo''; já havia visto o mesmo em 27 de abril. Descarta ilusão de ótica ou balão.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-034
   paginas:
@@ -932,6 +1035,7 @@ materias:
   episodios: []
   resumo: 'Crônica humorística: o personagem Pancrácio vê um ''disco voador'' pela janela, a vizinhança sai à rua e se junta numa multidão; ''Seu'' Avelar o aconselha a ir à Polícia; discussões (''pra mim vem de Marte''). Não é um relato factual.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: parcial
 - id: M-035
   paginas:
@@ -954,6 +1058,7 @@ materias:
   - EP-10
   resumo: 'Mesmo caso da p. 8 (Correio Braziliense, 4/6): às 2h30, o inspetor da Polícia Florestal Oldack de Oliveira e cerca de 10 pessoas, incluindo Marcos Heusi Neto e o estrangeiro Collins, viram um objeto redondo em forma de prato, com luzes que variavam de cor e se apagavam, a ~5 km, por mais de uma hora; sumiu silencioso ao se aproximarem.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-036
   paginas:
@@ -976,6 +1081,7 @@ materias:
   - EP-33
   resumo: 'Em Lavras (Sul de Minas), um objeto voador foi visto por 30 soldados do Tiro de Guerra, a um metro do chão, e fotografado pelo médico-cirurgião Rômulo Furtini Tourini da varanda de sua casa (4 fotos, filme riscado pelo movimento): objeto enorme, ~50 m de diâmetro, cor vermelha e laranja, sobre a torre da Rádio Cultura. Também viram um engenheiro-eletricista, um inspetor da Viação Férrea Centro-Oeste, um fotógrafo profissional e o sargento França Ferreira do Tiro de Guerra. O filme revelado mostrou um objeto estranho em cada chapa, com impressão de que eram dois.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: parcial
 - id: M-037
   paginas:
@@ -998,6 +1104,7 @@ materias:
   - EP-38
   resumo: 'Goiânia: o lavrador Adelino Roque, 25 anos, de Ituaçu, teria sido ''carregado num disco-voador'' em 20 de abril (acordou às 5h do dia seguinte à margem do Rio Parnaíba, em Itumbiara, cidade que não conhecia), depois sofreu transformação da personalidade, e morreu mais tarde; a sobrinha menor também desapareceu com ele; hipótese oficial: alucinação, suicídio ou pacto de morte; o perito Leonardo Rodrigues e o médico-legista foram acionados para exumação.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-038
   paginas:
@@ -1016,6 +1123,7 @@ materias:
   episodios: []
   resumo: 'Nota: a Sociedade Interplanetária do Rio de Janeiro promoverá na 2ª quinzena de abril a X Semana da Ciência, com palestras sobre discos voadores, o homem no espaço, a Lua como base científica e militar etc.; também o I Salão Brasileiro de Cientistas Jovens (Clube Municipal, Rua Haddock Lobo) e uma exposição de equipamentos eletrônicos norte-americanos no Copacabana Palace.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-039
   paginas:
@@ -1043,6 +1151,7 @@ materias:
   resumo: Na madrugada de sábado (~5h), os irmãos José Maria Braga e José Maria Neto ('Zé Boquinha', 29 anos, motorista) viram um objeto circular de luz azulada, ~13 m de diâmetro, com um farol vermelho no topo, sobre um pasto queimado da COPEG, a 8 km da Base Aérea de Santa Cruz (estrada Itaguaí–Santa Cruz); ao se aproximarem a ~100 m, o objeto apagou as luzes, virou sombra e subiu na vertical, sem ruído.
   paginas_repetidas:
   - 47
+  relacoes: []
   transcricao: completa
 - id: M-040
   paginas:
@@ -1068,6 +1177,7 @@ materias:
   - EP-08
   resumo: 'A Polícia Federal (Operação Dever) concluiu que as fotos de disco voador do fotógrafo Pepe Martinez (Serra Dourada, GO) eram forjadas: o ''disco'' foi feito de papelão com dois discos fonográficos pintados de prata, lançado para o alto e fotografado; ele confessou. Pepe forjou as fotos para ''enganar'' os amigos; houve convite de um fabricante de câmeras do Japão para dar conferências. A Operação Dever investiga extraoficialmente os OVNIs por determinação do diretor-geral; segundo o Cap. Acir Pitanga Seixas Filho, de 100 depoimentos 80 são fantasiosos.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-041
   paginas:
@@ -1087,6 +1197,7 @@ materias:
   - EP-39
   resumo: Várias explosões no centro comercial de Belém, pela manhã, inutilizaram o transformador de um poste de alta tensão da Rua Campos Sales, sem vítimas. À mesma hora, um objeto voador não identificado, branco brilhante, oval, parado na vertical, foi visto no céu até às 14h, ficando às vezes encoberto por nuvens.
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-042
   paginas:
@@ -1118,6 +1229,7 @@ materias:
   - EP-27
   resumo: 'Terceira versão do caso de Saramenha (Ouro Preto): 6 pessoas viram objetos voando baixo; um estudante da Escola de Minas (Dimas Guedes) os fotografou; apagão de 15 minutos; o estudante Marco Antônio Von Krueger sentiu uma força estranha e viu algo se mover na escuridão; um operário viu um objeto parado no ar num clarão, ouviu sons abafados e fugiu.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-043
   paginas:
@@ -1143,6 +1255,7 @@ materias:
   - EP-20
   resumo: 'Mesmo caso do soldado José Antônio da Silva, do Batalhão de Guardas (BG): afirma ter viajado 48 horas num disco voador com três homenzinhos amarelados; está sendo examinado por equipe médica (psiquiatras, psicólogos) em lugar desconhecido; o psicólogo Hélvio Brant Aleixo (pesquisador de OVNI há mais de 15 anos) o visitou mas nada pôde adiantar.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-044
   paginas:
@@ -1165,6 +1278,7 @@ materias:
   - EP-20
   resumo: 'Dois recortes: (1) nota ''Exames'' da Diretoria de Aeronáutica Civil (sem relação com OVNI); (2) ''Sumiu PM do disco'': não se sabe o paradeiro do soldado José António da Silva, submetido a testes por junta médica da FAB depois de dizer que viajou num disco voador; o comando do Batalhão de Guardas promete entrevista coletiva quando chegarem os resultados dos exames técnicos de São Paulo; os colegas confirmam que ele não é louco nem mentiroso. Ilustração com charge de PM e alienígenas.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-045
   paginas:
@@ -1193,6 +1307,7 @@ materias:
   - EP-08
   resumo: 'O fotógrafo Pepe Martinez apresentou à reportagem as testemunhas que viram, à luz do dia, a ~200 m de altura, o objeto: a esposa Maria de Morais e os três jovens funcionários da loja (Douglas Campos da Silva, Aparecido Pereira Fleury, José Damasceno dos Santos). Descrevem ''dois pratos emborcados um sobre o outro'', parado, que ao ser batida a 1ª chapa começou a mover-se lentamente e acelerou, sem fumaça nem ruído. O local pertence a um grupo de goianos e tem jazida de areia.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-046
   paginas:
@@ -1220,6 +1335,7 @@ materias:
   - EP-40
   resumo: 'Resumo dos casos mineiros: em Lavras, o médico Rômulo Furtini Tourini fotografou a ~150 m (filme riscado) o objeto que sobrevoou a cidade e apareceu a 30 atiradores do Tiro de Guerra a 1 m do solo; em Montes Claros, o escrivão Geraldo Prates viu um objeto como uma ''betoneira'' às 3h15 e sentiu náuseas; em Mariana, moradores (5 homens e 4 senhoras) viram um objeto sobre a Capela de Santo Antônio pela manhã, e colegiais o descreveram como ''uma laranja achatada, em forma de disco luminoso e prateado, com pequenos orifícios''.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-047
   paginas:
@@ -1242,6 +1358,7 @@ materias:
   - EP-38
   resumo: 'Versão do O Jornal do caso do lavrador Adelino Roque (25 anos, casado, 4 filhos): teria sido hipnotizado por um raio de luz, ''viajado'' num disco voador e deixado em Itumbiara; voltou a Ituaçu de ônibus com olhos vidrados e rosto transtornado; passou a querer andar só e desapareceu. A FAB (4ª Zona Aérea) enviou expediente às autoridades de Itaçu pedindo a localização dele para ouvi-lo.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-048
   paginas:
@@ -1273,6 +1390,12 @@ materias:
   - EP-41
   resumo: Quatro comerciantes gaúchos (José Gonzalez, Onílio José da Silva, José Cidimar Barbosa e Moysés Couto) viajando de Nova Hamburgo pelo interior de Santa Catarina, perto de Paulo Lopes, dizem que sua camioneta Kombi foi suspensa a grande altura por um disco voador e levada para um passeio 'maravilhoso' e 'de um susto indescritível' e deixada adiante; o disco, em forma de duas bacias emborcadas com orifícios e jatos de luz de várias cores, também imobilizou um caminhão cheio de carga de Biguaçu. Foram a Florianópolis, chamaram um médico e relataram às autoridades, que abriram inquérito.
   paginas_repetidas: []
+  relacoes:
+  - tipo: caso
+    documento: casos/080 (Caso SN-0007, Palhoça)
+    ref: O-001 (SN-0007)
+    grau: firme
+    nota: 'mesma história: Kombi de quatro comerciantes gaúchos suspensa perto de Paulo Lopes (SC), caminhão de Biguaçu; o recorte está também no PDF do caso (pp. 3 e 21)'
   transcricao: completa
 - id: M-049
   paginas:
@@ -1301,6 +1424,7 @@ materias:
   - EP-02
   resumo: 'Fotos do balão fabricado por um funcionário do Ministério do Exército (Hélio, de Irajá/Braz de Pina) e da multidão em Braz de Pina vendo-o subir: ''O disco-voador que deu manchete na última semana não vem do outro mundo. É êste... não passa de uma adaptação bolada por um funcionário do Ministério do Exército''. Remete a Carlos Frota, p. 7 (ver p. 59).'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-050
   paginas:
@@ -1326,6 +1450,7 @@ materias:
   - EP-02
   resumo: 'Moradores de Braz de Pina viram, às 12h30 de ontem, um objeto oval brilhante flutuando, às vezes parado; às 13h toda a população do bairro estava na rua; o objeto era idêntico aos vistos em Senador Camará e Pavuna. A reportagem da TRIBUNA descobriu em Irajá o dono dos aparelhos: Hélio, funcionário do Ministério do Exército, que fabricou um balão oval com 42 folhas de papel de seda, arame e gás, em forma de disco (o primeiro soltado em frente a sua casa foi visto por policiais da 29ª DP; depois mais três, chamados ''Jaguar''). Hélio tem autorização do Ministério do Exército para soltar os balões, que quer transformar em propaganda na orla marítima.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-051
   paginas:
@@ -1344,6 +1469,7 @@ materias:
   episodios: []
   resumo: 'Chamada de capa: ''Se os discos-voadores existem ou não existem só o tempo dirá. Mas a verdade é que já há três mil anos os homens tinham notícia de ''barcos aéreos, metálicos e resplandescentes, que desciam à Terra.'' (Pág. 7)''. Com ilustração de um disco com a insígnia da USAF.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-052
   paginas:
@@ -1373,6 +1499,7 @@ materias:
   - EP-42
   resumo: 'Artigo de opinião de Carlo Di Frota: defende que os discos voadores ''têm um fundo de verdade''; cita a ''Lapa da Lagoa Grande'' em Varzelândia (MG), com pinturas rupestres de ''estranhos objetos'' vindos do céu; um suposto disco metálico caído em 1952 na ilha de Spitzbergen; a teoria de propulsão magnética do tenente francês Plantier; declarações do cosmonauta Aleksei Leonov (Voskhod-2) e do astronauta Richard Gordon (Gemini 11); e conclui que as autoridades têm provas, mas temem divulgar.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-053
   paginas:
@@ -1401,6 +1528,7 @@ materias:
   - EP-01
   resumo: Estranho objeto luminoso foi visto na madrugada de ontem nos céus da Guanabara. O detetive Genildo Pereira Gomes, fiscal de dia no 6º Setor de Vigilância (Pavuna), foi o primeiro a assinalar, comunicando à Torre Central da RP, que deslocou a RP-1/68, cuja guarnição confirmou. Os agentes Haroldo (Barreira Fiscal nº 1, Estrada Rio–Petrópolis) e Benedito (Barreira nº 8) também confirmaram. As evoluções duraram cerca de uma hora a partir das 4h32; forma de um 'copo gigantesco', duas vezes o tamanho de uma lua cheia; luminosidade azulada, esverdeada, alaranjada e amarelada; mesmo fenômeno em 27 de abril.
   paginas_repetidas: []
+  relacoes: []
   transcricao: parcial
 - id: M-054
   paginas:
@@ -1421,6 +1549,22 @@ materias:
   - EP-43
   resumo: 'Reportagem-síntese: segundo o presidente da Sociedade Brasileira de Estudos dos Discos Voadores, ''dentro em breve seus tripulantes misteriosos descerão para uma abordagem ostensiva mas pacífica''. Cita aparições no eixo Rio–São Paulo em 1969 (Campos, Itaperuna, Pirassununga, Lins — onde um tripulante teria pedido água à enfermeira de um hospital —, Avenida Brasil, Tijuca, Jacarepaguá, Nova Iguaçu e Pavuna) e resume a história: Kenneth Arnold (1947), financiamento da Universidade de Colorado em 1965, casos no Peru (set. 1968) e Chile.'
   paginas_repetidas: []
+  relacoes:
+  - tipo: caso
+    documento: casos/015 (Caso CI-006, Lins)
+    ref: O-001 (CI-006)
+    grau: provavel
+    nota: a matéria diz que em Lins um tripulante teria pedido água à enfermeira de um hospital; a ficha fala do Sanatório Clemente Ferreira
+  - tipo: ficha
+    documento: casos/001 (Fichas CI-001 a CI-056 de 1968)
+    ref: O-011 (CI-006)
+    grau: provavel
+    nota: mesma ficha CI-006, no compilado
+  - tipo: caso
+    documento: casos/026 (Caso CI-019, Lins)
+    ref: O-001 (CI-019)
+    grau: indicio_fraco
+    nota: mesma cidade (Lins), mas a matéria não cita o observador
   transcricao: completa
 - id: M-055
   paginas:
@@ -1449,6 +1593,32 @@ materias:
   - EP-36
   resumo: 'Chamada e reportagem: ''Dizem que um disco-voador baixou em Ibiúna e seus tripulantes raptaram um casal.'' As primeiras informações vieram por telefone na madrugada; a cidade ficou cheia de jornalistas e curiosos; o rapto não foi confirmado, a polícia não sabia de nada e muita gente ''goza a situação''. Existem advogados, médicos e outras pessoas influentes que falam de estranhos fenômenos, como duas bolas luminosas que percorrem diariamente o céu. Cartum de dois homens de mãos na cabeça diante de um disco e dois tripulantes armados. A reportagem cita Maria Aparecida (posto de saúde sem médico há 3 meses, doença de pele), o vigia José Anastácio e os nomes de testemunhas: Elias Fleury (Fazenda Bonanza), Gaze Azem Tufaile, Sebastião Junqueira Vilella, Edgar Rosa, Sebastião, Antônio Bina.'
   paginas_repetidas: []
+  relacoes:
+  - tipo: caso
+    documento: casos/039 (Caso CI-038, Ibiúna)
+    ref: O-001 (CI-038)
+    grau: provavel
+    nota: a matéria fala de duas bolas luminosas que diàriamente percorrem o céu sôbre Ibiúna
+  - tipo: ficha
+    documento: casos/003 (Fichas CI-022 a CI-067 de 1969)
+    ref: O-015 (CI-038)
+    grau: provavel
+    nota: mesma ficha CI-038, no compilado
+  - tipo: caso
+    documento: casos/003 (Fichas CI-022 a CI-067 de 1969)
+    ref: O-016
+    grau: firme
+    nota: mesmo recorte, com a manchete "Agora é em Ibiúna que discos raptam pessoas"
+  - tipo: caso
+    documento: casos/003 (Fichas CI-022 a CI-067 de 1969)
+    ref: O-017
+    grau: possivel
+    nota: a matéria cita um advogado que viu o objeto sôbre a sua fazenda; a carta de Edgard de Campos Rosa fala da Fazenda Bonanza
+  - tipo: gravacao
+    documento: gravacoes_de_depoimentos/092 (Gravação de depoimentos, parte 1)
+    ref: D-001
+    grau: possivel
+    nota: mesmo local e mesma fase de aparições (março de 1969); não confirmado que seja o mesmo episódio
   transcricao: parcial
 - id: M-056
   paginas:
@@ -1470,6 +1640,7 @@ materias:
   episodios: []
   resumo: 'Nota: no dia 27 de março, às 21h, o HSPE (hospital) promove reunião cultural na sala do Serviço de Pediatria sobre ''Discos Voadores: fantasia ou realidade?'', com o professor Flávio Pereira, presidente da Comissão de Investigação de Objetos Espaciais Não Identificados. Entrada livre.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-057
   paginas:
@@ -1489,6 +1660,7 @@ materias:
   - EP-44
   resumo: Um objeto estranho, de grande luminosidade e evoluções muito rápidas, foi visto no sábado anterior por moradores de Presidente Epitácio; forma de disco, luz muito brilhante e azulada, aparência de alumínio; testemunhas da sociedade local. (Resto do recorte trata da posse do prefeito José Luiz Tedesco e da Mesa da Câmara.)
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-058
   paginas:
@@ -1517,6 +1689,17 @@ materias:
   - EP-43
   resumo: 'Carta de leitor (coluna ''Cartas'') que responde ao Sr. Reginaldo R. da Silva (carta de 18/04) e a James C. Martins: o autor, José, nega que existam discos voadores, atribui a crença à ''infra-estrutura atrasada'' e dá dois exemplos: em Lins, os ''discos'' junto ao matadouro seriam bexigas de boi cheias de gás com tocha a óleo soltas por operários; e o filme ''A Carantonha'', baseado em livro de Afonso Schmidt. Critica Oberth, Aimé Michel e Plantier.'
   paginas_repetidas: []
+  relacoes:
+  - tipo: caso
+    documento: casos/015 (Caso CI-006, Lins)
+    ref: O-001 (CI-006)
+    grau: indicio_fraco
+    nota: carta de leitor que atribui os discos de Lins a bexigas de boi; não cita o sanatório
+  - tipo: caso
+    documento: casos/026 (Caso CI-019, Lins)
+    ref: O-001 (CI-019)
+    grau: indicio_fraco
+    nota: mesma cidade (Lins), sem citar o observador
   transcricao: completa
 - id: M-059
   paginas:
@@ -1538,6 +1721,7 @@ materias:
   episodios: []
   resumo: 'Carta de leitor (Beny Sham ''SS'', da Capital) que se coloca no debate iniciado nas cartas de 18/04 e 24/04: argumenta que ''não é possível que num Universo tão infinitamente grande exista apenas nós'', compara a incredulidade com os milagres de Cristo e o transplante de córnea, e diz crer na existência de vida em outros mundos.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-060
   paginas:
@@ -1563,6 +1747,17 @@ materias:
   - EP-26
   resumo: 'Mesmo caso de Osasco da p. 39 (Notícias Populares): na inauguração do asfaltamento do Jardim São Vítor, ~20h30 de anteontem, um objeto redondo com luz constante e clara, em velocidade variável, parou e foi na direção da Serra do Jaraguá; oficiais do Gabinete (João Alberto Michelli e Valcir Sgarbi) o viram; tentativa de chamá-lo de balão foi contestada.'
   paginas_repetidas: []
+  relacoes:
+  - tipo: caso
+    documento: casos/061 (Caso CI-072, Osasco)
+    ref: O-001 (CI-072)
+    grau: indicio_fraco
+    nota: mesmo episódio EP-26 da M-031; outra data e outras testemunhas
+  - tipo: gravacao
+    documento: gravacoes_de_depoimentos/092 (Gravação de depoimentos, parte 1)
+    ref: D-004
+    grau: possivel
+    nota: a fita anuncia uma segunda ocorrência em Osasco, que não descreve
   transcricao: completa
 - id: M-061
   paginas:
@@ -1594,6 +1789,7 @@ materias:
   episodios: []
   resumo: 'Carta de leitor de Nelson Pescara (Santo André) à seção ''Cartas'': responde à carta de José A. da Silva de 24/04 (p. 68), que chamou de ''gagá'' e ''místico'' o cientista Hermann Oberth; defende que os discos voadores são uma realidade e acusa o outro de querer ''aparecer''. Final da carta de Nelson Pescara (Santo André) da p. 71: conclui que ''os discos voadores são uma realidade, quer queiram, quer não queiram os homens que pensam como o senhor'', deixando a resposta ao ''veredicto do tempo''.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-062
   paginas:
@@ -1621,6 +1817,7 @@ materias:
   episodios: []
   resumo: 'Carta de José A. da Silva (capital) em resposta a Nelson Pescara e Reginaldo R. da Silva: acusa Pescara de insultos e ''tendência fascistóide''; sustenta que só é ciência o que está provado e que os discos voadores continuam no terreno das hipóteses; recomenda a Reginaldo que estude parapsicologia.'
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 - id: M-063
   paginas:
@@ -1647,6 +1844,12 @@ materias:
   - EP-08
   resumo: Um objeto luminoso sobrevoou ontem de madrugada Bauru por ~15 minutos, com movimentos verticais e horizontais, segundo uma dezena de pessoas; o posto da FAB foi avisado, e já havia um avião pronto para decolar quando o objeto sumiu. Também menciona as fotos de Pepe (José Irineu Martinez Carrasco) em Serra Dourada, 3 de abril, com a esposa Maria de Moraes e dois empregados. Ao lado, notas sem relação (Dia da Aeromoça; Ourinhos verá Esquadrilha da Fumaça).
   paginas_repetidas: []
+  relacoes:
+  - tipo: gravacao
+    documento: gravacoes_de_depoimentos/092 (Gravação de depoimentos, parte 1)
+    ref: D-005, D-006 e D-007
+    grau: sem_correspondencia
+    nota: 'não é o mesmo evento: a matéria trata de um objeto sôbre Bauru na madrugada de 21/05/1969, e a fita do fenômeno de 13/05/1969, às 18h30; pode ter motivado a coleta dos depoimentos (hipótese)'
   transcricao: completa
 - id: M-064
   paginas:
@@ -1669,8 +1872,10 @@ materias:
   - EP-46
   resumo: Carta de Antônio Camargo de Oliveira (Votuporanga) crendo em discos voadores e planetas habitados; conta um suposto incidente de agosto de 1966 numa base de mísseis de Dakota do Norte (EUA), em que um UFO vermelho foi detectado por radar a 30.000 m, interferiu no rádio, pousou perto, e um grupo de combate perdeu contato por rádio; acrescenta um policial que viu em plena luz do dia um objeto de ~9 m com cúpula pairando sobre um reservatório. Conclui que a Força Aérea americana não dedicou atenção suficiente a esses casos.
   paginas_repetidas: []
+  relacoes: []
   transcricao: completa
 ocorrencias: []
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []
@@ -1756,6 +1961,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Mário Dias: autoridade (citado), comissário da 29ª DP
 - **Casos relatados:**
   - EP-01 · Pavuna (RJ) · fato: madrugada de 01/05/1969 (e 27–28/04). Madrugada de 30/04–01/05/1969 ("ontem" em relação a 1º/05): o fiscal Genildo Pereira Gomes e o colega Cláudio Silveira Dias, do 6º Setor de Vigilância, e policiais da 29ª DP viram objetos luminosos em forma de prato, cálice e copo; fenômeno já visto no dia 27.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-002 · pág. 3 · 01/05/1969
@@ -1770,6 +1976,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
 - **Resumo:** Chamada de primeira página, com foto de um homem apontando para o céu. Segundo a legenda, o fiscal Genildo, que viu evoluções de discos voadores na Pavuna, prevê que o fenômeno se repetirá no dia 5, no mesmo local e horário. Continua na p. 8 do jornal (reportagem da p. 2 deste catálogo).
 - **Pessoas:**
   - Genildo Pereira Gomes: testemunha, detetive/comissário, 6º Setor de Vigilância
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-003 · pág. 4 · 03/05/1969
@@ -1788,6 +1995,9 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Sidnei (Sidney): testemunha, jovem, filho de policial aposentado
 - **Casos relatados:**
   - EP-03 · Niterói, Hôrto Florestal (RJ) · fato: 02/05/1969, 22h. À noite (22h) de 02/05/1969: o investigador Bento Durão de Barros, do 3º DP, viu um disco oval com som estridente e foco de luz amarelada sobre o Hôrto Florestal, onde despacha o governador Geremias Fontes.
+- **Relações:**
+  - casos/044 (Caso CI-046, Niterói) (O-001 (CI-046)): provável. O investigador Bento Durão de Barros, do 3º DP de Niterói, viu às 22h um objeto ovoide sôbre o Hôrto Florestal; a data da matéria (02/05/1969) difere da ficha.
+  - casos/003 (Fichas CI-022 a CI-067 de 1969) (O-024 (CI-046)): provável. Mesma ficha CI-046, no compilado.
 - **Obs.:** transcrição completa
 
 #### M-004 · pág. 5 · 13/06/1969
@@ -1808,6 +2018,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - EP-05 · Assis (SP) · fato: início de 06/1969, ~20h. Dois objetos luminosos, arredondados e vermelhos, vistos por volta das 20 horas por Alfredo Caputo e outras pessoas, 'bem maiores do que a calota de um carro'.
   - EP-06 · Santa Bárbara (MG) · fato: não informada. Dona Mercês Simonini e o marido Antônio Jorge dizem ter visto objetos semelhantes; também Ângelo Cesarim, dono da linha de ônibus Ubá-Dores do Turvo.
   - EP-07 · Juiz de Fora (MG) · fato: não informada. Um 'disco' foi visto por Elimar Resende; ocorrência também registrada em Lavras, Monte Claros e Mariana.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 ### Correio Braziliense (3 reportagens; 22/05/1969 a 04/06/1969)
@@ -1831,6 +2042,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
 - **Casos relatados:**
   - EP-08 · Serra Dourada, Goiás Velho (GO) · fato: 03/04/1969 (fotos); divulgadas em 05/1969. O fotógrafo Pepe Martínez, a esposa e dois funcionários dizem ter visto, há cerca de um mês, um disco voando baixo perto da encosta da Serra Dourada, na fazenda 'Areal', e tiraram três fotografias; peritos as consideram perfeitas demais.
   - EP-09 · Jaraguá (GO) · fato: ≈ 20/05/1969. O lavrador Paulo Alves Rezende, da região do 'Catingueiro', diz ter visto um objeto luminoso decolar rapidamente e cair a cerca de 500 m; grupos de busca, um chefiado pelo presidente da Câmara Municipal, nada encontraram.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-006 · pág. 7 · 22/05/1969
@@ -1846,6 +2058,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
 - **Pessoas:**
   - Pepe Martinez (José Irineu Martinez Carrasco): testemunha, fotógrafo; fotos depois declaradas forjadas
   - Maria de Morais Martinez (Carrasco): testemunha, esposa de Pepe Martinez
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-007 · pág. 8 · 04/06/1969
@@ -1862,6 +2075,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Oldack de Oliveira: testemunha, inspetor da Polícia Florestal
 - **Casos relatados:**
   - EP-10 · Iaciara (GO) · fato: madrugada de 03 ou 04/06/1969, 2h30. 2h30 da madrugada: objeto redondo com luzes de cor variável, visto por Oldack de Oliveira (Polícia Florestal), Marcos Heusi Neto, Euclides e o Sr. Collins; durou mais de uma hora, ~10 testemunhas; desapareceu quando Oldack caminhou ao local.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 ### Diário de Notícias (4 reportagens; 03/05/1969 a 17/05/1969)
@@ -1882,6 +2096,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Mário Dias: autoridade (citado), comissário da 29ª DP
 - **Casos relatados:**
   - EP-01 · Pavuna (RJ) · fato: madrugada de 01/05/1969 (e 27–28/04). Objeto luminoso visto por cerca de uma hora, mudando de forma (estrela, copo, cálice, prato, funil) e de cor (azul, verde, amarelo, alaranjado), até 5h30; comunicado à torre da Radiopatrulha; não foi registrado pelo Instituto de Criminologia.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-009 · págs. 10–12 · 04/05/1969
@@ -1912,6 +2127,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - EP-16 · Salinas (divisa MG–BA) (MG) · fato: data não dita, 18h30. O deputado Clemente Medrado viu, às 18h30, na fazenda perto de Salinas, um corpo luminoso de ~3 m de diâmetro, em forma de pião, a cerca de 500 m do morro; subiu como foguete e sumiu nas nuvens. Também viram o promotor de justiça, um fazendeiro e um negociante.
   - EP-17 · Fazenda Não-me-Deixes, Daniel Queirós, Quixadá (CE) · fato: 13/05/1960, ~18h30. 13/05/1960, ~18h30: a escritora Raquel de Queirós (livro O Caçador de Tatu) e outras ~20 pessoas viram uma luz alaranjada com halo, em deslocamento horizontal por ~10 minutos; sumiu bruscamente.
   - EP-18 · Icaraí, Niterói (RJ) · fato: 16/07/1965, ~meia-noite. 16/07/1965, por volta da meia-noite: Dr. João Abbud e a Dra. Olga Caetano viram um objeto enorme, escuro e circular, imóvel a ~50 m acima do prédio, com aberturas iluminadas de vermelho; soltou feixes vermelhos e subiu na vertical.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** recorte em várias páginas; transcrição completa
 
 #### M-010 · pág. 13 · 10/05/1969
@@ -1928,6 +2144,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Wilson Getúlio Cancian: testemunha, radialista
 - **Casos relatados:**
   - EP-19 · Concórdia (SC) / divisa SC–RS (SC) · fato: 12/12/1954, 0h35. 12/12/1954, 0h35: o radialista Wilson Getúlio Cancian e a Sra. Marlene viram um objeto luminoso imóvel a ~4 m de altura (12 m de diâmetro, 5 m de altura), silencioso; dois tripulantes foram vistos por aberturas superiores; o objeto subiu rumo a Marcelino Ramos. Marlene, grávida de 6 meses, abortou quatro dias depois.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-011 · pág. 14 · 17/05/1969
@@ -1945,6 +2162,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Múlvio/Hélvio Brant Aleixo: especialista (entrevistado), psicólogo, pesquisador de OVNI
 - **Casos relatados:**
   - EP-20 · Belo Horizonte (MG) (MG) · fato: ≈ maio de 1969 (a viagem teria durado 48 h). O soldado do BG José Antônio da Silva afirma ter viajado 48 horas num disco voador dirigido por três homenzinhos amarelados; está sob exame de especialistas em lugar não divulgado.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 ### Diário de S. Paulo (1 reportagem; 22/05/1969)
@@ -1963,6 +2181,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Paulo Alves Rezende: testemunha, lavrador
 - **Casos relatados:**
   - EP-09 · Jaraguá (região do Cantingueiro) (GO) · fato: ≈ 20/05/1969. O lavrador Paulo Alves Rezende diz ter visto um objeto luminoso decolar rapidamente e cair a cerca de 500 m; as buscas foram infrutíferas.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 ### O Estado de S. Paulo (5 reportagens; 22/03/1969 a 12/06/1969)
@@ -1979,6 +2198,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
 - **Resumo:** Às 6h15 de segunda-feira, operárias de Americana viram um objeto em forma de ovo que soltava jato de fogo; de perfil trapezoidal, cinzento, com 2 faróis laterais e luz ofuscante, silencioso. Parecia vir de Limeira e seguiu para Nova Odessa. As operárias desenharam separadamente e os desenhos coincidiram.
 - **Casos relatados:**
   - EP-21 · Americana (SP) · fato: segunda-feira 17/03/1969, 6h15. Segunda-feira, 6h15: várias operárias viram um objeto ovoide com jato de fogo, depois de perfil trapezoidal, cinzento, com 2 faróis laterais; silencioso; veio de Limeira e foi para Nova Odessa; desenhos separados coincidiram.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-014 · pág. 17 · 29/04/1969
@@ -1995,6 +2215,9 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Antônio José Soares: autoridade e testemunha, prefeito de Ibiúna
 - **Casos relatados:**
   - EP-22 · Ibiúna, km 23 da Raposo Tavares (SP) · fato: sexta-feira 25/04/1969, ~22h. Sexta-feira, ~22h: o prefeito Antônio José Soares e Airton Ramos viram uma bola vermelha que mudava de tonalidade, aparentemente movida por força inteligente; confirmado por moradores do bairro dos Pintos.
+- **Relações:**
+  - casos/003 (Fichas CI-022 a CI-067 de 1969) (O-018): indício fraco. Bola vermelha vista pelo prefeito de Ibiúna em 25/04/1969, ~22h, no km 23 da Raposo Tavares: mesma cidade e dias seguidos, mas outro local e outra hora.
+  - gravacoes_de_depoimentos/092 (Gravação de depoimentos, parte 1) (D-001): possível. Mesma cidade e mesmo período (a fita é de 22/04/1969, três dias antes); não confirmado.
 - **Obs.:** transcrição completa
 
 #### M-015 · pág. 18 · 06/05/1969
@@ -2009,6 +2232,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
 - **Resumo:** Os 'discos voadores' vistos sobre a Guanabara foram construídos por moradores de Irajá: balões de papel aluminizado com balões de gás dentro (Jaraguá I com 12 balões, II com 20 e III com 40). O grupo promete um 'super-disco' de ~10 m com 80 balões. Intriga: nenhum dos discos lançados caiu.
 - **Casos relatados:**
   - EP-02 · Irajá (Rio de Janeiro) (RJ) · fato: 04/05/1969 (balões lançados em abril/maio). Explicação de origem: moradores de Irajá fabricaram 'discos' de papel aluminizado sustentados por 12, 20 e 40 balões de gás ('Jaraguá I, II e III'), lançados aos domingos; explicam parte das aparições sobre a Guanabara.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-016 · págs. 19–20 · 14/05/1969
@@ -2023,6 +2247,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
 - **Resumo:** Um menino de 15 anos fotografou um disco voador sobre Teresina (PI), a ~300 m de altura, em forma de prato virado; o filme foi pedido pela Aeronáutica e enviado à 2ª Zona Aérea (Recife). A p. 20 repete o recorte. Na p. 19 há outro recorte, sem relação com OVNI: reunião do presidente Costa e Silva com os ministros militares.
 - **Casos relatados:**
   - EP-23 · Teresina (PI) · fato: ≈ 14/05/1969, 17h30. Menino de 15 anos obteve foto nítida de um disco voador pairando sobre a cidade, a ~300 m de altura, em forma de prato virado; o filme foi enviado ao comando da 2ª Zona Aérea (Recife) a pedido da Aeronáutica.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** cópias do recorte nas pp. 20; transcrição completa
 
 #### M-017 · pág. 21 · 12/06/1969
@@ -2043,6 +2268,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
 - **Casos relatados:**
   - EP-04 · São José do Rio Preto (SP) · fato: início de 06/1969 (fim de tarde, ~10/06). Fim da tarde: Márcio, João Cano Navarro, Mário Luiz Rodrigues e d. Celeste (4 testemunhas) viram um aparelho prateado oval, tamanho de teco-teco, com fachos de luz azul e alaranjada, a ~500 m sobre a Av. Bady Bassit; sumiu em grande velocidade.
   - EP-05 · Assis (SP) · fato: início de 06/1969, ~20h. Cerca das 20h, ~10 pessoas viram dois objetos luminosos arredondados e muito vermelhos, maiores que calotas de carro, um parado e outro sobrevoando a zona leste; segunda vez que objetos luminosos sobrevoam Assis.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 ### Gazeta de Notícias (7 reportagens; 06/05/1969 a 07/06/1969)
@@ -2062,6 +2288,8 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
 - **Casos relatados:**
   - EP-24 · São João de Meriti (RJ) · fato: início de 05/1969. Pessoas de responsabilidade, inclusive um oficial da Marinha, viram um disco voador.
   - EP-25 · Osasco (SP) · fato: dias antes de 05/05/1969. O comerciante Nelson Remedi obteve fotografias do objeto.
+- **Relações:**
+  - gravacoes_de_depoimentos/092 (Gravação de depoimentos, parte 1) (D-004): provável. O comerciante Nelson Remedi, de Osasco, obteve fotografias do objeto; é provavelmente o depoente Nelson Remércio da fita (mesma cidade, mesma descrição, fotografia).
 - **Obs.:** transcrição completa
 
 #### M-019 · págs. 23–26 · 16/05/1969
@@ -2082,6 +2310,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Osmar Francisco: testemunha, motorista de ônibus
 - **Casos relatados:**
   - EP-27 · Saramenha (Ouro Preto) (MG) · fato: 10/04/1969. Manhã: o motorista de ônibus Osmar Francisco viu 'coisas' deslocando-se em zigue-zague e um estudante da Escola de Minas (Dimas) as fotografou; dois filhos do médico Percival da Costa Caldeira também viram. 19h–20h: o engenheiro Júlio Jacó viu dois objetos luminosos em parábolas sobre a rede de alta tensão da Cemig; às 20h todas as lâmpadas de Saramenha apagaram por ~15 min sem causa encontrada. 22h: o estudante Marco Antônio Von Krueger teve interferência na TV e viu algo se deslocar; um operário viu um objeto enorme parado sobre o morro, num clarão.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** cópias do recorte nas pp. 23, 25, 26; transcrição completa
 
 #### M-021 · págs. 28–29 · 31/05/1969
@@ -2106,6 +2335,9 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - EP-25 · Osasco (SP) · fato: dias antes de 05/05/1969. O comerciante Nelson Remédio, dono de loja na Avenida dos Autonomistas, descreveu um objeto muito brilhante e veloz, com aparições repetidas por vários dias; fotografou-o.
   - EP-32 · Jacarepaguá (ermida de N. S. da Pena) (RJ) · fato: não informada. O ex-fotógrafo do Diário Carioca Antônio Carlos Gomes viu e fotografou uma 'coisa' e teria sido convidado a embarcar no objeto, mas recusou por medo.
   - EP-20 · São Leopoldo (RS) · fato: ≈ maio de 1969 (a viagem teria durado 48 h). O soldado José Antônio da Silva, de folga e pescando, viu pousar uma nave sobre um tripé; três homens cabeludos 'tipo pigmeus', de tez amarelada e armados, colocaram-lhe um capacete e o levaram a bordo; viajou 48 horas e foi deixado perto da estação de Fundão (Ferro Vitória a Minas), de onde foi a Belo Horizonte. (Mesmo caso citado na p. 14 como 'soldado do BG José Antônio da Silva', em exame em BH.)
+- **Relações:**
+  - casos/003 (Fichas CI-022 a CI-067 de 1969) (O-008 (CI-028)): possível. A matéria cita em Pirassununga um objeto pousado e um jovem atingido por uma descarga ao tentar falar com os tripulantes; a ficha traz nave pousada e luz paralisante.
+  - gravacoes_de_depoimentos/092 (Gravação de depoimentos, parte 1) (D-004): provável. A matéria cita Osasco entre os casos recentes; o comerciante Nelson Remédi é o depoente Nelson Remércio da fita.
 - **Obs.:** recorte em várias páginas; transcrição parcial
 
 #### M-022 · pág. 30 · 31/05/1969
@@ -2122,6 +2354,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Jorge Castelani (Castellani): jornalista e testemunha, repórter fotográfico da Gazeta de Notícias; fotografou objeto
 - **Casos relatados:**
   - EP-29 · Três Rios (RJ) · fato: domingo 25/05/1969 (inferido de 'domingo último' no recorte de 31/05). Chamada de capa do caso de Jorge Castellani (Gazeta de Notícias): fotografias do objeto e de testemunhas.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-023 · pág. 31 · 05/06/1969
@@ -2140,6 +2373,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Walter Karl Bühler: especialista (entrevistado), presidente da SBEDV (Sociedade Brasileira de Estudos sobre Discos Voadores)
 - **Casos relatados:**
   - EP-29 · Três Rios (RJ) · fato: domingo 25/05/1969 (inferido de 'domingo último' no recorte de 31/05). Repercussão do caso fotografado por Jorge Castelani: agências estrangeiras procuram a redação da Gazeta de Notícias.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-024 · pág. 32 · 06/06/1969
@@ -2157,6 +2391,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Rômulo Furtini Tourini: testemunha, médico-cirurgião; fotografou objeto
 - **Casos relatados:**
   - EP-33 · Lavras (MG) · fato: ≈ maio/junho de 1969. Trinta soldados viram um disco voador a 1 m do chão; um médico fotografou o objeto, que seria o mesmo visto em Três Rios.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-025 · pág. 33 · 07/06/1969
@@ -2173,6 +2408,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Geraldo Prates: testemunha, escrivão do Fórum
 - **Casos relatados:**
   - EP-34 · Montes Claros (MG) · fato: 19/05/1969, 3h15. 19 de maio (dia 19), 3h15: o escrivão Geraldo Prates viu um objeto como uma 'betoneira' parado no meio da rua (~300 m); dois feixes de luz saíam da parte inferior; subiu silenciosamente a ~400 m, ficou 3–4 min e cortou a cidade deixando rastro luminoso; ao passar depois pelo local do pouso sentiu náuseas.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 ### Sem jornal identificado (1 reportagem; sem data)
@@ -2191,6 +2427,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Malu Rodrigues: jornalista (cronista) e testemunha, cronista
 - **Casos relatados:**
   - EP-28 · Recreio dos Bandeirantes / Avenida Niemeyer (RJ) · fato: ≈ duas semanas antes do recorte. Cerca de duas semanas antes, ~4h, ao voltar de um baile: o rádio do carro começou a estalar, o carro não engatou a marcha, e um clarão alaranjado a 20–30 m revelou um objeto que girava; subiu verticalmente em grande velocidade. Relato da cronista (não é reportagem).
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 ### Jornal do Brasil (2 reportagens; 14/05/1969 a 21/05/1969)
@@ -2214,6 +2451,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
 - **Casos relatados:**
   - EP-27 · Saramenha (Ouro Preto) (MG) · fato: 10/04/1969. 10 de abril: o estudante Dimas Guedes fotografou objetos que o motorista Osmar Francisco viu em zigue-zague; os irmãos João Luís (5) e Maria Isabel (7) viram o mesmo; ~19h, o engenheiro Júlio Jacó viu dois objetos em parábolas sobre a rede da CEMIG e, às ~20h, as luzes se apagaram por 15 min sem defeito; ~22h, o estudante Marco Antônio Von Krueger sentiu impulso de ir à janela, TV com interferência e lata de lixo revirada; um operário viu um objeto a poucos centímetros do solo, emitindo sons abafados.
   - EP-23 · Teresina (PI) · fato: ≈ 14/05/1969, 17h30. O menino Marcelo, 15 anos, fotografou às 17h30 um objeto semelhante a um prato virado a 300 m de altura; a foto foi requisitada por autoridades militares e enviada à 2ª Zona Aérea (Recife).
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-027 · pág. 35 · 21/05/1969
@@ -2232,6 +2470,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Douglas Campos da Silva: testemunha, funcionário de Pepe Martinez
 - **Casos relatados:**
   - EP-08 · Serra Dourada, Goiás Velho (GO) · fato: 03/04/1969 (fotos); divulgadas em 05/1969. 3 de abril: o fotógrafo Pepe (José Irineu Martinez Carrasco) e quatro acompanhantes viram um disco voando baixo e ele obteve três chapas; o disco ganhou velocidade e desapareceu. Mesmo caso das pp. 6–7.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 ### Jornal do Comércio (1 reportagem; 04/05/1969)
@@ -2246,6 +2485,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
 - **Tipo:** outro · **Relata avistamento:** não (ficção, nota, carta de opinião ou outro assunto)
 - **Seres/tripulantes:** não há menção
 - **Resumo:** Coluna 'Vária' de economia: a metáfora do 'disco voador' aparece apenas na frase final ('Leu, como que lê notícia de disco voador'), referindo-se à reação do mercado a uma manchete alarmista sobre as finanças de São Paulo. Não é relato de aparição.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 ### Luta Democrática (1 reportagem; 05/06/1969)
@@ -2262,6 +2502,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
 - **Resumo:** Anteontem à noite (a partir das 18h), três discos voadores em formação triangular sobrevoaram por quase três horas Angra dos Reis; toda a população acompanhou; viram-nos funcionários do Instituto Nacional do Café, o cais e o Colégio Naval (3 a 6 km de altura, segundo diferentes estimativas); dois se afastaram mar adentro e o terceiro ficou sobre a cidade; um avião comercial teria saído em perseguição; os três se juntaram e sumiram em grande velocidade; a jovem Lia Malaquias foi atendida por médico.
 - **Casos relatados:**
   - EP-35 · Angra dos Reis (RJ) · fato: ≈ 03/06/1969, noite. Anteontem à noite, a partir das 18h: três discos em formação triangular, um parecendo guiar os outros, sobrevoaram a cidade por quase 3 h; vistos por toda a população; um avião comercial teria saído em perseguição; os discos se juntaram e desapareceram em grande velocidade.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 ### Notícias Populares (SP) (2 reportagens; 22/03/1969 a 07/05/1969)
@@ -2281,6 +2522,10 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - José Anastácio: informante, vigia/empregado de posto de gasolina, 56 anos
 - **Casos relatados:**
   - EP-36 · Ibiúna (SP) · fato: 22/03/1969 (madrugada). Madrugada (22/03/1969): boatos de discos voadores sobre a cidade, aviso de um advogado que teria visto o objeto sobre sua fazenda; interrupções no circuito telefônico; rumor de que um casal de lavradores teria sido levado; matéria conclui que 'tudo era boato' e destaca uma doença de pele no posto de saúde.
+- **Relações:**
+  - casos/003 (Fichas CI-022 a CI-067 de 1969) (O-016): provável. Trata do mesmo boato de rapto em Ibiúna e conclui que "tudo era boato".
+  - casos/003 (Fichas CI-022 a CI-067 de 1969) (O-017): possível. A matéria cita o aviso de um advogado; a carta é do advogado Edgard de Campos Rosa.
+  - gravacoes_de_depoimentos/092 (Gravação de depoimentos, parte 1) (D-001): possível. Mesmo local e mesma fase de aparições; não confirmado que seja o mesmo episódio.
 - **Obs.:** transcrição completa
 
 #### M-031 · pág. 39 · 07/05/1969
@@ -2299,6 +2544,9 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Valcir Sgarbi: testemunha, oficial do gabinete do prefeito
 - **Casos relatados:**
   - EP-26 · Jardim São Vitor, Osasco (SP) · fato: ≈ 05/05/1969, 20h30. ~20h30 de anteontem: objeto em forma de bola de futebol, luz constante e clara, sem raio luminoso; mudou de velocidade, parou e seguiu na horizontal para a Serra do Jaraguá; visto por muitas pessoas incluindo oficiais do gabinete do prefeito.
+- **Relações:**
+  - casos/061 (Caso CI-072, Osasco) (O-001 (CI-072)): indício fraco. Mesmo município, hora e direção (Serra do Jaraguá), mas outra data (05/05/1969) e outras testemunhas.
+  - gravacoes_de_depoimentos/092 (Gravação de depoimentos, parte 1) (D-004): possível. A matéria diz que Nelson Remédi fotografou o objeto dias antes; a fita anuncia uma segunda ocorrência em Osasco, que não descreve.
 - **Obs.:** transcrição completa
 
 ### O Dia (6 reportagens; 03/05/1969 a 18/06/1969)
@@ -2319,6 +2567,9 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Sidnei (Sidney): testemunha, jovem, filho de policial aposentado
 - **Casos relatados:**
   - EP-03 · Niterói, Hôrto Florestal (RJ) · fato: 02/05/1969, 22h. Mesmo caso da p. 4: 22h, objeto ovoide, som estridente, foco de luz amarelada, pairando sobre o Hôrto Florestal; registrado na 3ª DP.
+- **Relações:**
+  - casos/044 (Caso CI-046, Niterói) (O-001 (CI-046)): provável. Mesmo episódio EP-03 da M-003.
+  - casos/003 (Fichas CI-022 a CI-067 de 1969) (O-024 (CI-046)): provável. Mesma ficha CI-046, no compilado.
 - **Obs.:** transcrição completa
 
 #### M-033 · pág. 41 · 06/05/1969
@@ -2336,6 +2587,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Cláudio Silveira Dias: testemunha, detetive, 6º Setor de Vigilância
 - **Casos relatados:**
   - EP-01 · Pavuna (RJ) · fato: madrugada de 01/05/1969 (e 27–28/04). 1º de maio, 4h32: objeto circular em forma de prato, luminosidade que variava, deslocando-se para cima e para baixo; visto por Genildo Pereira Gomes e Cláudio Silveira Dias; confirmado por patrulha da RP e por fiscais das Barreiras 1 e 8; registrado sob o nº 98. Observação idêntica em 27 de abril.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-034 · pág. 42 · 09/05/1969
@@ -2348,6 +2600,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
 - **Tipo:** cronica · **Relata avistamento:** não (ficção, nota, carta de opinião ou outro assunto)
 - **Seres/tripulantes:** não há menção
 - **Resumo:** Crônica humorística: o personagem Pancrácio vê um 'disco voador' pela janela, a vizinhança sai à rua e se junta numa multidão; 'Seu' Avelar o aconselha a ir à Polícia; discussões ('pra mim vem de Marte'). Não é um relato factual.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição parcial
 
 #### M-035 · pág. 43 · 05/06/1969
@@ -2364,6 +2617,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Oldack de Oliveira: testemunha, inspetor da Polícia Florestal
 - **Casos relatados:**
   - EP-10 · Iaciara (GO) · fato: madrugada de 03 ou 04/06/1969, 2h30. Mesmo caso da p. 8.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-036 · pág. 44 · 06/06/1969
@@ -2380,6 +2634,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Rômulo Furtini Tourini: testemunha, médico-cirurgião; fotografou objeto
 - **Casos relatados:**
   - EP-33 · Lavras (MG) · fato: ≈ maio/junho de 1969. Noite de meados de maio/junho: o Dr. Rômulo Furtini Tourini viu da varanda uma luz muito forte parada sobre a torre da Rádio Cultura (laranja no centro, branca na periferia) e fez 4 fotos, o filme revelado mostrou objeto estranho em cada chapa; 30 soldados do Tiro de Guerra e dezenas de outras pessoas o viram a ~1 m do chão; objeto de cerca de 50 m, vermelho e laranja.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição parcial
 
 #### M-037 · pág. 45 · 18/06/1969
@@ -2396,6 +2651,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Adelino Roque: testemunha, lavrador
 - **Casos relatados:**
   - EP-38 · Ituaçu (GO?) / Itumbiara (GO) (GO) · fato: 20/04/1969, 19h30. 20 de abril, ~19h30: Adelino Roque, 25, cavalgando para a fazenda a 12 km de Ituaçu, foi seguido por uma luz, atingido por jatos de luz (frio e depois quente) e por um objeto; acordou às 5h do dia seguinte à margem do Rio Parnaíba, em Itumbiara, cidade que não conhecia; voltou a Ituaçu às 16h30 mudado; dia 21 pedia que não deixassem 'a luz' levá-lo; em 25 de maio fugiu com a sobrinha de 16 anos; ambos morreram (ele às 5h; ela às 15h, no Hospital de Ituaçu).
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 ### O Globo (3 reportagens; 25/03/1969 a 26/06/1969)
@@ -2410,6 +2666,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
 - **Tipo:** nota · **Relata avistamento:** não (ficção, nota, carta de opinião ou outro assunto)
 - **Seres/tripulantes:** não há menção
 - **Resumo:** Nota: a Sociedade Interplanetária do Rio de Janeiro promoverá na 2ª quinzena de abril a X Semana da Ciência, com palestras sobre discos voadores, o homem no espaço, a Lua como base científica e militar etc.; também o I Salão Brasileiro de Cientistas Jovens (Clube Municipal, Rua Haddock Lobo) e uma exposição de equipamentos eletrônicos norte-americanos no Copacabana Palace.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-039 · págs. 47–48 · 02/06/1969
@@ -2427,6 +2684,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - José Maria Braga: testemunha, irmão de José Maria Neto
 - **Casos relatados:**
   - EP-37 · Itaguaí (pasto da COPEG, estrada Itaguaí–Santa Cruz) (RJ) · fato: madrugada de sábado (31/05/1969), ~5h. Madrugada de sábado, ~5h: os irmãos José Maria Braga e José Maria Neto, a bordo de um caminhão, viram um objeto circular, de ~13 m, luz azulada e um farol vermelho no alto, a ~800 m; aproximaram-se a 100 m; o objeto apagou as luzes, virou uma sombra e subiu na vertical, sem ruído.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** cópias do recorte nas pp. 47; transcrição completa
 
 #### M-040 · pág. 49 · 26/06/1969
@@ -2444,6 +2702,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Acir Pitanga Seixas Filho: autoridade (investigador), capitão, integrante da Operação Dever (Polícia Federal)
 - **Casos relatados:**
   - EP-08 · Serra Dourada, Goiás (GO) · fato: 03/04/1969 (fotos); divulgadas em 05/1969. Esclarecimento policial do caso fotografado por Pepe Martinez: fotos forjadas com um 'disco-voador' de papelão e dois discos fonográficos pintados de prata; ele confessou ao ser interrogado.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 ### O Jornal (8 reportagens; 13/05/1969 a 24/07/1969)
@@ -2460,6 +2719,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
 - **Resumo:** Várias explosões no centro comercial de Belém, pela manhã, inutilizaram o transformador de um poste de alta tensão da Rua Campos Sales, sem vítimas. À mesma hora, um objeto voador não identificado, branco brilhante, oval, parado na vertical, foi visto no céu até às 14h, ficando às vezes encoberto por nuvens.
 - **Casos relatados:**
   - EP-39 · Belém (PA) · fato: 12/05/1969 (manhã) até 14h. Ontem pela manhã: explosões e inutilização de um transformador na Rua Campos Sales e, à mesma hora, um objeto oval branco brilhante parado no céu em posição vertical até às 14h.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-042 · pág. 51 · 16/05/1969
@@ -2479,6 +2739,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Osmar Francisco: testemunha, motorista de ônibus
 - **Casos relatados:**
   - EP-27 · Saramenha (Ouro Preto) (MG) · fato: 10/04/1969. Mesmo caso das pp. 24 e 34 (10 de abril); versão do O Jornal de 16/05/1969.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-043 · pág. 52 · 17/05/1969
@@ -2496,6 +2757,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Múlvio/Hélvio Brant Aleixo: especialista (entrevistado), psicólogo, pesquisador de OVNI
 - **Casos relatados:**
   - EP-20 · Belo Horizonte (MG) (MG) · fato: ≈ maio de 1969 (a viagem teria durado 48 h). Soldado José Antônio da Silva, do Batalhão de Guardas, diz ter viajado 48 h num disco voador com 3 homenzinhos amarelados; sob exames médicos (mesmo caso da p. 14).
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-044 · pág. 53 · 21/05/1969
@@ -2512,6 +2774,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - José Antônio da Silva: testemunha, soldado do Batalhão de Guardas
 - **Casos relatados:**
   - EP-20 · Belo Horizonte / Batalhão de Guardas (MG) · fato: ≈ maio de 1969 (a viagem teria durado 48 h). Atualização do caso do soldado José Antônio da Silva: paradeiro desconhecido; exames pela junta médica da FAB; colegas atestam que não é louco nem mentiroso.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-045 · pág. 54 · 28/05/1969
@@ -2530,6 +2793,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Douglas Campos da Silva: testemunha, funcionário de Pepe Martinez
 - **Casos relatados:**
   - EP-08 · Areial, Serra Dourada, Goiás (GO) · fato: 03/04/1969 (fotos); divulgadas em 05/1969. Testemunhas de Pepe Martinez (esposa e 3 funcionários) confirmam ter visto, de dia, um objeto parado a ~200 m, 'dois pratos emborcados um sobre o outro', sem ruído nem fumaça, que depois acelerou e sumiu. (Fraude depois confessada: ver p. 49.)
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-046 · pág. 55 · 08/06/1969
@@ -2549,6 +2813,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - EP-33 · Lavras (MG) · fato: ≈ maio/junho de 1969. Objeto sobrevoou a cidade de ponta a ponta e foi visto por 30 atiradores do Tiro de Guerra a 1 m do solo; médico fotografou 4 chapas a 150 m, filme riscado; ~50 m de diâmetro; outros testemunhos (eng. José Alfredo Unes, Paulo Reis, sgt França Ferreira).
   - EP-34 · Montes Claros (MG) · fato: 19/05/1969, 3h15. 3h15 do dia 19: o escrivão Geraldo Prates viu uma 'betoneira' parada na rua que subiu a 400 m com dois feixes de luz e cortou a cidade deixando rastro luminoso; sentiu náuseas no local.
   - EP-40 · Mariana (MG) · fato: ≈ junho de 1969. Moradores (5 homens e 4 senhoras) viram um objeto sobre a Capela de Santo Antônio pela manhã, na direção Norte, depois de muitas evoluções barulhentas; colegiais o descreveram como 'uma laranja achatada, em forma de disco luminoso e prateado, com pequenos orifícios', com sons parecidos com aviões; reapareceu à noite em forma de estrela e foi para Ouro Preto.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-047 · pág. 56 · 18/06/1969
@@ -2565,6 +2830,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Adelino Roque: testemunha, lavrador
 - **Casos relatados:**
   - EP-38 · Ituaçu / Itumbiara (GO) · fato: 20/04/1969, 19h30. 20 de abril, 19h30: o lavrador Adelino Roque foi perseguido por uma luz, atingido por jatos de luz, imobilizado por um objeto sobre a cabeça e, segundo conta, 'embarcado'; acordou às 5h em Itumbiara; voltou mudado; desapareceu. A 4ª Zona Aérea/FAB pediu sua localização (mesmo caso da p. 45).
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-048 · pág. 57 · 24/07/1969
@@ -2584,6 +2850,8 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Moysés Couto: testemunha, comerciante
 - **Casos relatados:**
   - EP-41 · Paulo Lopes (SC) (SC) · fato: ≈ 07/1969. Quatro comerciantes do RS na Kombi: numa curva, viram o disco pairando a baixa altura; um jato de luz foi projetado sobre o carro, que ficou com todos os sistemas desligados, inclusive sem luz; o veículo foi suspenso e levado para um 'passeio', e deixado adiante; outro disco imobilizou um caminhão de Biguaçu.
+- **Relações:**
+  - casos/080 (Caso SN-0007, Palhoça) (O-001 (SN-0007)): firme. Mesma história: Kombi de quatro comerciantes gaúchos suspensa perto de Paulo Lopes (SC), caminhão de Biguaçu; o recorte está também no PDF do caso (pp. 3 e 21).
 - **Obs.:** transcrição completa
 
 ### Tribuna da Imprensa (4 reportagens; 05/05/1969 a 07/05/1969)
@@ -2604,6 +2872,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Carlos Frota: jornalista, jornalista da Tribuna da Imprensa
 - **Casos relatados:**
   - EP-02 · Braz de Pina (RJ) · fato: 04/05/1969 (balões lançados em abril/maio). Explicação do fenômeno: balão em forma de disco feito por Hélio (funcionário do Ministério do Exército) é visto por populares de Braz de Pina.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-050 · pág. 59 · 05/05/1969
@@ -2622,6 +2891,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
 - **Casos relatados:**
   - EP-02 · Braz de Pina (RJ) · fato: 04/05/1969 (balões lançados em abril/maio). 12h30 de ontem: objeto oval brilhante flutuando; às 13h a população do bairro estava na rua; identificado pela Tribuna como balão em forma de disco fabricado por Hélio, funcionário do Ministério do Exército, em Irajá.
   - EP-02 · Pavuna / Senador Camará (RJ) · fato: 04/05/1969 (balões lançados em abril/maio). Os objetos vistos nesses locais nos dias anteriores seriam balões de Hélio (explicação da Tribuna); relação com os casos das pp. 2, 9, 41 é inferência.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-051 · pág. 60 · 07/05/1969
@@ -2634,6 +2904,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
 - **Tipo:** nota · **Relata avistamento:** não (ficção, nota, carta de opinião ou outro assunto)
 - **Seres/tripulantes:** não há menção
 - **Resumo:** Chamada de capa: 'Se os discos-voadores existem ou não existem só o tempo dirá. Mas a verdade é que já há três mil anos os homens tinham notícia de 'barcos aéreos, metálicos e resplandescentes, que desciam à Terra.' (Pág. 7)'. Com ilustração de um disco com a insígnia da USAF.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-052 · págs. 61–62 · 07/05/1969
@@ -2652,6 +2923,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Richard Gordon: citado (astronauta), astronauta
 - **Casos relatados:**
   - EP-42 · Varzelândia (Lapa da Lagoa Grande) (MG) · fato: pré-história (afirmação do autor). Sítio rupestre com pinturas de 'discos voadores', segundo o autor, com 'mais de dez mil anos' (afirmação do artigo, não verificada).
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** recorte em várias páginas; transcrição completa
 
 ### Última Hora (RJ) (2 reportagens; 02/05/1969 a 03/05/1969)
@@ -2672,6 +2944,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Mário Dias: autoridade (citado), comissário da 29ª DP
 - **Casos relatados:**
   - EP-01 · Pavuna (RJ) · fato: madrugada de 01/05/1969 (e 27–28/04). 1º de maio, 4h32: objeto em forma de copo gigantesco (2× a lua cheia), luminosidade variando entre azul, verde, alaranjado e amarelo, afastando-se para a Serra dos Órgãos e retornando; visto por Genildo Pereira Gomes, Cláudio da Silva Dias, fiscais das Barreiras 1 e 8 e a guarnição da RP-1/68; repetição de 27 de abril.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição parcial
 
 #### M-054 · pág. 64 · 03/05/1969
@@ -2687,6 +2960,10 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
 - **Casos relatados:**
   - EP-01 · Pavuna (Rio de Janeiro) (RJ) · fato: madrugada de 01/05/1969 (e 27–28/04). Considerada a aparição mais importante do ano pelo número de testemunhas: todas as guarnições do VI Setor de Vigilância, da torre da Radiopatrulha e da Barreira de Fiscalização Rodoviária assistiram a 'um verdadeiro show espacial'.
   - EP-43 · Lins (SP) · fato: ≈ 1969. Segundo a matéria, um tripulante de um 'disco' teria pedido água à enfermeira de um hospital local.
+- **Relações:**
+  - casos/015 (Caso CI-006, Lins) (O-001 (CI-006)): provável. A matéria diz que em Lins um tripulante teria pedido água à enfermeira de um hospital; a ficha fala do Sanatório Clemente Ferreira.
+  - casos/001 (Fichas CI-001 a CI-056 de 1968) (O-011 (CI-006)): provável. Mesma ficha CI-006, no compilado.
+  - casos/026 (Caso CI-019, Lins) (O-001 (CI-019)): indício fraco. Mesma cidade (Lins), mas a matéria não cita o observador.
 - **Obs.:** transcrição completa
 
 ### Última Hora (SP) (10 reportagens; 22/03/1969 a 22/05/1969)
@@ -2707,6 +2984,12 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Elias Fleury: testemunha, dono da Fazenda Bonanza
 - **Casos relatados:**
   - EP-36 · Ibiúna (SP) · fato: 22/03/1969 (madrugada). 22/03/1969: boato de que um disco voador baixou e seus tripulantes raptaram um casal (não confirmado); testemunhas citam bolas luminosas que percorrem o céu diariamente, a Fazenda Bonanza e o bairro do Feital; a reportagem relaciona também uma doença de pele local. Ver p. 38 (Notícias Populares), que conclui 'tudo era boato'.
+- **Relações:**
+  - casos/039 (Caso CI-038, Ibiúna) (O-001 (CI-038)): provável. A matéria fala de duas bolas luminosas que diàriamente percorrem o céu sôbre Ibiúna.
+  - casos/003 (Fichas CI-022 a CI-067 de 1969) (O-015 (CI-038)): provável. Mesma ficha CI-038, no compilado.
+  - casos/003 (Fichas CI-022 a CI-067 de 1969) (O-016): firme. Mesmo recorte, com a manchete "Agora é em Ibiúna que discos raptam pessoas".
+  - casos/003 (Fichas CI-022 a CI-067 de 1969) (O-017): possível. A matéria cita um advogado que viu o objeto sôbre a sua fazenda; a carta de Edgard de Campos Rosa fala da Fazenda Bonanza.
+  - gravacoes_de_depoimentos/092 (Gravação de depoimentos, parte 1) (D-001): possível. Mesmo local e mesma fase de aparições (março de 1969); não confirmado que seja o mesmo episódio.
 - **Obs.:** transcrição parcial
 
 #### M-056 · pág. 66 · 24/03/1969
@@ -2721,6 +3004,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
 - **Resumo:** Nota: no dia 27 de março, às 21h, o HSPE (hospital) promove reunião cultural na sala do Serviço de Pediatria sobre 'Discos Voadores: fantasia ou realidade?', com o professor Flávio Pereira, presidente da Comissão de Investigação de Objetos Espaciais Não Identificados. Entrada livre.
 - **Pessoas:**
   - Flávio Pereira: especialista (entrevistado), professor; presidente da Comissão de Investigação de Objetos Espaciais Não Identificados
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-057 · pág. 67 · 25/03/1969
@@ -2735,6 +3019,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
 - **Resumo:** Um objeto estranho, de grande luminosidade e evoluções muito rápidas, foi visto no sábado anterior por moradores de Presidente Epitácio; forma de disco, luz muito brilhante e azulada, aparência de alumínio; testemunhas da sociedade local. (Resto do recorte trata da posse do prefeito José Luiz Tedesco e da Mesa da Câmara.)
 - **Casos relatados:**
   - EP-44 · Presidente Epitácio (SP) · fato: sábado 22/03/1969. Sábado último (22/03/1969): objeto em forma de disco, luz muito brilhante e azulada, aparência de alumínio, evoluções rápidas; visto por pessoas da sociedade local.
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-058 · pág. 68 · 24/04/1969
@@ -2753,6 +3038,9 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - José A. da Silva: leitor, leitor, capital
 - **Casos relatados:**
   - EP-43 · Lins (SP) · fato: ≈ 1969. Opinião de leitor: os 'discos' vistos em Lins perto do matadouro teriam sido bexigas de boi cheias de gás, com uma pequena tocha de óleo, soltas por operários 'brincalhões' (não é relato de testemunha).
+- **Relações:**
+  - casos/015 (Caso CI-006, Lins) (O-001 (CI-006)): indício fraco. Carta de leitor que atribui os discos de Lins a bexigas de boi; não cita o sanatório.
+  - casos/026 (Caso CI-019, Lins) (O-001 (CI-019)): indício fraco. Mesma cidade (Lins), sem citar o observador.
 - **Obs.:** transcrição completa
 
 #### M-059 · pág. 69 · 01/05/1969
@@ -2767,6 +3055,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
 - **Resumo:** Carta de leitor (Beny Sham 'SS', da Capital) que se coloca no debate iniciado nas cartas de 18/04 e 24/04: argumenta que 'não é possível que num Universo tão infinitamente grande exista apenas nós', compara a incredulidade com os milagres de Cristo e o transplante de córnea, e diz crer na existência de vida em outros mundos.
 - **Pessoas:**
   - Beny Sham 'SS': leitor, leitor, capital
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-060 · pág. 70 · 07/05/1969
@@ -2784,6 +3073,9 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Valcir Sgarbi: testemunha, oficial do gabinete do prefeito
 - **Casos relatados:**
   - EP-26 · Jardim São Vítor, Osasco (SP) · fato: ≈ 05/05/1969, 20h30. Mesmo caso da p. 39: bola de futebol luminosa sobrevoando Osasco ~20h30, parou e seguiu para a Serra do Jaraguá.
+- **Relações:**
+  - casos/061 (Caso CI-072, Osasco) (O-001 (CI-072)): indício fraco. Mesmo episódio EP-26 da M-031; outra data e outras testemunhas.
+  - gravacoes_de_depoimentos/092 (Gravação de depoimentos, parte 1) (D-004): possível. A fita anuncia uma segunda ocorrência em Osasco, que não descreve.
 - **Obs.:** transcrição completa
 
 #### M-061 · págs. 71–72 · 08/05/1969
@@ -2801,6 +3093,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Reginaldo R. da Silva: leitor, leitor (carta de 18/04/1969)
   - Nelson Pescara: leitor, leitor, Santo André
   - José A. da Silva: leitor, leitor, capital
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** recorte em várias páginas; transcrição completa
 
 #### M-062 · pág. 73 · 20/05/1969
@@ -2817,6 +3110,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Reginaldo R. da Silva: leitor, leitor (carta de 18/04/1969)
   - Nelson Pescara: leitor, leitor, Santo André
   - José A. da Silva: leitor, leitor, capital
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 #### M-063 · pág. 74 · 22/05/1969
@@ -2835,6 +3129,8 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
 - **Casos relatados:**
   - EP-45 · Bauru (SP) · fato: madrugada de 21/05/1969. Madrugada do dia anterior: objeto luminoso visto por uma dezena de pessoas, ~15 min, movimentos verticais e horizontais em grande velocidade; o posto da FAB foi avisado e um avião estava pronto para decolar quando o objeto sumiu.
   - EP-08 · Serra Dourada, Goiás (GO) · fato: 03/04/1969 (fotos); divulgadas em 05/1969. Foto do caso Pepe (3 de abril); ver pp. 6, 7, 35, 49.
+- **Relações:**
+  - gravacoes_de_depoimentos/092 (Gravação de depoimentos, parte 1) (D-005, D-006 e D-007): sem correspondência. Não é o mesmo evento: a matéria trata de um objeto sôbre Bauru na madrugada de 21/05/1969, e a fita do fenômeno de 13/05/1969, às 18h30; pode ter motivado a coleta dos depoimentos (hipótese).
 - **Obs.:** transcrição completa
 
 #### M-064 · pág. 75 · 22/05/1969
@@ -2851,6 +3147,7 @@ Uma entrada por reportagem. Continuações e cópias do mesmo recorte (por exemp
   - Antônio Camargo de Oliveira: leitor, leitor, Votuporanga
 - **Casos relatados:**
   - EP-46 · Dakota do Norte (EUA) (EUA) · fato: 08/1966. Agosto de 1966: oficial de grupo de lançamento de mísseis perde o rádio por estática; outros homens veem um UFO vermelho, radar o detecta a 30.000 m; pousa a ~25 km; grupo de combate perde contato por rádio a 15 km; segundo UFO; o primeiro passa sob o segundo (relato de segunda mão, citado em carta de leitor).
+- **Relações:** nenhuma ligação encontrada no acervo (casos, fichas ou depoimentos).
 - **Obs.:** transcrição completa
 
 ## 4. Organizações, siglas e cargos

@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 085
 tipo_documento: catalogo_reportagens
 titulo: Catálogo de reportagens NSISA BR (recortes de jornais, 1969)

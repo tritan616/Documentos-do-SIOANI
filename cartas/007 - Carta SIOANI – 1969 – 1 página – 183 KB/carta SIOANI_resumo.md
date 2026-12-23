@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '007'
 tipo_documento: carta
 titulo: Carta de encaminhamento do Boletim SIOANI nº 1
@@ -33,6 +33,7 @@ palavras_chave:
 - representante credenciado
 materias: []
 ocorrencias: []
+depoimentos: []
 organizacoes:
 - sigla: SIOANI
   nome: Sistema de Investigação dos Objetos Aéreos Não Identificados

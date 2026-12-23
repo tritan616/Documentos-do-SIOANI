@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '001'
 tipo_documento: caso
 titulo: Casos do SIOANI de 1968 (21 ocorrências em fichas CI)

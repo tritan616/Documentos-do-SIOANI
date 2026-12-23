@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '046'
 tipo_documento: caso
 titulo: Croqui da ficha CI-049 do Boletim nº 2 – Piracicaba (SP), 05/01/1968
@@ -76,6 +76,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as transcrições das duas não falam deste caso
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

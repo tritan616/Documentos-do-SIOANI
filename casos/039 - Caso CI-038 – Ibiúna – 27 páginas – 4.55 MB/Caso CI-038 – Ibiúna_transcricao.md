@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 039
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 038: duas bolas vermelhas alaranjadas vistas várias noites na Fazenda Bonança, Ibiúna, março e abril de 1969'

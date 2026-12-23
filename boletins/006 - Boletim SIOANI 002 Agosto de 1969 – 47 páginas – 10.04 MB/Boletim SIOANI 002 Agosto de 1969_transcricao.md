@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '006'
 tipo_documento: boletim
 titulo: Boletim SIOANI nº 2

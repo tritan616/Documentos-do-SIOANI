@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '061'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 072: luz vermelha que se dividiu e explodiu e depois desceu entre as casas, Cidade de Deus (Osasco), 26/07/1969, relatada pelo PIOANI 003'
@@ -141,6 +141,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as transcrições não citam Osasco nem Cidade de Deus
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

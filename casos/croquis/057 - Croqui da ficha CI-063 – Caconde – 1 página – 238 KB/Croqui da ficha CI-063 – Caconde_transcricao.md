@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '057'
 tipo_documento: caso
 titulo: Croqui da ficha CI-063 do Boletim nº 2 – Caconde (SP), 1969

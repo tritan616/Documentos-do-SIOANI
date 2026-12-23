@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '060'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 070: luz verde e azul que desceu até o chão e luz vermelha que explorava o local, Jales, 1º de julho de 1969, com croqui e diapositivo'

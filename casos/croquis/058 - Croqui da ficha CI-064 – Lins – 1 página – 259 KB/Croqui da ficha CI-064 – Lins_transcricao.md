@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 058
 tipo_documento: caso
 titulo: Croqui da ficha CI-064 do Boletim nº 2 – Lins (SP), 06/03/1969

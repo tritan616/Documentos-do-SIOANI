@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '043'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 045: objeto arredondado de luz avermelhada e alaranjada visto em duas noites por um motorista em Pedro Otiba, Niterói, 6 e 7/06/1969'
@@ -115,6 +115,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as transcrições das duas não citam Niterói nem Teles
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

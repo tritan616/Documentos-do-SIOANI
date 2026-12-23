@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '070'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 096: objeto redondo imóvel que soltava fachos de luz, visto por moradores de Matozinhos, MG, 1970'
@@ -112,6 +112,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as transcrições não citam Matozinhos
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

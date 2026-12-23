@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 029
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 023: disco com janelas e farol amarelo visto de uma pescaria em Marília, 1968, com recorte de jornal'

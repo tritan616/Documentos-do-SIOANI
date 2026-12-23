@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 048
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 051: objeto luminoso circular com seis fachos de luz vermelha sobre a Igreja de S. Judas, São Paulo, fins de maio de 1969'
@@ -111,6 +111,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as transcrições não citam Watanabe, a Igreja de S. Judas, S. Caetano do Sul nem S. Bernardo
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

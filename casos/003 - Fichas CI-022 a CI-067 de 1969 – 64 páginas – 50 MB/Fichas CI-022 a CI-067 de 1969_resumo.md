@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '003'
 tipo_documento: caso
 titulo: Casos do SIOANI de 1969 (35 ocorrências em fichas CI)
@@ -642,7 +642,7 @@ ocorrencias:
     nota: mesmo observador (Sebastião Junqueira Vilela, industriário), Ibiúna, 19h a 21h30; o relatório traz a descrição completa, os desenhos e a lista de aparições de março e abril de 1969
   - tipo: gravacao
     documento: gravacoes_de_depoimentos/092
-    ref: depoimento 1, Ibiúna (00:05:19 a 00:17:28)
+    ref: D-001, depoimento 1, Ibiúna (00:05:19 a 00:17:28)
     grau: firme
     nota: Sebastião Junqueira Vilela é citado como uma das testemunhas das aparições de 16/03/1969; o depoente diz que ele é diretor comercial de uma firma de São Paulo
   - tipo: reportagem
@@ -706,7 +706,7 @@ ocorrencias:
   relacoes:
   - tipo: gravacao
     documento: gravacoes_de_depoimentos/092
-    ref: depoimento 1, Ibiúna (00:05:19)
+    ref: D-001, depoimento 1, Ibiúna (00:05:19)
     grau: firme
     nota: '"doutor Edgar, advogado em Ibiúna"; a carta é de Edgard de Campos Rosa, advogado de Ibiúna'
   - tipo: ficha
@@ -888,12 +888,12 @@ ocorrencias:
     nota: a coleção não tem a pasta desse número
   - tipo: gravacao
     documento: gravacoes_de_depoimentos/092
-    ref: depoimento 4c, Argeu Argondizo (00:56:53 a 01:00:36)
+    ref: D-007, depoimento 4c, Argeu Argondizo (00:56:53 a 01:00:36)
     grau: firme
     nota: o comandante da Centrais Elétricas de São Paulo conta a mesma observação em voo, em 13/05/1969, por volta de 18h30
   - tipo: gravacao
     documento: gravacoes_de_depoimentos/093
-    ref: depoimento do comandante, continuação (00:00:09 a 00:05:20)
+    ref: D-001, depoimento do comandante, continuação (00:00:09 a 00:05:20)
     grau: firme
     nota: mesma observação
   transcricao: completa
@@ -1502,6 +1502,7 @@ ocorrencias:
     grau: provavel
     nota: a pasta tem só um croqui colorido, sem texto; liga-se à ficha só pelo desenho (três luzes vermelhas na cúpula e duas pontas laterais, como na síntese e no desenho da ficha)
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []
@@ -1812,7 +1813,7 @@ Compilado de **35 ocorrências**, quase todas de 1969, em fichas da CIOANI: a fi
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-038, p. 30): firme. Mesma cidade, horário e descrição; o Boletim não traz data.
   - casos/039 (Caso SIOANI nº 038) (Relatório sôbre OANI nº 038, págs. 1–27): firme. Mesmo observador (Sebastião Junqueira Vilela, industriário), Ibiúna, 19h a 21h30; o relatório traz a descrição completa, os desenhos e a lista de aparições de março e abril de 1969.
-  - gravacoes_de_depoimentos/092 (depoimento 1, Ibiúna (00:05:19 a 00:17:28)): firme. Sebastião Junqueira Vilela é citado como uma das testemunhas das aparições de 16/03/1969; o depoente diz que ele é diretor comercial de uma firma de São Paulo.
+  - gravacoes_de_depoimentos/092 (D-001, depoimento 1, Ibiúna (00:05:19 a 00:17:28)): firme. Sebastião Junqueira Vilela é citado como uma das testemunhas das aparições de 16/03/1969; o depoente diz que ele é diretor comercial de uma firma de São Paulo.
   - catalogos_de_reportagens/085 (NSISA_BR) (M-055, pág. 65, Última Hora, 22/03/1969): provável. A matéria fala de duas bolas luminosas que diàriamente percorrem o céu sôbre Ibiúna.
 
 #### O-016 · p. 23 · 1969-03-21
@@ -1838,7 +1839,7 @@ Compilado de **35 ocorrências**, quase todas de 1969, em fichas da CIOANI: a fi
 - **Desenho:** não há desenho
 - **Tripulantes:** a ficha não informa
 - **Relações:**
-  - gravacoes_de_depoimentos/092 (depoimento 1, Ibiúna (00:05:19)): firme. "doutor Edgar, advogado em Ibiúna"; a carta é de Edgard de Campos Rosa, advogado de Ibiúna.
+  - gravacoes_de_depoimentos/092 (D-001, depoimento 1, Ibiúna (00:05:19)): firme. "doutor Edgar, advogado em Ibiúna"; a carta é de Edgard de Campos Rosa, advogado de Ibiúna.
   - relacoes_de_informantes/091 (p. 4, ficha PIOANI 002): firme. Dr. Edgard C. Rosa, Rua XV de Novembro, nº 9, Ibiúna: o mesmo endereço escrito a mão ao pé da carta.
   - Boletim SIOANI nº 2 (boletins/006) (p. 6, PI-002): firme. Edgard C. Rosa, PIOANI, Ibiúna.
   - catalogos_de_reportagens/085 (NSISA_BR) (M-055 e M-030, 22/03/1969): possível. As matérias citam um advogado que viu o objeto sôbre a sua fazenda e a Fazenda Bonanza; a carta fala do fenômeno na Fazenda Bonanza.
@@ -1918,8 +1919,8 @@ Compilado de **35 ocorrências**, quase todas de 1969, em fichas da CIOANI: a fi
 - **Relações:**
   - Boletim SIOANI nº 2 (boletins/006) (ficha CI-042, p. 32): firme. Mesma data, hora, município e sequência de cores.
   - casos/ (não há pasta de Caso SIOANI nº 042): sem correspondência. A coleção não tem a pasta desse número.
-  - gravacoes_de_depoimentos/092 (depoimento 4c, Argeu Argondizo (00:56:53 a 01:00:36)): firme. O comandante da Centrais Elétricas de São Paulo conta a mesma observação em voo, em 13/05/1969, por volta de 18h30.
-  - gravacoes_de_depoimentos/093 (depoimento do comandante, continuação (00:00:09 a 00:05:20)): firme. Mesma observação.
+  - gravacoes_de_depoimentos/092 (D-007, depoimento 4c, Argeu Argondizo (00:56:53 a 01:00:36)): firme. O comandante da Centrais Elétricas de São Paulo conta a mesma observação em voo, em 13/05/1969, por volta de 18h30.
+  - gravacoes_de_depoimentos/093 (D-001, depoimento do comandante, continuação (00:00:09 a 00:05:20)): firme. Mesma observação.
 
 ### Santa Cruz (1 ocorrência)
 

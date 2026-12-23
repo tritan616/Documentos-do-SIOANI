@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 069
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 095: objeto circular laranja parado por 40 minutos em Pedra Branca, São Paulo, novembro de 1970'
@@ -110,6 +110,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: o catálogo termina em 1969
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

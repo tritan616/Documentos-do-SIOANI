@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '002'
 tipo_documento: boletim
 titulo: Boletins SIOANI nº 1 e nº 2 (cópia combinada, 1969)
@@ -39,6 +39,7 @@ palavras_chave:
 - diferenças entre cópias
 materias: []
 ocorrencias: []
+depoimentos: []
 organizacoes:
 - sigla: SIOANI
   nome: Sistema de Investigação de Objetos Aéreos Não-Identificados

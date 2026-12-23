@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '022'
 tipo_documento: caso
 titulo: 'Relatório ONI nº 015: objeto luminoso pairando na Praça da Cadeia, Tatuí, 10/10/1968, que paralisou um guarda noturno'
@@ -96,6 +96,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: nenhuma das duas fala de Tatuí
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

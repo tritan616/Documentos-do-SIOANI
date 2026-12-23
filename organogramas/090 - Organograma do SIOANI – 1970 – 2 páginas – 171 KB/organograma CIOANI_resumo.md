@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 090
 tipo_documento: organograma
 titulo: Organograma da CIOANI (esquema administrativo e cadeia territorial)
@@ -37,6 +37,7 @@ palavras_chave:
 - estrutura do SIOANI
 materias: []
 ocorrencias: []
+depoimentos: []
 organizacoes:
 - sigla: CIOANI
   nome: Central de Investigação de Objetos Aéreos Não Identificados (expansão do Boletim nº 1; o organograma só traz a sigla)

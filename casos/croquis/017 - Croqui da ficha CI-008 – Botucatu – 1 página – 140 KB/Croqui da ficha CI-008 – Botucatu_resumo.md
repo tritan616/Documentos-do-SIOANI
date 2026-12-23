@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '017'
 tipo_documento: caso
 titulo: Croqui da ficha CI-008 do Boletim nº 2 – Botucatu (SP), 1968
@@ -66,6 +66,7 @@ ocorrencias:
     grau: provavel
     nota: Botucatu, 01/07/1968, 12,45p, estudante, secundário, possui TV
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

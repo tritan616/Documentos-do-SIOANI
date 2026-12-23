@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '027'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 021: bola vermelha vista de uma canoa no Rio Tietê, Sabino/Lins, 1968, com observação psiquiátrica'

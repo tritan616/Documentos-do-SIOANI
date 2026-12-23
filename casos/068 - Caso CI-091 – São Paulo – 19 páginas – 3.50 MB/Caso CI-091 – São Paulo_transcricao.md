@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 068
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 091: luz alaranjada que subia e descia, vista de um avião perto do Aeroporto de Congonhas, São Paulo, 19/08/1970'

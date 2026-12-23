@@ -1,6 +1,6 @@
 # Padrão de transcrição e resumo — Acervo SIOANI
 
-Versão do padrão: **2.1** (2026-12-22). Todos os arquivos seguem exatamente este esquema, porque serão carregados em um banco de dados e alimentarão um mapa interativo. A fonte de verdade do esquema é [ferramentas/padrao_sioani.py](ferramentas/padrao_sioani.py), e o validador é [ferramentas/validar_padrao.py](ferramentas/validar_padrao.py).
+Versão do padrão: **2.2** (2026-12-23; a 2.2 acrescentou `relacoes` nas matérias e a lista `depoimentos` nas gravações). Todos os arquivos seguem exatamente este esquema, porque serão carregados em um banco de dados e alimentarão um mapa interativo. A fonte de verdade do esquema é [ferramentas/padrao_sioani.py](ferramentas/padrao_sioani.py), e o validador é [ferramentas/validar_padrao.py](ferramentas/validar_padrao.py).
 
 Para conferir pastas: `python -I ferramentas/validar_padrao.py` (na raiz do acervo). Uma pasta só está pronta quando o validador diz `OK`.
 
@@ -25,7 +25,7 @@ As chaves abaixo são **sempre as mesmas, na mesma ordem, e todas obrigatórias*
 
 | Chave | Tipo | Valores |
 |---|---|---|
-| `padrao_versao` | texto | `"2.1"` |
+| `padrao_versao` | texto | `"2.2"` |
 | `id` | texto | número da pasta, ex.: `"005"` |
 | `tipo_documento` | texto | `boletim`, `caso`, `carta`, `oficio`, `credencial`, `ficha_formulario`, `organograma`, `relacao_informantes`, `catalogo_reportagens`, `gravacao`, `identidade_visual` |
 | `titulo` | texto | |
@@ -56,8 +56,9 @@ As chaves abaixo são **sempre as mesmas, na mesma ordem, e todas obrigatórias*
 |---|---|
 | `resumo_data` | texto `AAAA-MM-DD` |
 | `palavras_chave` | lista de textos |
-| `materias` | lista de matérias (uma por reportagem, carta, nota etc.); **vazia `[]`** nos documentos que não são coleção de matérias. Cada item tem sempre estas chaves, nesta ordem: `id` (`M-001`...), `paginas` (lista), `tipo`, `relata_avistamento` (`sim` = relato de testemunha/avistamento; `citado` = cita casos de terceiros, antigos ou do exterior, ou sintetiza; `explicacao` = explica como balão, fraude ou boato; `nao` = crônica de ficção, nota, carta de opinião ou outro assunto), `jornal`, `data` (`AAAA-MM-DD` ou `null`), `data_obs` (como a data foi lida: carimbo, manuscrita, leitura provável...), `titulo`, `jornalista`, `local`, `uf`, `seres_tripulantes`, `pessoas` (lista de `{nome, papel, cargo}`), `episodios` (lista), `resumo`, `paginas_repetidas` (lista), `transcricao` (`completa` ou `parcial`) |
+| `materias` | lista de matérias (uma por reportagem, carta, nota etc.); **vazia `[]`** nos documentos que não são coleção de matérias. Cada item tem sempre estas chaves, nesta ordem: `id` (`M-001`...), `paginas` (lista), `tipo`, `relata_avistamento` (`sim` = relato de testemunha/avistamento; `citado` = cita casos de terceiros, antigos ou do exterior, ou sintetiza; `explicacao` = explica como balão, fraude ou boato; `nao` = crônica de ficção, nota, carta de opinião ou outro assunto), `jornal`, `data` (`AAAA-MM-DD` ou `null`), `data_obs` (como a data foi lida: carimbo, manuscrita, leitura provável...), `titulo`, `jornalista`, `local`, `uf`, `seres_tripulantes`, `pessoas` (lista de `{nome, papel, cargo}`), `episodios` (lista), `resumo`, `paginas_repetidas` (lista), `relacoes` (lista de `{tipo, documento, ref, grau, nota}`, como nas ocorrências; **vazia `[]`** quando não se achou ligação com caso, ficha ou depoimento do acervo), `transcricao` (`completa` ou `parcial`) |
 | `ocorrencias` | lista de ocorrências (uma por caso ou ficha de ocorrência); **vazia `[]`** nos demais documentos. Cada item tem sempre estas chaves, nesta ordem: `id` (`O-001`...), `paginas` (lista), `numero_romano`, `codigo_ci` (`CI-nnn`), `municipio`, `uf`, `local`, `data` (`AAAA`, `AAAA-MM` ou `AAAA-MM-DD`), `data_obs`, `hora` (24 h), `observadores` (lista de `{nome, profissao, escolaridade, possui_tv}`; `possui_tv` é `sim`, `nao` ou nulo), `tipo_local`, `presenca_imediacoes` (lista), `sintese`, `desenho`, `tripulantes` (`sim`, `nao` ou `nao_informado`), `paginas_repetidas`, `relacoes` (lista de `{tipo, documento, ref, grau, nota}`) e `transcricao` (`completa` ou `parcial`) |
+| `depoimentos` | lista de depoimentos (um por depoente ou trecho de uma gravação); **vazia `[]`** nos documentos que não são do tipo `gravacao`. Cada item tem sempre estas chaves, nesta ordem: `id` (`D-001`...), `trecho` (início e fim no áudio, `HH:MM:SS a HH:MM:SS`), `depoentes` (lista de nomes), `municipio`, `uf`, `local`, `data` (`AAAA`, `AAAA-MM` ou `AAAA-MM-DD`), `data_obs` (obrigatório se a data não tem dia), `hora`, `sintese`, `relacoes` (lista de `{tipo, documento, ref, grau, nota}`) e `transcricao` (`completa` ou `parcial`) |
 | `organizacoes` | lista de `{sigla, nome, paginas}` |
 | `pessoas` | lista de `{nome, cargo, local, paginas}` |
 | `locais_mencionados` | lista de `{nome, uf, pais, papel, paginas, lat, lon}` |
@@ -97,6 +98,8 @@ O resumo só afirma o que está no documento. O que é inferência vem marcado c
 ## 5. Documentos com várias matérias (coleções de recortes)
 
 Para `catalogo_reportagens` o campo `materias` é obrigatório. Continuações e cópias do mesmo recorte ficam na **mesma** matéria (`paginas` lista todas; `paginas_repetidas` diz quais são cópias). A mesma notícia em outro jornal é outra matéria; o episódio (`EP-nn`, em `episodios`) liga as duas. O `_transcricao.md` identifica cada página com o número da matéria. **Nesses documentos as listas `organizacoes`, `pessoas` e `locais_mencionados` ficam vazias e as seções 4, 5 e 6 só apontam para a seção 3**: pessoas (`nome`, `papel`, `cargo`), local e casos de cada reportagem ficam dentro da própria matéria, e a seção 3 é dividida por jornal.
+
+**Ligações entre casos, reportagens e áudios.** Reportagens e depoimentos de áudio **não viram casos** (não se criam pastas nem ocorrências para êles): cada matéria do catálogo já é o registro do fato que noticia (com data, local, UF e episódio `EP-nn`), e cada depoimento de uma gravação é um item da lista `depoimentos`. As ligações ficam nos dois lados: a ocorrência do caso aponta a matéria (`M-nnn`) ou o depoimento (`D-nnn`) em `relacoes`, e a matéria ou o depoimento aponta o caso (`casos/NNN`, `O-nnn`). Um fato visto em vários documentos é montado no banco juntando os itens ligados, sem contar duas vêzes. A seção 3 do resumo traz, em cada bloco `#### M-nnn` ou `#### D-nnn`, a linha **Relações**.
 
 ## 6. Documentos com ocorrências (casos)
 

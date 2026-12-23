@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '073'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 099: objeto luminoso circulando sôbre um acampamento, fotografado e filmado por um capitão da PMMG, Lagoa do Chicão, Matozinhos, 1969'

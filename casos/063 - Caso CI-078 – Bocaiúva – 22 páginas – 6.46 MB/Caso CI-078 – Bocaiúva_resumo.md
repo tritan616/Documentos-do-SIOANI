@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '063'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 078: luz vermelha com janelas que seguiu um carro perto de Bocaiúva, 23/06/1969, com cartas do Delegado e da representante da CICOANI'
@@ -115,6 +115,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as transcrições não citam Bocaiúva
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

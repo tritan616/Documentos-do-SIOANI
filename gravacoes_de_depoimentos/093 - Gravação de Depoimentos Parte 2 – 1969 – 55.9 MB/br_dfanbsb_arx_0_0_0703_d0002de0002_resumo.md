@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 093
 tipo_documento: gravacao
 titulo: Gravação de depoimentos, parte 2 (continuação do caso de Bauru; só 5 minutos audíveis)
@@ -37,6 +37,36 @@ palavras_chave:
 - '1969'
 materias: []
 ocorrencias: []
+depoimentos:
+- id: D-001
+  trecho: 00:00:09 a 00:05:20
+  depoentes:
+  - Argeu Argondizo
+  - Joaquim de Oliveira
+  municipio: Botucatu
+  uf: SP
+  local: em voo entre Bauru e Piracicaba (a ficha CI-042 dá Botucatu, que prevalece)
+  data: '1969-05-13'
+  data_obs: null
+  hora: '18:30'
+  sintese: 'Continuação do depoimento do comandante: o objeto a uns 30 graus acima do horizonte, visto por 1 a 2 segundos pelas pessoas que o viram; conversa posterior com o responsável da FAB em Bauru. Só 5 min 20 s da fita são audíveis.'
+  relacoes:
+  - tipo: gravacao
+    documento: gravacoes_de_depoimentos/092 (Gravação de depoimentos, parte 1)
+    ref: D-007
+    grau: firme
+    nota: início do mesmo depoimento
+  - tipo: ficha
+    documento: casos/003 (Fichas CI-022 a CI-067 de 1969)
+    ref: O-021 (CI-042)
+    grau: firme
+    nota: mesma observação da ficha CI-042
+  - tipo: boletim
+    documento: Boletim SIOANI nº 2 (boletins/006)
+    ref: ficha CI-042, p. 32
+    grau: firme
+    nota: Botucatu (SP), 13-5-69, 18,30p
+  transcricao: parcial
 organizacoes:
 - sigla: FAB
   nome: Força Aérea Brasileira, responsável do posto no aeroporto de Bauru citado pelo comandante
@@ -149,6 +179,19 @@ Só os primeiros **5 min 20 s** da fita têm fala. É a **continuação** do dep
 - De volta a Bauru, dias depois, o comandante conversou com o responsável da **FAB** no aeroporto, que **conferiu o livro de aeronaves** do dia: um avião da **VASP, modelo "Samurai"** (palavra entendida pelo programa), que decolaria logo depois do dele, também teria visto "à distância um fenômeno parecido". Tentaram alertar esse avião sem resultado.
 - Cita o **administrador do aeroporto, Joaquim de Oliveira** (o Joaquim Henrique de Oliveira da parte 1), e conclui, olhando o mapa, que o fenômeno ocorreu a leste de Bauru, **entre Botucatu e Piracicaba**, na região de **Alambari**, município entre **Botucatu e Tietê**.
 - A fala termina aqui, às 00:05:20.
+
+### Depoimentos (um registro por depoimento, para o banco e o mapa)
+
+#### D-001 · 00:00:09 a 00:05:20 · 1969-05-13
+
+- **Depoentes:** Argeu Argondizo; Joaquim de Oliveira
+- **Local:** Botucatu (SP), em voo entre Bauru e Piracicaba (a ficha CI-042 dá Botucatu, que prevalece)
+- **Data:** 1969-05-13 · **Hora:** 18:30
+- **Síntese:** Continuação do depoimento do comandante: o objeto a uns 30 graus acima do horizonte, visto por 1 a 2 segundos pelas pessoas que o viram; conversa posterior com o responsável da FAB em Bauru. Só 5 min 20 s da fita são audíveis.
+- **Relações:**
+  - gravacoes_de_depoimentos/092 (Gravação de depoimentos, parte 1) (D-007): firme. Início do mesmo depoimento.
+  - casos/003 (Fichas CI-022 a CI-067 de 1969) (O-021 (CI-042)): firme. Mesma observação da ficha CI-042.
+  - Boletim SIOANI nº 2 (boletins/006) (ficha CI-042, p. 32): firme. Botucatu (SP), 13-5-69, 18,30p.
 
 ## 4. Organizações, siglas e cargos
 

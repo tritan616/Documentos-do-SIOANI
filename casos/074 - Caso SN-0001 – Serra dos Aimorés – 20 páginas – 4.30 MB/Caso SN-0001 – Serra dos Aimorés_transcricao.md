@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '074'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 001/69 (Serra dos Aimorés, MG): objeto luminoso de três cores sôbre o cemitério, 07/05/1969, enviado pelo delegado municipal'

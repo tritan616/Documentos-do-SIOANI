@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '062'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 073 (Petrolina, PE): objeto em formato de peixe e objeto oval prateado vistos de manhã, dezembro de 1968, com ofício do Delegado de Polícia'
@@ -115,6 +115,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as transcrições não citam Petrolina
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

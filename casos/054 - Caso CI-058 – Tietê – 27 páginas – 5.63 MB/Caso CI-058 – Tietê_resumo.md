@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '054'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 058: luz pisca-pisca vermelha e azul vista cinco vêzes por um avicultor, Tietê, junho de 1969, com recortes e fotografias'
@@ -139,6 +139,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as transcrições não citam Tietê, Cerquilho nem Salvador Evangelista
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

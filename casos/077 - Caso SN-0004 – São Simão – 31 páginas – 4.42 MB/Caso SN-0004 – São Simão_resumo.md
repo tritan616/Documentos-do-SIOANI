@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '077'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI (Via Anhanguera, São Simão, SP): disco laranja diante de uma Kombi, 05/10/1968, com observação psiquiátrica'
@@ -115,6 +115,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as transcrições não citam este observador nem a Via Anhanguera nesta data
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

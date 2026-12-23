@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '017'
 tipo_documento: caso
 titulo: Croqui da ficha CI-008 do Boletim nº 2 – Botucatu (SP), 1968

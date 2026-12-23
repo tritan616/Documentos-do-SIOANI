@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 086
 tipo_documento: ficha_formulario
 titulo: Ficha de codificação para preenchimento da Mod. F 01 (CIOANI)
@@ -33,6 +33,7 @@ palavras_chave:
 - grau de credibilidade
 materias: []
 ocorrencias: []
+depoimentos: []
 organizacoes:
 - sigla: CIOANI
   nome: Central de Investigação de Objetos Aéreos Não Identificados (título das duas fichas)

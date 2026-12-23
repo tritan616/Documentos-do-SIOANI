@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '004'
 tipo_documento: caso
 titulo: 'Objeto não identificado em Agudos e Bauru (SP), 21/08/1970: informações e relatório policial'
@@ -104,6 +104,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: nenhuma matéria cita Agudos, a Rodovia Marechal Rondon ou estudantes; os recortes são de 1969 e este fato é de agosto de 1970
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

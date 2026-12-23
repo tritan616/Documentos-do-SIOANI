@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '036'
 tipo_documento: caso
 titulo: Croqui da ficha CI-035 do Boletim nº 2 – Pirassununga (SP), 1968

@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '065'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 084: luz lilás que subiu em zigue-zague sobre Santo André, março de 1969, com recorte do jornal UH-São Paulo'

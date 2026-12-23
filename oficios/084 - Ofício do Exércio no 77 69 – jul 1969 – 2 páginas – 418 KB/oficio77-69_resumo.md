@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 084
 tipo_documento: oficio
 titulo: Ofícios do Exército sobre relatório de objeto aéreo em Ituverava (SP)
@@ -42,6 +42,7 @@ palavras_chave:
 - '1969'
 materias: []
 ocorrencias: []
+depoimentos: []
 organizacoes:
 - sigla: null
   nome: Ministério do Exército

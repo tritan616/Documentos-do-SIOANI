@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '066'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 088: objeto arredondado com holofote visto por um guarda-noturno e dois soldados, Caconde, 20/03/1970'

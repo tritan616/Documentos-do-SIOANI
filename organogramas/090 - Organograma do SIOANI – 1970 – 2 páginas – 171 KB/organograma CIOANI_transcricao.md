@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 090
 tipo_documento: organograma
 titulo: Organograma da CIOANI (esquema administrativo e cadeia territorial)

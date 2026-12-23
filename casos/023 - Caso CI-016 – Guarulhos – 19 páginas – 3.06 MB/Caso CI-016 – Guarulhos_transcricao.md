@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '023'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 016: bola de luz alaranjada sobre um prato de alumínio vista em Vila Fátima, Guarulhos, 19/11/1968'

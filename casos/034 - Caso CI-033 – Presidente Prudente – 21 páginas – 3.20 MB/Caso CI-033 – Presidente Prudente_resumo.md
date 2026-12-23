@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '034'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 033: esfera luminosa branca e alaranjada vista de dia por um motorista de táxi em Presidente Prudente, 13/03/1969, com recortes de jornal'
@@ -122,6 +122,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as transcrições das duas não citam Presidente Prudente nem Freire
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 082
 tipo_documento: caso
 titulo: 'Relatórios de Luís Carlos Nogueira (Guaratinguetá, SP): disco-voador sôbre o Morro do Passarinho (cêrca de 1954) e plataforma luminosa sôbre o morro (1960), com desenhos e fotografia'
@@ -147,6 +147,7 @@ ocorrencias:
     grau: possivel
     nota: mesmo autor e mesmos colegas (Mário e Francisco/Chiquinho), mesmo morro e Via Dutra; as horas (21h e 22h) e as descrições diferem, e o autor dá datas distintas (1954 e 1960)
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

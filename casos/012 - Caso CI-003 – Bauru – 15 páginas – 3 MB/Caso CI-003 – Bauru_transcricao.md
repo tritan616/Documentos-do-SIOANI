@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '012'
 tipo_documento: caso
 titulo: 'Relatório ONI nº 003: observação sobre a fábrica de cerveja Antártica, Bauru, 1968'

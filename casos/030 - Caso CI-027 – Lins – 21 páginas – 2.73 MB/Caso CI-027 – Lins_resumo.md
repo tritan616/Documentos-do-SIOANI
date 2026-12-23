@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '030'
 tipo_documento: caso
 titulo: 'Relatório sôbre ONI nº 027: objeto ovóide alaranjado com 4 faróis sobre um pomar em Lins, 31/01/1969'
@@ -116,6 +116,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: nenhuma das duas fala de Lins
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

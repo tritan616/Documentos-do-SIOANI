@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '067'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 090: luz do tamanho de uma bola de futebol vista duas noites em Votorantim, Ibiúna, agosto de 1970'
@@ -120,6 +120,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as gravações tratam de Ibiúna em 1969; não citam Salvador Lucanieri nem Votorantim
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

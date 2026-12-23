@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '045'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 047: luz alaranjada subindo de uma montanha, vista por duas senhoras na Ponte dos Suspiros, Nova Friburgo, 19/02/1969'
@@ -129,6 +129,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as transcrições das duas não citam Nova Friburgo nem Calili
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []

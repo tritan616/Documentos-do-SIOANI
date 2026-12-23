@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '053'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 057: bola de fogo vista do quintal por um cirurgião-dentista, Olímpia, 13/06/1969, com depoimento do informante'

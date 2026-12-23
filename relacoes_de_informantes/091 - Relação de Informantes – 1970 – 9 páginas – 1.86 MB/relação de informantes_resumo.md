@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 091
 tipo_documento: relacao_informantes
 titulo: Relação de PIOANI e IOANI, com fichas
@@ -38,6 +38,7 @@ palavras_chave:
 - CIOANI
 materias: []
 ocorrencias: []
+depoimentos: []
 organizacoes:
 - sigla: CIOANI
   nome: Central de Investigação de Objetos Aéreos Não Identificados (nome na capa)

@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 083
 tipo_documento: caso
 titulo: Croqui provável da ficha CI-061 do Boletim nº 2 – Belo Horizonte (MG), 1969

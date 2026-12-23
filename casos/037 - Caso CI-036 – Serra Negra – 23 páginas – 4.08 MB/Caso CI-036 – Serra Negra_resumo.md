@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: '037'
 tipo_documento: caso
 titulo: 'Relatório sôbre OANI nº 036: objeto azul em forma de pêra, com antenas luminosas e queda de luz no Parque Turístico de Serra Negra, 12/10/1968'
@@ -124,6 +124,7 @@ ocorrencias:
     grau: sem_correspondencia
     nota: as transcrições das duas não citam Serra Negra; a carta da p. 1 fala de uma gravação feita em fita pela rádio local, de 1968, que não está no acervo
   transcricao: completa
+depoimentos: []
 organizacoes: []
 pessoas: []
 locais_mencionados: []
@@ -301,6 +302,7 @@ Ver as ocorrências na seção 3: cada uma traz o local, a data, os observadores
 
 - **Data e hora:** sábado, 12/10/1968, 20h, em todas as fontes. O jornal, de 20/10/1968, diz "à noite de sábado passado".
 - **Preenchimento:** a folha de rosto traz 02/05/1969; a carta de remessa traz 23/05/1969 e cita o ofício nº 003 da CIOANI de 2/5/69; a descrição histórica (p. 20) diz que o relatório só agora é encaminhado porque o relator recebeu as folhas impressas há pouco.
+- **Intervalo:** o formulário diz "5 meses" (p. 5) entre a observação e a declaração; de 12/10/1968 (data do Boletim e do relatório) até o preenchimento (02/05/1969) são quase 7 meses, e 5 meses levariam a dezembro de 1968. Valeu a data do Boletim (12-10-68); a diferença fica anotada.
 - **Nome:** "José Augusto de Lima Gonçalves" (formulário), "José Augusto Gonçalves" (carta, jornal e assinatura).
 - **Escolaridade:** o formulário marca, no campo de curso superior incompleto, "Sim. 4º ano comercial", com escolas de comércio em Portugal; o Boletim nº 2 diz secundário incompleto.
 - **Distância e altura:** "15 a 17 m de altura - 50 m de distância" (p. 8); o item 13 da p. 9 traz a janela; o objeto depois pousou a uns 400 m.

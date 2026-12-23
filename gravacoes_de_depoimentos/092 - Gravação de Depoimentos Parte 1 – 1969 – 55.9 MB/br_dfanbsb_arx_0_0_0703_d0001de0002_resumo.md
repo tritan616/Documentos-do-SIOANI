@@ -1,5 +1,5 @@
 ---
-padrao_versao: '2.1'
+padrao_versao: '2.2'
 id: 092
 tipo_documento: gravacao
 titulo: Gravação de depoimentos, parte 1 (Ibiúna, Aracariguama, Osasco e Bauru)
@@ -39,6 +39,194 @@ palavras_chave:
 - '1969'
 materias: []
 ocorrencias: []
+depoimentos:
+- id: D-001
+  trecho: 00:00:06 a 00:17:28
+  depoentes:
+  - Renato de Almeida
+  - doutor Edgar (Edgard de Campos Rosa, advogado)
+  municipio: Ibiúna
+  uf: SP
+  local: propriedade rural em Ibiúna (sede, casa da criação, piquete)
+  data: 1969-03
+  data_obs: aparições de 8 a 16/03/1969 (16/03, domingo, cerca de 21 h, com 8 pessoas) e até 21/04/1969; a gravação é de 22/04/1969; o dia exato da primeira aparição não é dito
+  hora: '21:00'
+  sintese: Luzes vermelhas, quase sempre duas juntas, vistas de 8 a 16/03/1969 e até 21/04/1969 numa propriedade rural de Ibiúna; em 16/03, cerca de 21 h, oito pessoas, entre elas Sebastião Junqueira Vilela, viram duas luzes alaranjado-avermelhadas percorrerem um trecho em 8 minutos; em 21/04 apareceram unidas, "do tamanho de uma lua cheia", a uns 300 m.
+  relacoes:
+  - tipo: caso
+    documento: casos/039 (Caso CI-038, Ibiúna)
+    ref: O-001 (CI-038)
+    grau: firme
+    nota: Sebastião Junqueira Vilela, testemunha de 16/03/1969 citada na fita, é o observador da ficha CI-038 (duas bolas vermelho-alaranjadas, Ibiúna)
+  - tipo: ficha
+    documento: casos/003 (Fichas CI-022 a CI-067 de 1969)
+    ref: O-015 (CI-038)
+    grau: firme
+    nota: mesma ficha CI-038, no compilado
+  - tipo: caso
+    documento: casos/003 (Fichas CI-022 a CI-067 de 1969)
+    ref: O-017
+    grau: firme
+    nota: o "doutor Edgar, advogado em Ibiúna" (00:05:19) é Edgard de Campos Rosa, autor da carta de 23/05/1969 e PIOANI 002
+  - tipo: caso
+    documento: casos/003 (Fichas CI-022 a CI-067 de 1969)
+    ref: O-016 a O-018
+    grau: possivel
+    nota: mesma região e período (recorte, Fazenda Bonanza, rodovia); a fita é anterior aos fatos de 26/04 e 17/05/1969
+  - tipo: reportagem
+    documento: catalogos_de_reportagens/085 (NSISA_BR)
+    ref: M-030, M-055 e M-014
+    grau: possivel
+    nota: mesma cidade e período, luzes vermelhas; não confirmado que seja o mesmo episódio
+  transcricao: completa
+- id: D-002
+  trecho: 00:17:28 a 00:21:30
+  depoentes:
+  - José Raul Calfar (nome incerto)
+  municipio: Araçariguama
+  uf: SP
+  local: margem direita do rio Tietê, em Aracariguama, numa pescaria com um padre
+  data: '1967-04-30'
+  data_obs: madrugada de 30/04 para 01/05/1967, por volta das 2 h
+  hora: 02:00
+  sintese: Foco de luz verde visto sôbre o rio Tietê, em Aracariguama, na madrugada de 30/04 para 01/05/1967, por volta das 2 h, com neblina, pelo depoente e por um padre, durante uma pescaria.
+  relacoes:
+  - tipo: caso
+    documento: casos/ (todas as pastas)
+    ref: —
+    grau: sem_correspondencia
+    nota: nenhuma ficha, caso ou boletim cita Aracariguama ou o depoente
+  - tipo: reportagem
+    documento: catalogos_de_reportagens/085 (NSISA_BR)
+    ref: M-055
+    grau: sem_correspondencia
+    nota: a matéria só cita São Roque, cidade vizinha, no caso de Ibiúna
+  transcricao: completa
+- id: D-003
+  trecho: 00:21:30 a 00:26:55
+  depoentes:
+  - José Raul Calfar (relato de terceiros, por ouvir dizer)
+  municipio: Araçariguama
+  uf: SP
+  local: perto da vila de Aracariguama, na volta de uma pescaria; a pessoa foi levada a um hospital em Santana de Parnaíba
+  data: '1951'
+  data_obs: a fita diz "15 a 18 anos atrás" (num carnaval), o que dá entre cerca de 1951 e 1954; registrado o primeiro ano; o ano exato não é dito
+  hora: null
+  sintese: 'Por ouvir dizer: um morador de Aracariguama, voltando de pescaria num carnaval, viu uma luz parada a uns 20 m e recebeu um facho de luz "como um banho de água quente"; chegou à vila com a pele se soltando e foi levado a um hospital em Santana de Parnaíba.'
+  relacoes:
+  - tipo: caso
+    documento: casos/ (todas as pastas)
+    ref: —
+    grau: sem_correspondencia
+    nota: nenhuma ficha, caso ou boletim cita êste fato
+  transcricao: completa
+- id: D-004
+  trecho: 00:26:55 a 00:38:36
+  depoentes:
+  - Nelson Remércio (nome incerto; Nelson Remédi nos jornais)
+  municipio: Osasco
+  uf: SP
+  local: visto da casa do depoente, em Osasco, na direção oeste
+  data: 1969-03
+  data_obs: a fita diz "final de março" de 1969 (e avistamentos de 2 a 3 anos antes); o dia não é dito
+  hora: null
+  sintese: Um objeto, sempre a oeste, que se deslocava para o norte e para o sul e parava bruscamente, mudando de brilho e de côr (laranja, violeta, avermelhado), sem piscar; o depoente tentou fotografá-lo, sem sucesso. A fita anuncia uma segunda ocorrência em Osasco, fora desta gravação.
+  relacoes:
+  - tipo: reportagem
+    documento: catalogos_de_reportagens/085 (NSISA_BR)
+    ref: M-018 e M-021
+    grau: provavel
+    nota: o comerciante Nelson Remedi/Remédi, de Osasco, fotografou um objeto muito brilhante e veloz; mesmo nome (a menos da grafia), mesma cidade e mesma descrição; o jornal fala de fotos obtidas
+  - tipo: reportagem
+    documento: catalogos_de_reportagens/085 (NSISA_BR)
+    ref: M-031 e M-060
+    grau: possivel
+    nota: bola luminosa no Jardim São Vítor, ~05/05/1969; pode ser a segunda ocorrência anunciada na fita
+  - tipo: caso
+    documento: casos/061 (Caso CI-072, Osasco)
+    ref: O-001 (CI-072)
+    grau: sem_correspondencia
+    nota: o caso CI-072 de Osasco é de 26/07/1969, depois da gravação
+  transcricao: completa
+- id: D-005
+  trecho: 00:38:36 a 00:49:35
+  depoentes:
+  - Joaquim Henrique de Oliveira (encarregado do aeroporto de Bauru)
+  municipio: Bauru
+  uf: SP
+  local: aeroporto de Bauru
+  data: '1969-05-13'
+  data_obs: null
+  hora: '18:30'
+  sintese: Ao despachar um avião da VASP, viu uma tocha de luz muito forte, laranja-avermelhada, descendo em curva atrás de um morro, soltando "pingos" de luz; a declaração escrita do caso é de 22/05/1969.
+  relacoes:
+  - tipo: ficha
+    documento: casos/003 (Fichas CI-022 a CI-067 de 1969)
+    ref: O-021 (CI-042)
+    grau: provavel
+    nota: mesmo fenômeno de 13/05/1969, 18h30, visto em voo pelo comandante da ficha CI-042; outro observador
+  - tipo: boletim
+    documento: Boletim SIOANI nº 2 (boletins/006)
+    ref: fichas de Bauru CI-001 a 004, 007 e 065
+    grau: sem_correspondencia
+    nota: nenhuma ficha de Bauru tem a data 13/05/1969
+  - tipo: reportagem
+    documento: catalogos_de_reportagens/085 (NSISA_BR)
+    ref: M-063
+    grau: sem_correspondencia
+    nota: a matéria trata de outro objeto, na madrugada de 21/05/1969
+  transcricao: completa
+- id: D-006
+  trecho: 00:49:35 a 00:56:53
+  depoentes:
+  - Leonardo (sobrenome não identificado)
+  municipio: Bauru
+  uf: SP
+  local: estacionamento do aeroporto de Bauru
+  data: '1969-05-13'
+  data_obs: null
+  hora: '18:30'
+  sintese: Viu um fenômeno luminoso em alta velocidade, com esteira prateada, e depois uma bola vermelho-alaranjada que se precipitou para o solo, parecida com estrêla cadente, mas mais baixa.
+  relacoes:
+  - tipo: ficha
+    documento: casos/003 (Fichas CI-022 a CI-067 de 1969)
+    ref: O-021 (CI-042)
+    grau: provavel
+    nota: mesmo fenômeno de 13/05/1969, 18h30; outro observador
+  - tipo: reportagem
+    documento: catalogos_de_reportagens/085 (NSISA_BR)
+    ref: M-063
+    grau: sem_correspondencia
+    nota: a matéria trata de outro objeto, na madrugada de 21/05/1969
+  transcricao: completa
+- id: D-007
+  trecho: 00:56:53 a 01:00:36
+  depoentes:
+  - Argeu Argondizo (comandante de aeronave da Centrais Elétricas de São Paulo)
+  municipio: Botucatu
+  uf: SP
+  local: em voo entre Bauru e Piracicaba, a 7.000 pés (a ficha CI-042 dá Botucatu, que prevalece)
+  data: '1969-05-13'
+  data_obs: null
+  hora: '18:30'
+  sintese: Em voo, viu duas "caudas" de fogo e uma bola verde metálica na frente; apagadas as caudas, a bola desceu em direção ao solo. O depoimento continua na fita 093 (D-001).
+  relacoes:
+  - tipo: ficha
+    documento: casos/003 (Fichas CI-022 a CI-067 de 1969)
+    ref: O-021 (CI-042)
+    grau: firme
+    nota: mesma data, hora, côres e seqüência da ficha CI-042 (piloto civil, vista aérea)
+  - tipo: boletim
+    documento: Boletim SIOANI nº 2 (boletins/006)
+    ref: ficha CI-042, p. 32
+    grau: firme
+    nota: Botucatu (SP), 13-5-69, 18,30p, "duas caudas flamejantes com um globo central esverdeado"
+  - tipo: gravacao
+    documento: gravacoes_de_depoimentos/093 (Gravação de depoimentos, parte 2)
+    ref: D-001
+    grau: firme
+    nota: continuação do mesmo depoimento
+  transcricao: parcial
 organizacoes:
 - sigla: VASP
   nome: Empresa aérea cujo avião era despachado em Bauru (a sigla foi entendida pelo programa como "Varspe")
@@ -237,6 +425,83 @@ Apresentação: caso observado em **Bauru**, no aeroporto, com declaração escr
 - **Leonardo (sobrenome não identificado):** do estacionamento viu um fenômeno luminoso **em alta velocidade com esteira prateada**, depois uma **bola vermelho-alaranjada** que se precipitou ao solo, "parecida com estrela cadente" mas mais baixa e com esteira de fogos de artifício. Comparou com a luz de balizamento a 100 metros e estimou 40 km. Pretendem ir a **Agudos** e pedir, por rádio, que fazendeiros avisem de "queimada" ou "bolha luminosa" caída, para isolar a área e coletar material.
 - **Argeu Argondizo (nome conforme a ficha CI-042; a fita foi entendida como "Argeu Argondizo"), comandante de aeronave** da Centrais Elétricas de São Paulo: em voo entre **Bauru e Piracicaba**, a 7.000 pés, por volta de **18h30 de 13/05/1969**, viu **duas "caudas" de fogo** e uma **bola verde metálica** na frente, que desceu na vertical a "velocidade espantosa" e depois ficou como uma bola vermelha; os passageiros também viram parte da cauda.
 
+### Depoimentos (um registro por depoimento, para o banco e o mapa)
+
+#### D-001 · 00:00:06 a 00:17:28 · 1969-03
+
+- **Depoentes:** Renato de Almeida; doutor Edgar (Edgard de Campos Rosa, advogado)
+- **Local:** Ibiúna (SP), propriedade rural em Ibiúna (sede, casa da criação, piquete)
+- **Data:** 1969-03 (aparições de 8 a 16/03/1969 (16/03, domingo, cerca de 21 h, com 8 pessoas) e até 21/04/1969; a gravação é de 22/04/1969; o dia exato da primeira aparição não é dito) · **Hora:** 21:00
+- **Síntese:** Luzes vermelhas, quase sempre duas juntas, vistas de 8 a 16/03/1969 e até 21/04/1969 numa propriedade rural de Ibiúna; em 16/03, cerca de 21 h, oito pessoas, entre elas Sebastião Junqueira Vilela, viram duas luzes alaranjado-avermelhadas percorrerem um trecho em 8 minutos; em 21/04 apareceram unidas, "do tamanho de uma lua cheia", a uns 300 m.
+- **Relações:**
+  - casos/039 (Caso CI-038, Ibiúna) (O-001 (CI-038)): firme. Sebastião Junqueira Vilela, testemunha de 16/03/1969 citada na fita, é o observador da ficha CI-038 (duas bolas vermelho-alaranjadas, Ibiúna).
+  - casos/003 (Fichas CI-022 a CI-067 de 1969) (O-015 (CI-038)): firme. Mesma ficha CI-038, no compilado.
+  - casos/003 (Fichas CI-022 a CI-067 de 1969) (O-017): firme. O "doutor Edgar, advogado em Ibiúna" (00:05:19) é Edgard de Campos Rosa, autor da carta de 23/05/1969 e PIOANI 002.
+  - casos/003 (Fichas CI-022 a CI-067 de 1969) (O-016 a O-018): possível. Mesma região e período (recorte, Fazenda Bonanza, rodovia); a fita é anterior aos fatos de 26/04 e 17/05/1969.
+  - catalogos_de_reportagens/085 (NSISA_BR) (M-030, M-055 e M-014): possível. Mesma cidade e período, luzes vermelhas; não confirmado que seja o mesmo episódio.
+
+#### D-002 · 00:17:28 a 00:21:30 · 1967-04-30
+
+- **Depoentes:** José Raul Calfar (nome incerto)
+- **Local:** Araçariguama (SP), margem direita do rio Tietê, em Aracariguama, numa pescaria com um padre
+- **Data:** 1967-04-30 (madrugada de 30/04 para 01/05/1967, por volta das 2 h) · **Hora:** 02:00
+- **Síntese:** Foco de luz verde visto sôbre o rio Tietê, em Aracariguama, na madrugada de 30/04 para 01/05/1967, por volta das 2 h, com neblina, pelo depoente e por um padre, durante uma pescaria.
+- **Relações:**
+  - casos/ (todas as pastas) (—): sem correspondência. Nenhuma ficha, caso ou boletim cita Aracariguama ou o depoente.
+  - catalogos_de_reportagens/085 (NSISA_BR) (M-055): sem correspondência. A matéria só cita São Roque, cidade vizinha, no caso de Ibiúna.
+
+#### D-003 · 00:21:30 a 00:26:55 · 1951
+
+- **Depoentes:** José Raul Calfar (relato de terceiros, por ouvir dizer)
+- **Local:** Araçariguama (SP), perto da vila de Aracariguama, na volta de uma pescaria; a pessoa foi levada a um hospital em Santana de Parnaíba
+- **Data:** 1951 (a fita diz "15 a 18 anos atrás" (num carnaval), o que dá entre cerca de 1951 e 1954; registrado o primeiro ano; o ano exato não é dito) · **Hora:** não informada
+- **Síntese:** Por ouvir dizer: um morador de Aracariguama, voltando de pescaria num carnaval, viu uma luz parada a uns 20 m e recebeu um facho de luz "como um banho de água quente"; chegou à vila com a pele se soltando e foi levado a um hospital em Santana de Parnaíba.
+- **Relações:**
+  - casos/ (todas as pastas) (—): sem correspondência. Nenhuma ficha, caso ou boletim cita êste fato.
+
+#### D-004 · 00:26:55 a 00:38:36 · 1969-03
+
+- **Depoentes:** Nelson Remércio (nome incerto; Nelson Remédi nos jornais)
+- **Local:** Osasco (SP), visto da casa do depoente, em Osasco, na direção oeste
+- **Data:** 1969-03 (a fita diz "final de março" de 1969 (e avistamentos de 2 a 3 anos antes); o dia não é dito) · **Hora:** não informada
+- **Síntese:** Um objeto, sempre a oeste, que se deslocava para o norte e para o sul e parava bruscamente, mudando de brilho e de côr (laranja, violeta, avermelhado), sem piscar; o depoente tentou fotografá-lo, sem sucesso. A fita anuncia uma segunda ocorrência em Osasco, fora desta gravação.
+- **Relações:**
+  - catalogos_de_reportagens/085 (NSISA_BR) (M-018 e M-021): provável. O comerciante Nelson Remedi/Remédi, de Osasco, fotografou um objeto muito brilhante e veloz; mesmo nome (a menos da grafia), mesma cidade e mesma descrição; o jornal fala de fotos obtidas.
+  - catalogos_de_reportagens/085 (NSISA_BR) (M-031 e M-060): possível. Bola luminosa no Jardim São Vítor, ~05/05/1969; pode ser a segunda ocorrência anunciada na fita.
+  - casos/061 (Caso CI-072, Osasco) (O-001 (CI-072)): sem correspondência. O caso CI-072 de Osasco é de 26/07/1969, depois da gravação.
+
+#### D-005 · 00:38:36 a 00:49:35 · 1969-05-13
+
+- **Depoentes:** Joaquim Henrique de Oliveira (encarregado do aeroporto de Bauru)
+- **Local:** Bauru (SP), aeroporto de Bauru
+- **Data:** 1969-05-13 · **Hora:** 18:30
+- **Síntese:** Ao despachar um avião da VASP, viu uma tocha de luz muito forte, laranja-avermelhada, descendo em curva atrás de um morro, soltando "pingos" de luz; a declaração escrita do caso é de 22/05/1969.
+- **Relações:**
+  - casos/003 (Fichas CI-022 a CI-067 de 1969) (O-021 (CI-042)): provável. Mesmo fenômeno de 13/05/1969, 18h30, visto em voo pelo comandante da ficha CI-042; outro observador.
+  - Boletim SIOANI nº 2 (boletins/006) (fichas de Bauru CI-001 a 004, 007 e 065): sem correspondência. Nenhuma ficha de Bauru tem a data 13/05/1969.
+  - catalogos_de_reportagens/085 (NSISA_BR) (M-063): sem correspondência. A matéria trata de outro objeto, na madrugada de 21/05/1969.
+
+#### D-006 · 00:49:35 a 00:56:53 · 1969-05-13
+
+- **Depoentes:** Leonardo (sobrenome não identificado)
+- **Local:** Bauru (SP), estacionamento do aeroporto de Bauru
+- **Data:** 1969-05-13 · **Hora:** 18:30
+- **Síntese:** Viu um fenômeno luminoso em alta velocidade, com esteira prateada, e depois uma bola vermelho-alaranjada que se precipitou para o solo, parecida com estrêla cadente, mas mais baixa.
+- **Relações:**
+  - casos/003 (Fichas CI-022 a CI-067 de 1969) (O-021 (CI-042)): provável. Mesmo fenômeno de 13/05/1969, 18h30; outro observador.
+  - catalogos_de_reportagens/085 (NSISA_BR) (M-063): sem correspondência. A matéria trata de outro objeto, na madrugada de 21/05/1969.
+
+#### D-007 · 00:56:53 a 01:00:36 · 1969-05-13
+
+- **Depoentes:** Argeu Argondizo (comandante de aeronave da Centrais Elétricas de São Paulo)
+- **Local:** Botucatu (SP), em voo entre Bauru e Piracicaba, a 7.000 pés (a ficha CI-042 dá Botucatu, que prevalece)
+- **Data:** 1969-05-13 · **Hora:** 18:30
+- **Síntese:** Em voo, viu duas "caudas" de fogo e uma bola verde metálica na frente; apagadas as caudas, a bola desceu em direção ao solo. O depoimento continua na fita 093 (D-001).
+- **Relações:**
+  - casos/003 (Fichas CI-022 a CI-067 de 1969) (O-021 (CI-042)): firme. Mesma data, hora, côres e seqüência da ficha CI-042 (piloto civil, vista aérea).
+  - Boletim SIOANI nº 2 (boletins/006) (ficha CI-042, p. 32): firme. Botucatu (SP), 13-5-69, 18,30p, "duas caudas flamejantes com um globo central esverdeado".
+  - gravacoes_de_depoimentos/093 (Gravação de depoimentos, parte 2) (D-001): firme. Continuação do mesmo depoimento.
+
 ## 4. Organizações, siglas e cargos
 
 | Sigla | Nome ou significado | Páginas |
@@ -306,7 +571,7 @@ Apresentação: caso observado em **Bauru**, no aeroporto, com declaração escr
 - **Sem separação de falantes:** entrevistadores e depoentes aparecem na mesma sequência de texto.
 - **Final do áudio:** a partir de 01:00:36 o programa só gerou texto sem sentido sobre o ruído de fundo; foi descartado. A fala útil termina por volta de 01:00:30, no meio do relato do comandante.
 - **Origem e data:** a pasta e o nome do arquivo (do Arquivo Nacional) dizem apenas "1969"; as datas dentro da gravação vão de 22/04/1969 (Ibiúna) a 22/05/1969 (declaração de Bauru), então a fita é posterior a essa última data. A fita não diz de que órgão são os entrevistadores; a ligação com o SIOANI é inferência pela pasta.
-- **Relação com outros documentos:** ver o cruzamento logo abaixo. Ele usa só documentos já padronizados (catálogo de reportagens e Boletim nº 2); as pastas de `casos/` ainda não foram padronizadas e não foram usadas, exceto `casos/004`.
+- **Relação com outros documentos:** ver o cruzamento logo abaixo. Foi feito com o catálogo de reportagens e o Boletim nº 2; em 23/12/2026, com todas as pastas de `casos/` padronizadas, as ligações foram conferidas e passaram para a lista `depoimentos` (ver o fim da seção 3), com as pastas de casos (`casos/003`, `casos/039`, `casos/061`).
 - **Continuação:** o depoimento do comandante termina cortado no fim desta fita e segue nos primeiros 5 minutos da parte 2 (pasta 093).
 - **Coordenadas:** `lat` e `lon` são o **centro do município** segundo o OpenStreetMap (Nominatim), buscados em 22/12/2026. Valem para o mapa em escala de cidade; não indicam o ponto exato da observação. A grafia atual de Aracariguama é Araçariguama.
 - **Sem camada de texto prévia:** não havia transcrição anterior desta gravação.

@@ -1,6 +1,6 @@
 # Acervo de Documentos Oficiais do SIOANI
 
-Coleção digitalizada de documentos do **SIOANI** (Sistema de Investigação de Objetos Aéreos Não-Identificados), órgão ligado à IV Zona Aérea da Força Aérea Brasileira, que funcionou por volta de 1968 a 1970. Os PDFs vêm do acervo da FAB convertido em arquivo digital por Edison Boaventura Jr / GUG – Grupo Ufológico de Guarujá. Os dois áudios têm nomes de arquivo do tipo `br_dfanbsb_arx_...`, o que indica origem no Arquivo Nacional.
+Coleção digitalizada de documentos do **SIOANI** (Sistema de Investigação de Objetos Aéreos Não-Identificados), órgão ligado à IV Zona Aérea da Força Aérea Brasileira, que funcionou por volta de 1968 a 1971. Os documentos do acervo vão de 1968 a 1971 (os relatos citam fatos desde 1954, e uma pasta tem anotações de 1977 e 1981). Os PDFs vêm do acervo da FAB convertido em arquivo digital por Edison Boaventura Jr / GUG – Grupo Ufológico de Guarujá. Os dois áudios têm nomes de arquivo do tipo `br_dfanbsb_arx_...`, o que indica origem no Arquivo Nacional.
 
 **Objetivo deste trabalho:** para cada documento, ter uma **transcrição** fiel e um **resumo** padronizado, para carregar tudo em um banco de dados e, depois, montar um mapa interativo.
 
@@ -16,7 +16,7 @@ São 93 pastas de documentos, em 11 categorias. Os números abaixo foram contado
 | `catalogos_de_reportagens/` | 1 | 1 PDF | 75 | **1 de 1** (transcrição parcial em 5 páginas) |
 | `credenciais/` | 1 | 1 PDF | 2 | **1 de 1** |
 | `fichas_e_formularios/` | 2 | 2 PDF | 20 | **2 de 2** |
-| `gravacoes_de_depoimentos/` | 2 | 2 MP3 (cerca de 56 MB cada, 1 h cada) | — | **2 de 2** (a 093 só tem 5 min de fala audível; transcrição automática, não conferida) |
+| `gravacoes_de_depoimentos/` | 2 | 2 MP3 (cerca de 56 MB cada, 1 h cada) | — | **2 de 2** (a 093 só tem 5 min de fala audível; transcrição automática, não conferida; 7 depoimentos na 092 e 1 na 093, cada um com local, data e ligações) |
 | `identidade_visual/` | 1 | 1 PDF e 1 PNG (logo) | 1 | **1 de 1** |
 | `oficios/` | 2 | 2 PDF | 4 | **2 de 2** |
 | `organogramas/` | 1 | 1 PDF | 2 | **1 de 1** |
@@ -37,7 +37,7 @@ Apenas **três arquivos** por pasta: o original, a transcrição e o resumo. Tod
 ```
 
 - **Transcrição:** o texto de cada página do original, lido na imagem (não é OCR automático, porque o OCR embutido nos PDFs tinha muitos erros). Ortografia da época mantida. Manuscritos, carimbos e desenhos aparecem entre colchetes.
-- **Resumo:** sempre com as mesmas 11 seções, tabelas com colunas fixas e um cabeçalho YAML com os dados para o banco (datas, organizações, pessoas e locais, com `lat` e `lon` vazios até a geocodificação). No catálogo de reportagens, o resumo é dividido por jornal e cada reportagem traz seus próprios dados (64 reportagens, 17 jornais).
+- **Resumo:** sempre com as mesmas 11 seções, tabelas com colunas fixas e um cabeçalho YAML com os dados para o banco (datas, organizações, pessoas e locais, com `lat` e `lon` vazios até a geocodificação). No catálogo de reportagens, o resumo é dividido por jornal e cada reportagem traz seus próprios dados (64 reportagens, 17 jornais), inclusive as ligações com os casos e os áudios (`relacoes`). Nas gravações, cada depoimento é um item da lista `depoimentos` (`D-001`...), também com as suas ligações.
 - Os dois arquivos `.md` têm o mesmo cabeçalho YAML de identificação.
 
 As regras completas, com todas as chaves, tipos e formatos, estão em **[PADRAO.md](PADRAO.md)**. O padrão vale para qualquer tipo de documento (`tipo_documento`: boletim, caso, carta, oficio, credencial, ficha_formulario, organograma, relacao_informantes, catalogo_reportagens, gravacao, identidade_visual) e para qualquer formato de original (PDF, MP3, PNG...).
@@ -46,7 +46,7 @@ As regras completas, com todas as chaves, tipos e formatos, estão em **[PADRAO.
 
 | Caminho | Para que serve |
 |---|---|
-| [PADRAO.md](PADRAO.md) | Especificação do padrão de transcrição e resumo (versão 2.1) |
+| [PADRAO.md](PADRAO.md) | Especificação do padrão de transcrição e resumo (versão 2.2) |
 | [ferramentas/](ferramentas) | `padrao_sioani.py` (esquema), `validar_padrao.py` (validador) e `montar_documento.py` (monta transcrição e resumo no padrão) |
 
 ## Como conferir se uma pasta está pronta
@@ -66,7 +66,7 @@ O validador confere os arquivos da pasta, as chaves e os tipos do YAML, as 11 se
 
 **Pronto:** os três boletins (`boletins/002`, `005` e `006`), a carta (`cartas/007`), a carteirinha (`credenciais/008`), os dois ofícios (`oficios/084`, do Exército sobre Ituverava, e `089`, de Florianópolis e Recife, ambos sem os anexos), o emblema da CIOANI (`identidade_visual/088`, PDF com o PNG como arquivo auxiliar) (Florianópolis 1970 e Recife 1969, sem os anexos), a relação de PIOANI e IOANI com fichas (`relacoes_de_informantes/091`, com fotos, endereços e telefones só na transcrição), o organograma da CIOANI (`organogramas/090`, em que o guia explicativo foi removido e o conteúdo dele passou para este README), as duas fichas (`fichas_e_formularios/086`, a Mod. F 01, e `087`, o relatório padrão de 19 páginas, ambos em branco) e as duas gravações (`gravacoes_de_depoimentos/092` e `093`, por reconhecimento automático de fala, sem conferência com o áudio; a 093 só tem fala audível nos primeiros 5 min 20 s) e o catálogo de reportagens (`catalogos_de_reportagens/085`, com transcrição parcial em 5 páginas, listadas no resumo). A pasta 002 é uma segunda digitalização dos mesmos boletins 005 e 006, marcada com `contar_no_mapa: false` e `versao_alternativa_de` para o mapa não contar duas vezes.
 
-**Pendente:** nada. Todas as 93 pastas estão no padrão 2.1 e o validador dá 0 problemas. Depois da conferência final, falta apagar a pasta `ferramentas/` (ver abaixo).
+**Pendente:** nada. Todas as 93 pastas estão no padrão 2.2 e o validador dá 0 problemas. Depois da conferência final, falta apagar a pasta `ferramentas/` (ver abaixo).
 
 **Decisões e limites em aberto**
 
@@ -74,7 +74,8 @@ O validador confere os arquivos da pasta, as chaves e os tipos do YAML, as 11 se
 2. **Áudios** (2 MP3): transcritos com `faster-whisper` (modelo small, português), que roda no computador. Os textos têm erros de nomes e lugares e **não foram conferidos ouvindo**. O programa não separa quem fala. A 093 está quase toda em silêncio ou em volume baixíssimo; vale ouvi-la e dizer em que minuto há fala.
 3. **Pastas com mais de um original** (`identidade_visual/` com PDF e PNG): o padrão permite, e os dois `.md` usam o nome do original principal.
 4. **Geocodificação:** feita só para as duas gravações (`gravacoes_de_depoimentos/092` e `093`): 12 municípios de SP com o centro do município do OpenStreetMap (Nominatim). Nos demais documentos `lat` e `lon` continuam `null`. Nenhuma coordenada foi inventada. Alguns locais precisam de decisão humana (por exemplo, "Olinda/Olimpia – São Paulo" no CI-057 e a "Fazenda Jaraguá – MG" no CI-040).
-5. **Qualidade das transcrições:** foram feitas por leitura visual das imagens. Páginas com letras apagadas foram completadas pelo contexto e estão marcadas na transcrição. Uma variação de grafia isolada pode ter passado despercebida.
+5. **Ligações entre casos, reportagens e áudios (padrão 2.2):** reportagens e áudios **não viram casos**; cada um é registro do fato que relata, e as ligações ficam nos dois lados (o caso aponta `M-nnn` ou `D-nnn`, e a matéria ou o depoimento aponta `casos/NNN`, `O-nnn`). Hoje: 13 das 64 matérias têm ligação (Ibiúna, Niterói, Lins, Osasco e Palhoça/SN-0007); as outras 51 têm `relacoes: []`, isto é, nenhum caso ou depoimento encontrado no acervo (Pavuna, Goiás, Saramenha, Três Rios etc.). Dos 8 depoimentos, só 2 grupos ligam a casos (Ibiúna à CI-038 e o comandante à CI-042); Aracariguama (1967 e um relato antigo) e Osasco (março de 1969) não têm caso. A busca foi por município, data e nomes; outras ligações podem ter passado. **Decisão pendente:** o depoimento D-003 da fita 092 (pessoa queimada em Aracariguama) diz só "15 a 18 anos atrás"; foi registrado o ano 1951, explicado em `data_obs`.
+6. **Qualidade das transcrições:** foram feitas por leitura visual das imagens. Páginas com letras apagadas foram completadas pelo contexto e estão marcadas na transcrição. Uma variação de grafia isolada pode ter passado despercebida.
 
 ## Ordem sugerida para o resto
 
