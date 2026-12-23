@@ -1,7 +1,5 @@
 -- Banco do acervo SIOANI (SQLite). Gerado a partir dos _resumo.md e _transcricao.md (padrão 2.2).
--- Recriar:  python -I banco/carregar.py    (na raiz do acervo)
--- Coordenadas (uma vez, ou quando surgirem lugares novos):  python -I banco/geocodificar.py  e  python -I banco/geocodificar_pontos.py,
---   depois carregar.py de novo.
+-- O banco (sioani.db) foi gerado a partir dos _resumo.md e _transcricao.md; os programas que o geraram estão no histórico do git (commit 361f507).
 -- Regra do esquema: cada dado mora num lugar só. A coordenada mora só em LOCAL; o resto aponta para ela (local_id).
 PRAGMA foreign_keys = ON;
 
